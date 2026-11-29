@@ -1,0 +1,1213 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="运用合成生物学对非致病益生菌（如大肠杆菌 Nissle 1917）、减毒沙门氏菌/李斯特菌、专性厌氧梭菌孢子或皮肤共生菌进行基因线路编程，使其在肠腔、膀胱黏膜、皮肤创面或实体瘤乏氧坏死核心就地合成并释放酶、细胞因子、纳米抗体或 STING 激动剂。截至 2026 年 11 月，第一代口服肠腔代谢菌（Synlogic SYNB1934 于 2024 年 2 月因无效终止 III 期）与可控定植菌（Novome NOV-001 在健康志愿者中出现遏制逃逸，在肠源性高草酸尿症患者中观察到水平基因转移）遭遇严重挫折，行业重心转向膀胱灌注、皮肤创面、瘤内孢子联合检查点与李斯特菌佐剂等局部隔室场景，其多数读数仍为早期、小样本或企业披露。"><link rel="icon" type="image/svg+xml" href="/biomedicine-rd-landscape/favicon.svg"><title>工程化合成细菌疗法（活体微生态计算与瘤内递送菌） · Biomedicine R&D Landscape</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="/biomedicine-rd-landscape/_astro/_id_.CTMEAWYv.css"></head> <body class="min-h-screen flex flex-col"> <header class="sticky top-0 z-40 border-b border-[var(--paper-border)] bg-[var(--paper-bg)]/95 backdrop-blur-sm"> <div class="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4"> <a href="/biomedicine-rd-landscape/" class="flex items-baseline gap-2.5 group shrink-0"> <span class="font-editorial text-lg sm:text-xl font-bold tracking-tight text-[var(--ink-primary)] group-hover:text-[var(--ink-accent)] transition-colors">
+Biomedicine R&amp;D Landscape
+</span> <span class="hidden md:inline text-xs text-[var(--ink-muted)] border-l border-[var(--paper-border-strong)] pl-2.5">
+生物医药研发图景
+</span> </a> <nav class="hidden lg:flex items-center gap-1 shrink-0" aria-label="Primary Navigation"> <a href="/biomedicine-rd-landscape/" class="px-2.5 py-1.5 rounded text-sm whitespace-nowrap transition-colors flex items-baseline gap-1.5 bg-[var(--paper-surface)] text-[var(--ink-primary)] font-semibold border border-[var(--paper-border)] shadow-[0_1px_2px_rgba(0,0,0,0.03)]"> <span>全景图谱</span> <span class="hidden 2xl:inline font-mono-data text-[10px] uppercase tracking-wider text-[var(--ink-muted)]"> Atlas </span> </a><a href="/biomedicine-rd-landscape/matrix" class="px-2.5 py-1.5 rounded text-sm whitespace-nowrap transition-colors flex items-baseline gap-1.5 text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] hover:bg-[var(--paper-subtle)]"> <span>交叉矩阵</span> <span class="hidden 2xl:inline font-mono-data text-[10px] uppercase tracking-wider text-[var(--ink-muted)]"> Matrix </span> </a><a href="/biomedicine-rd-landscape/compare" class="px-2.5 py-1.5 rounded text-sm whitespace-nowrap transition-colors flex items-baseline gap-1.5 text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] hover:bg-[var(--paper-subtle)]"> <span>横向对比</span> <span class="hidden 2xl:inline font-mono-data text-[10px] uppercase tracking-wider text-[var(--ink-muted)]"> Compare </span> </a><a href="/biomedicine-rd-landscape/technologies" class="px-2.5 py-1.5 rounded text-sm whitespace-nowrap transition-colors flex items-baseline gap-1.5 text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] hover:bg-[var(--paper-subtle)]"> <span>技术平台</span> <span class="hidden 2xl:inline font-mono-data text-[10px] uppercase tracking-wider text-[var(--ink-muted)]"> Biotech </span> </a><a href="/biomedicine-rd-landscape/diseases" class="px-2.5 py-1.5 rounded text-sm whitespace-nowrap transition-colors flex items-baseline gap-1.5 text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] hover:bg-[var(--paper-subtle)]"> <span>疾病视角</span> <span class="hidden 2xl:inline font-mono-data text-[10px] uppercase tracking-wider text-[var(--ink-muted)]"> Diseases </span> </a> </nav> <div class="flex items-center gap-2 shrink-0">  <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="nBaLj" prefix="r1" component-url="/biomedicine-rd-landscape/_astro/SearchCommand.BtmH_j4w.js" component-export="default" renderer-url="/biomedicine-rd-landscape/_astro/client.C5RI7xnT.js" props="{&quot;searchIndexUrl&quot;:[0,&quot;/biomedicine-rd-landscape/search-index.json&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;SearchCommand&quot;,&quot;value&quot;:true}" await-children><button type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded border border-[var(--paper-border-strong)] bg-[var(--paper-surface)] hover:border-[var(--ink-primary)] text-xs text-[var(--ink-secondary)] whitespace-nowrap transition-colors cursor-pointer" aria-label="全局检索知识图谱"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search w-3.5 h-3.5 text-[var(--ink-muted)] shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><span class="hidden sm:inline">检索疗法 / 技术 / 药物…</span><kbd class="font-mono-data text-[10px] px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-muted)]">⌘K</kbd></button><!--astro:end--></astro-island> </div> </div> <!-- Mobile nav bar --> <nav class="lg:hidden border-t border-[var(--paper-border)] px-4 py-1.5 flex items-center gap-1 overflow-x-auto bg-[var(--paper-surface)]"> <a href="/biomedicine-rd-landscape/" class="px-2.5 py-1 rounded text-xs whitespace-nowrap bg-[var(--ink-primary)] text-white font-medium"> 全景图谱 </a><a href="/biomedicine-rd-landscape/matrix" class="px-2.5 py-1 rounded text-xs whitespace-nowrap text-[var(--ink-secondary)] hover:bg-[var(--paper-subtle)]"> 交叉矩阵 </a><a href="/biomedicine-rd-landscape/compare" class="px-2.5 py-1 rounded text-xs whitespace-nowrap text-[var(--ink-secondary)] hover:bg-[var(--paper-subtle)]"> 横向对比 </a><a href="/biomedicine-rd-landscape/technologies" class="px-2.5 py-1 rounded text-xs whitespace-nowrap text-[var(--ink-secondary)] hover:bg-[var(--paper-subtle)]"> 技术平台 </a><a href="/biomedicine-rd-landscape/diseases" class="px-2.5 py-1 rounded text-xs whitespace-nowrap text-[var(--ink-secondary)] hover:bg-[var(--paper-subtle)]"> 疾病视角 </a> </nav> </header> <main class="flex-1 mx-auto w-full max-w-[1380px] px-4 sm:px-6 lg:px-8 py-8">   <nav class="text-xs text-[var(--ink-muted)] mb-5 flex flex-wrap items-center gap-1.5"> <a href="/biomedicine-rd-landscape/" class="hover:text-[var(--ink-accent)] hover:underline">全景图谱</a> <span>/</span> <span>微生物与活体生物药</span> <span>/</span> <span class="text-[var(--ink-primary)] font-medium">工程化合成细菌疗法</span> </nav>  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"> <!-- Left Sticky TOC --> <aside class="hidden xl:block xl:col-span-2 sticky top-24"> <div class="text-[11px] font-mono-data uppercase tracking-wider text-[var(--ink-muted)] mb-2.5">
+目录导航
+</div> <nav class="space-y-1.5 border-l border-[var(--paper-border)] pl-3 text-xs"> <a href="#1-核心定位与机制定义" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 1. 核心定位与机制定义 </a><a href="#2-发展历程与关键经验教训" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 2. 发展历程与关键经验教训 </a><a href="#3-分子设计原理与工程参数" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 3. 分子设计原理与工程参数 </a><a href="#4-上游支撑技术与递送栈" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 4. 上游支撑技术与递送栈 </a><a href="#5-跨疾病与器官应用场景" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 5. 跨疾病与器官应用场景 </a><a href="#6-关键限制生物学瓶颈与待解问题" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 6. 关键限制、生物学瓶颈与待解问题 </a><a href="#7-当前研究进展与未来-310-年方向" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 7. 当前研究进展与未来 3–10 年方向 </a><a href="#8-临床转化商业化与竞争格局" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 8. 临床转化、商业化与竞争格局 </a><a href="#9-学术评议争议焦点与开放问题" class="block text-[var(--ink-secondary)] hover:text-[var(--ink-accent)] leading-snug transition-colors"> 9. 学术评议、争议焦点与开放问题 </a> <a href="#references" class="block pt-2 mt-2 border-t border-[var(--paper-border)] text-[var(--ink-muted)] hover:text-[var(--ink-accent)]">
+实证来源 (71)
+</a> </nav> </aside> <!-- Center Editorial Column --> <article class="lg:col-span-8 xl:col-span-7 min-w-0"> <header class="pb-6 mb-6 border-b-2 border-[var(--paper-border-strong)] space-y-3"> <div class="flex flex-wrap items-center gap-2"> <span class="mono-tag px-2 py-0.5 rounded font-semibold" style="background: #EFF5ED; color: #4D7C3E;"> 5. 微生物与活体生物药 </span> <span class="mono-tag px-2 py-0.5 rounded bg-[#1E4E68] text-white font-semibold">
+9 段式博士级深度档案
+</span>  </div> <h1 class="font-editorial text-2xl sm:text-4xl font-bold text-[var(--ink-primary)] leading-tight"> 工程化合成细菌疗法（活体微生态计算与瘤内递送菌） </h1> <div class="text-sm sm:text-base text-[var(--ink-muted)] font-editorial"> Engineered Synthetic Bacterial Therapeutics </div> <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono-data text-[var(--ink-muted)]"> <span>常用别名：</span> <span class="px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)]"> Engineered Bacteria </span><span class="px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)]"> Synthetic Biotics </span><span class="px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)]"> Tumor-Homing Bacteria </span><span class="px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)]"> Engineered E. coli Nissle </span><span class="px-1.5 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)]"> Living Medicine </span> </div> <p class="text-sm sm:text-base text-[var(--ink-secondary)] leading-relaxed bg-[var(--paper-surface)] p-4 rounded border border-[var(--paper-border)]"> 运用合成生物学对非致病益生菌（如大肠杆菌 Nissle 1917）、减毒沙门氏菌/李斯特菌、专性厌氧梭菌孢子或皮肤共生菌进行基因线路编程，使其在肠腔、膀胱黏膜、皮肤创面或实体瘤乏氧坏死核心就地合成并释放酶、细胞因子、纳米抗体或 STING 激动剂。截至 2026 年 11 月，第一代口服肠腔代谢菌（Synlogic SYNB1934 于 2024 年 2 月因无效终止 III 期）与可控定植菌（Novome NOV-001 在健康志愿者中出现遏制逃逸，在肠源性高草酸尿症患者中观察到水平基因转移）遭遇严重挫折，行业重心转向膀胱灌注、皮肤创面、瘤内孢子联合检查点与李斯特菌佐剂等局部隔室场景，其多数读数仍为早期、小样本或企业披露。 </p> </header> <!-- Benchmark Drugs Summary Table --> <section class="mb-8"> <h2 class="font-editorial text-lg font-bold text-[var(--ink-primary)] mb-2.5">
+关键标杆药物与正/反面临床里程碑
+</h2> <div class="paper-card overflow-x-auto"> <table class="w-full border-collapse text-xs"> <thead> <tr class="bg-[var(--paper-subtle)] border-b border-[var(--paper-border-strong)] text-left"> <th class="px-3 py-2.5 font-semibold">药物 / 代号</th> <th class="px-3 py-2.5 font-semibold">靶点 / 机制</th> <th class="px-3 py-2.5 font-semibold">核心适应症与意义</th> <th class="px-3 py-2.5 font-semibold whitespace-nowrap">状态 / 年份</th> <th class="px-3 py-2.5 font-semibold">研发方</th> </tr> </thead> <tbody class="divide-y divide-[var(--paper-border)]"> <tr class="hover:bg-[#FAF8F4]"> <td class="px-3 py-2 font-semibold text-[var(--ink-primary)] max-w-[165px]"> SYNB1934 (Labafenogene marselecobac) <a href="#ref-ref-vockley-2023-synpheny1" class="ml-1 font-mono-data text-[10px] text-[var(--ink-accent)] hover:underline whitespace-nowrap" title="跳转实证来源">
+[证]
+</a> </td> <td class="px-3 py-2 text-[var(--ink-secondary)]">肠道内过量苯丙氨酸降解（工程大肠杆菌 Nissle 1917 表达高活性 PAL 酶）</td> <td class="px-3 py-2 text-[var(--ink-secondary)]">苯丙酮尿症（PKU）：II 期 Synpheny-1（N=20）示踪 Phe 与空腹血浆 Phe 下降；III 期 Synpheny-3 实际入组 35 例，申办方于 2024 年 2 月 8 日宣布终止，理由是内部审阅认为试验不太可能达到主要终点</td> <td class="px-3 py-2 whitespace-nowrap font-mono-data"> <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[#FDF0ED] text-[#A23B26]"> Discontinued </span> <span class="ml-1 text-[var(--ink-muted)]">2024</span> </td> <td class="px-3 py-2 text-[var(--ink-muted)] max-w-[125px]">Synlogic</td> </tr><tr class="hover:bg-[#FAF8F4]"> <td class="px-3 py-2 font-semibold text-[var(--ink-primary)] max-w-[165px]"> SYNB1891 <a href="#ref-ref-luke-2023-synb1891" class="ml-1 font-mono-data text-[10px] text-[var(--ink-accent)] hover:underline whitespace-nowrap" title="跳转实证来源">
+[证]
+</a> </td> <td class="px-3 py-2 text-[var(--ink-secondary)]">肿瘤微环境 STING 通路激动（双营养缺陷 EcN 缺氧诱导合成 c-di-AMP）</td> <td class="px-3 py-2 text-[var(--ink-secondary)]">难治性实体瘤与淋巴瘤（瘤内 I 期，N=32：局部 STING 激活与安全可控，但 0 例 CR/PR，最佳疗效 4 例 SD）；公司重组后搁置</td> <td class="px-3 py-2 whitespace-nowrap font-mono-data"> <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[#FDF0ED] text-[#A23B26]"> Discontinued </span> <span class="ml-1 text-[var(--ink-muted)]">2023</span> </td> <td class="px-3 py-2 text-[var(--ink-muted)] max-w-[125px]">Synlogic</td> </tr><tr class="hover:bg-[#FAF8F4]"> <td class="px-3 py-2 font-semibold text-[var(--ink-primary)] max-w-[165px]"> Clostridium novyi-NT (减毒诺维梭菌芽孢) + 帕博利珠单抗 <a href="#ref-ref-nelson-2025-cnovyi-pembro" class="ml-1 font-mono-data text-[10px] text-[var(--ink-accent)] hover:underline whitespace-nowrap" title="跳转实证来源">
+[证]
+</a> </td> <td class="px-3 py-2 text-[var(--ink-secondary)]">实体瘤深部乏氧坏死核心选择性萌发溶瘤</td> <td class="px-3 py-2 text-[var(--ink-secondary)]">晚期实体瘤（Ib 期 N=16：ORR 25%、mDOR 10.93 个月；单药时 &gt;8 cm 瘤出现败血症/气性坏疽）</td> <td class="px-3 py-2 whitespace-nowrap font-mono-data"> <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[#EDF3F8] text-[#24537A]"> Phase 1 </span> <span class="ml-1 text-[var(--ink-muted)]">2025</span> </td> <td class="px-3 py-2 text-[var(--ink-muted)] max-w-[125px]">BioMed Valley Discoveries</td> </tr><tr class="hover:bg-[#FAF8F4]"> <td class="px-3 py-2 font-semibold text-[var(--ink-primary)] max-w-[165px]"> ZH9 <a href="#ref-ref-nct-zh9" class="ml-1 font-mono-data text-[10px] text-[var(--ink-accent)] hover:underline whitespace-nowrap" title="跳转实证来源">
+[证]
+</a> </td> <td class="px-3 py-2 text-[var(--ink-secondary)]">膀胱黏膜局部免疫激活（减毒伤寒沙门氏菌 ΔaroC ΔssaV，膀胱灌注）</td> <td class="px-3 py-2 text-[var(--ink-secondary)]">中/高危与 BCG 无应答 NMIBC（I/Ib 期 N=22 给药，0 例 ≥3 级 TRAE；12 个月可评估完成者 91%（10/11）无复发，AUA 2026 会议披露，尚无同行评审全文）</td> <td class="px-3 py-2 whitespace-nowrap font-mono-data"> <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[#EDF3F8] text-[#24537A]"> Phase 1 </span> <span class="ml-1 text-[var(--ink-muted)]">2026</span> </td> <td class="px-3 py-2 text-[var(--ink-muted)] max-w-[125px]">Prokarium</td> </tr><tr class="hover:bg-[#FAF8F4]"> <td class="px-3 py-2 font-semibold text-[var(--ink-primary)] max-w-[165px]"> Saltikva (Salspera) <a href="#ref-ref-batist-2026-saltikva" class="ml-1 font-mono-data text-[10px] text-[var(--ink-accent)] hover:underline whitespace-nowrap" title="跳转实证来源">
+[证]
+</a> </td> <td class="px-3 py-2 text-[var(--ink-secondary)]">口服减毒鼠伤寒沙门氏菌表达人 IL-2，联合化疗</td> <td class="px-3 py-2 text-[var(--ink-secondary)]">IV 期胰腺癌联合 FOLFIRINOX（II 期单臂，&gt;5 次给药 n=20 亚组 ORR 70.0%，存在选择偏倚，需随机验证）</td> <td class="px-3 py-2 whitespace-nowrap font-mono-data"> <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[#EDF3F8] text-[#24537A]"> Phase 2 </span> <span class="ml-1 text-[var(--ink-muted)]">2026</span> </td> <td class="px-3 py-2 text-[var(--ink-muted)] max-w-[125px]">Saltikva</td> </tr> </tbody> </table> </div> </section> <!-- Full Rendered Markdown Content --> <div class="editorial-prose"> <h2 id="1-核心定位与机制定义">1. 核心定位与机制定义</h2>
+<p>**工程化合成细菌疗法（Engineered Synthetic Bacterial Therapeutics）**是以活体细菌为底盘的生物制剂模态：选用大肠杆菌 Nissle 1917（EcN）、乳酸乳球菌、表皮葡萄球菌、减毒沙门氏菌、减毒李斯特菌或专性厌氧梭菌等菌株，在其基因组中整合代谢通路、传感器—执行器基因线路与生物遏制系统，使细菌在人体特定微环境（肠腔、皮肤、膀胱黏膜、实体瘤乏氧坏死核心）中按需合成并释放酶、细胞因子、纳米抗体或免疫激动剂 <sup class="inline-cite"><a href="#ref-ref-forbes-2010-nrc" data-ref-id="ref-forbes-2010-nrc" title="查看来源 ref-forbes-2010-nrc">[30]</a></sup> <sup class="inline-cite"><a href="#ref-ref-forbes-2018-whitepaper" data-ref-id="ref-forbes-2018-whitepaper" title="查看来源 ref-forbes-2018-whitepaper">[31]</a></sup>。与小分子、抗体及核酸等定型分子药物不同，工程化细菌入体后仍可增殖、感知微环境并与宿主免疫系统相互作用，因此其药理学、药代动力学、安全性评价及监管路径需依产品属性分别遵循活体生物药（LBP）、微生物基因治疗载体或溶瘤产品指南 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</p>
+<p>本文把该模态严格限定为<strong>经过基因改造、执行非天然药理功能的活细菌（及其非活衍生物 OMV/微细胞作为对照）</strong>。三个邻近概念必须划界：</p>
+<ul>
+<li><strong>非转基因的活体生物治疗产品（LBP）</strong>，如粪菌移植衍生物与天然菌群合剂，归入<a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome">活体菌群与 LBP 疗法</a>；它们靠生态位重建起效，不携带外源治疗基因。</li>
+<li><strong>噬菌体及其工程化衍生物</strong>，归入<a href="/biomedicine-rd-landscape/modalities/mic-phage">工程化噬菌体疗法</a>；噬菌体是靶向细菌的病毒，而不是被改造的细菌。</li>
+<li><strong>复制型溶瘤病毒</strong>，归入<a href="/biomedicine-rd-landscape/modalities/mic-oncolytic-virus">溶瘤病毒疗法</a>；病毒依赖活的增殖肿瘤细胞复制，而工程厌氧菌偏爱药物与病毒都难以到达的乏氧坏死核。</li>
+</ul>
+<p>另需消除一个名称混淆：Senti Biosciences 的 SENTI-202 把合成基因线路（逻辑门、调控拨盘）装进<strong>哺乳动物异体 CAR-NK 细胞</strong>，不是细菌疗法；英国 CHAIN Biotechnology 开发的是专性厌氧梭菌孢子递送平台，目前处于临床前及早期转化阶段；而公开检索未能确认存在名为“Taktika”的工程细菌疗法开发商，本文因此不把该名称列入任何管线。</p>
+<h3 id="11-三种本质形态肠腔过路者定植者与瘤内增殖者">1.1 三种本质形态：肠腔过路者、定植者与瘤内增殖者</h3>
+<p>按“细菌在人体里停留多久、在哪里工作”，可以把该模态拆成三种在药理学上截然不同的形态：</p>
+<ol>
+<li><strong>非定植的肠腔过路者（transient gut biotics）</strong>：口服后随食糜通过胃肠道，数小时内排空，必须随餐多次、大剂量服用。其药效等于“每餐腔内酶反应通量 × 暴露时间”，Synlogic 的 SYNB1934（苯丙酮尿症）、SYNB8802（肠源性高草酸尿症）与 SYNB1020（高氨血症）都属此类 <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup> <sup class="inline-cite"><a href="#ref-ref-lubkowicz-2022-synb8802" data-ref-id="ref-lubkowicz-2022-synb8802" title="查看来源 ref-lubkowicz-2022-synb8802">[6]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kurtz-2019-synb1020" data-ref-id="ref-kurtz-2019-synb1020" title="查看来源 ref-kurtz-2019-synb1020">[5]</a></sup>。</li>
+<li><strong>稳定定植的工程共生菌</strong>：希望少量口服后长期驻留。Novome 的 NOV-001 用工程化人肠道共生菌 <em>Phocaeicola vulgatus</em> 搭配海藻多糖紫菜聚糖（porphyran）作“专属碳源开关”，是这一思路在人体中的首次严肃检验；其结果既揭示了可控定植的可能，也暴露了进化逃逸与水平基因转移的真实风险 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</li>
+<li><strong>局部增殖者（intratumoral / topical / intravesical proliferators）</strong>：在肿瘤乏氧核心、皮肤表面或膀胱黏膜上局部增殖并持续释放载荷，包括 <em>C. novyi</em>-NT、SYNB1891、Prokarium ZH9、Azitra 的工程表皮葡萄球菌与 Aurealis 的工程乳球菌。这类形态把给药区域限定在解剖上封闭或自成隔室的组织，是 2024 年之后行业最务实的方向 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup> <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup>。</li>
+</ol>
+<h3 id="12-为什么说它是可编程性最强临床兑现最难的微生物模态">1.2 为什么说它是“可编程性最强、临床兑现最难”的微生物模态</h3>
+<p>在本知识库的五轴评分中，该模态的可编程性为 5（全库最高之一），而临床成熟度仅为 2，这个反差正是它的本质：细菌基因组有 4–6 Mb，质粒与染色体整合位点可以容纳多基因通路，群体感应、缺氧启动子（P<sub>fnrS</sub>）、乳酸启动子、营养缺陷锁与 CRISPR 自毁开关等“逻辑部件”已被学术界反复验证 <sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup> <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup> <sup class="inline-cite"><a href="#ref-ref-chan-2016-deadman" data-ref-id="ref-chan-2016-deadman" title="查看来源 ref-chan-2016-deadman">[39]</a></sup> <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup>。然而在人体里，这套逻辑必须同时面对四类“小鼠里看不见的变量”：人类对革兰氏阴性菌内毒素的敏感度、肠道生态位与饮食的高度个体差异、肿瘤基质的异质灌注，以及在复杂微生物群中的基因漂移与水平转移。截至 2026 年 11 月，没有任何一款完全意义上的“基因线路驱动的工程细菌药物”获得 FDA 全面批准，这一点必须与 Synlogic 的 III 期终止、Novome 的关闭和 VNP20009 的早期失败一并记住 <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-nov001" data-ref-id="ref-nct-nov001" title="查看来源 ref-nct-nov001">[45]</a></sup> <sup class="inline-cite"><a href="#ref-ref-toso-2002-vnp20009" data-ref-id="ref-toso-2002-vnp20009" title="查看来源 ref-toso-2002-vnp20009">[26]</a></sup>。</p>
+<blockquote>
+<p><strong>本文的证据分层约定</strong>：凡出现“N=”与疗效数字，均标注其来源口径（包括同行评审论文、ClinicalTrials.gov 登记、FDA 文件，或企业/学术会议披露）。企业与会议披露的小样本结果不会被写成经同行评审证实的结论；原始 dossier 中被标为“未披露”或“未解决”的条目，在正文中同样保持“未披露”。</p>
+</blockquote>
+<h3 id="13-与本库其他模态的坐标关系">1.3 与本库其他模态的坐标关系</h3>
+<p>在微生物支柱内，该模态与<a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome">活体菌群与 LBP 疗法</a>形成“天然生态修复 vs 合成功能编程”的竞争关系；与<a href="/biomedicine-rd-landscape/modalities/mic-oncolytic-virus">溶瘤病毒疗法</a>形成“活病毒 vs 活细菌”的瘤内竞合关系；与<a href="/biomedicine-rd-landscape/modalities/cell-car-t">CAR-T 细胞疗法</a>通过 ProCAR 路线形成“细菌点灯、T 细胞攻击”的联用关系 <sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup>；与<a href="/biomedicine-rd-landscape/modalities/prot-nanobody-scaffold">纳米抗体与小型支架蛋白</a>共享“原位分泌纳米抗体”的载荷格式 <sup class="inline-cite"><a href="#ref-ref-gurbatri-2020-nanobody" data-ref-id="ref-gurbatri-2020-nanobody" title="查看来源 ref-gurbatri-2020-nanobody">[21]</a></sup>。其生物学锚点是<a href="/biomedicine-rd-landscape/biology/bio-host-microbiome">宿主—微生物组界面</a>、<a href="/biomedicine-rd-landscape/biology/bio-cancer-immunity-cycle">肿瘤免疫循环与微环境</a>与<a href="/biomedicine-rd-landscape/biology/bio-innate-sensing">先天免疫识别</a>：前者决定细菌能否在肠道立足，后两者决定细菌进入肿瘤后是点燃抗肿瘤免疫，还是点燃全身炎症风暴。</p>
+<h3 id="14-术语速查避免概念混淆">1.4 术语速查（避免概念混淆）</h3>
+<ul>
+<li><strong>非定植（non-colonizing）</strong>：细菌不在肠道里建立稳定种群，随食糜数小时内排出；药效依赖反复高剂量给药。SYNB1934 与 SYNB8802 属此类 <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup> <sup class="inline-cite"><a href="#ref-ref-lubkowicz-2022-synb8802" data-ref-id="ref-lubkowicz-2022-synb8802" title="查看来源 ref-lubkowicz-2022-synb8802">[6]</a></sup>。</li>
+<li><strong>营养缺陷（auxotrophy）</strong>：删除必需代谢基因（如 <em>ΔthyA</em>、<em>ΔdapA</em>），使细菌离开外源补给就无法增殖；是临床上最成熟的生物遏制手段，但会被局部高浓度营养物（如肿瘤坏死碎片中的胸苷）部分挽救 <sup class="inline-cite"><a href="#ref-ref-braat-2006-il10" data-ref-id="ref-braat-2006-il10" title="查看来源 ref-braat-2006-il10">[38]</a></sup> <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup>。</li>
+<li><strong>脱落（shedding）</strong>：产品经粪、尿、唾液或给药部位创面等排向外界。血样中的产品检测用于评估体内暴露或生物分布；脱落采样评估对外释放和接触者传播风险，两者分别解释 <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</li>
+<li><strong>水平基因转移（HGT）</strong>：工程基因或位点在不同细菌之间交换，是 NOV-001 人体数据揭示的核心生态风险 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</li>
+<li><strong>药效学（PD）替代指标 vs 临床终点</strong>：尿 HA、示踪 Phe、干扰素刺激基因上调都是 PD 指标；血浆 Phe 稳态、ORR、愈合率才是临床终点。</li>
+</ul>
+<h2 id="2-发展历程与关键经验教训">2. 发展历程与关键经验教训</h2>
+<h3 id="21-二十余年四阶段演进20022026">2.1 二十余年四阶段演进（2002–2026）</h3>
+<p><strong>第一阶段（2002–2010）：减毒沙门氏菌的“小鼠神话”与人体碰壁。</strong> 以 VNP20009 为代表的减毒鼠伤寒沙门氏菌（<em>ΔmsbB</em> 截短脂质 A、<em>ΔpurI</em> 嘌呤营养缺陷）在小鼠移植瘤中可显著抑瘤，但 Toso 等于 2002 年发表的 I 期静脉给药试验（N=25，其中 24 例黑色素瘤、1 例肾癌）显示：最大耐受剂量仅 3×10<sup>8</sup> cfu/m<sup>2</sup>，剂量限制性毒性出现在 1×10<sup>9</sup> cfu/m<sup>2</sup>（菌血症、血小板减少、贫血、高胆红素血症、转氨酶升高，以及 IL-1β、TNF-α、IL-6、IL-12 的细胞因子风暴），MTD 水平 3 例患者中仅 1 例活检检出肿瘤内定植（切除活检约 11,000 cfu/g，针吸活检阴性），无客观缓解 <sup class="inline-cite"><a href="#ref-ref-toso-2002-vnp20009" data-ref-id="ref-toso-2002-vnp20009" title="查看来源 ref-toso-2002-vnp20009">[26]</a></sup>。随后的持续静脉输注研究（Heimann 与 Rosenberg，2003）与表达大肠杆菌胞嘧啶脱氨酶的 TAPET-CD 瘤内试验（Nemunaitis，2003）同样未带来可重复的疗效 <sup class="inline-cite"><a href="#ref-ref-heimann-2003-vnp20009" data-ref-id="ref-heimann-2003-vnp20009" title="查看来源 ref-heimann-2003-vnp20009">[27]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nemunaitis-2003-tapet" data-ref-id="ref-nemunaitis-2003-tapet" title="查看来源 ref-nemunaitis-2003-tapet">[28]</a></sup>。</p>
+<p><strong>第二阶段（2006–2016）：合成生物学时代的“工程化底盘”。</strong> Braat 等 2006 年用 <em>ΔthyA</em> 营养缺陷的 <em>L. lactis</em> 分泌 IL-10，在克罗恩病中完成首个转基因细菌 I 期试验，并首次在人体验证了“营养缺陷型生物防逃逸”概念 <sup class="inline-cite"><a href="#ref-ref-braat-2006-il10" data-ref-id="ref-braat-2006-il10" title="查看来源 ref-braat-2006-il10">[38]</a></sup>。随后，Din 等 2016 年在 <em>Nature</em> 报道<strong>同步裂解电路（Synchronized Lysis Circuit, SLC）</strong>：群体感应让工程细菌在肿瘤内达到临界密度后集体裂解，释放载荷并重启种群周期，这篇论文是整个“可编程瘤内细菌”叙事的奠基文献 <sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup>。</p>
+<p><strong>第三阶段（2017–2023）：肠腔代谢工程菌的临床高潮与瘤内细菌的多线展开。</strong> Synlogic 的 SYNB1618 在苯丙酮尿症（PKU）完成 I/IIa 期首次人体试验；经生物传感器辅助酶工程改良的 SYNB1934（高活性 PAL）在 II 期 Synpheny-1 中显示空腹血浆 Phe 与示踪 Phe 的下降；SYNB1891 在 I 期证明了瘤内局部 STING 激活的安全性与药效学 <sup class="inline-cite"><a href="#ref-ref-isabella-2018-synb1618" data-ref-id="ref-isabella-2018-synb1618" title="查看来源 ref-isabella-2018-synb1618">[1]</a></sup> <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup> <sup class="inline-cite"><a href="#ref-ref-adolfsen-2021-mpal" data-ref-id="ref-adolfsen-2021-mpal" title="查看来源 ref-adolfsen-2021-mpal">[2]</a></sup> <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。与此同时，Danino、Arpaia 等实验室相继报道抗 CD47 纳米抗体 SLC、抗 PD-L1/CTLA-4 纳米抗体 SLC、乏氧与高乳酸双输入 AND 门与诱导型荚膜隐身（iCAP）等一系列线路级创新 <sup class="inline-cite"><a href="#ref-ref-chowdhury-2019-cd47" data-ref-id="ref-chowdhury-2019-cd47" title="查看来源 ref-chowdhury-2019-cd47">[20]</a></sup> <sup class="inline-cite"><a href="#ref-ref-gurbatri-2020-nanobody" data-ref-id="ref-gurbatri-2020-nanobody" title="查看来源 ref-gurbatri-2020-nanobody">[21]</a></sup> <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup> <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup>。</p>
+<p><strong>第四阶段（2024–2026）：折戟、重置与“局部隔室”回归。</strong> 2024 年 2 月 8 日 Synlogic 终止 III 期 Synpheny-3；2025 年 7 月 Novome 在 <em>Science</em> 发表人体数据并随后关闭公司；SYNB1891 在重组中被搁置；同期则出现 Prokarium ZH9 膀胱灌注、Azitra 皮肤工程表皮葡萄球菌、Aurealis 糖尿病足局部细胞因子工厂、<em>C. novyi</em>-NT 联用帕博利珠单抗 Ib 期和李斯特菌骨肉瘤佐剂等“局部隔室”路线。这些路线的共同点是：不再试图让细菌在全身代谢上与口服小分子竞争，而是占据解剖上封闭、免疫上可控、剂量上低的区域 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synlogic" data-ref-id="ref-sec-synlogic" title="查看来源 ref-sec-synlogic">[59]</a></sup>。</p>
+<h3 id="22-关键临床阳性结果的证据边界">2.2 关键临床阳性结果的证据边界</h3>
+<table>
+<thead>
+<tr>
+<th>临床进展</th>
+<th>证据口径</th>
+<th>真正被证明的是什么</th>
+<th>没有被证明的是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SYNB1618 Phase 1/2a（NCT03516487）</td>
+<td>同行评审论文 <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup></td>
+<td>口服活菌在人体肠腔内以剂量依赖方式催化 Phe 转化为反式肉桂酸，并可经尿马尿酸（HA）与 D5-Phe 示踪被检测；健康志愿者 56 例与 PKU 患者 14 例，总 N=70</td>
+<td>临床上足够的稳态血浆 Phe 降幅</td>
+</tr>
+<tr>
+<td>SYNB1934 Synpheny-1（NCT04534842）</td>
+<td>同行评审论文 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup></td>
+<td>高活性 PAL 菌株 SYNB1934 使示踪 Phe 的 AUC<sub>0–24</sub> 下降约 43%、空腹血浆 Phe 下降约 40%（95% CI −52% 至 −24%，SYNB1934 臂）；全试验 N=20（11 例 SYNB1618 + 9 例 SYNB1934），15 例完成</td>
+<td>在开放递增期达到 ≥20% 降幅者中，继续治疗能否在撤药对照下维持血 Phe 控制</td>
+</tr>
+<tr>
+<td>SYNB1891 Phase 1（NCT04167137）</td>
+<td>同行评审论文 <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup></td>
+<td>瘤内给药后局部 STING 与 TLR4/MyD88 激活、活检干扰素刺激基因与趋化因子上调；N=32，无全身细菌感染</td>
+<td>单药或联用阿替利珠单抗的客观缓解（0 例 CR/PR，最佳疗效 4 例 SD）</td>
+</tr>
+<tr>
+<td><em>C. novyi</em>-NT + 帕博利珠单抗 Ib（NCT03435952）</td>
+<td>同行评审论文 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup></td>
+<td>瘤内活孢子联合 PD-1 抗体在 N=16 的晚期实体瘤中 ORR 25%（1 CR + 3 PR）、SD 69%、mDOR 10.93 个月；仅 1 例 3 级脓肿 DLT</td>
+<td>任何随机对照优越性；也不能外推到 >8 cm 大瘤负荷</td>
+</tr>
+<tr>
+<td>ZH9 PARADIGM-1（NCT06181266）</td>
+<td>AUA 2026 企业披露 + 试验登记 <sup class="inline-cite"><a href="#ref-ref-prokarium-2026-zh9" data-ref-id="ref-prokarium-2026-zh9" title="查看来源 ref-prokarium-2026-zh9">[66]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup></td>
+<td>22 例给药、0 例 ≥3 级 TRAE、0 例 DLT；12 个月可评估完成者中 91%（10/11）无复发</td>
+<td>同行评审论文、随机对照与长期持久性</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-失败尸检五个必须记住的教训">2.3 失败尸检：五个必须记住的教训</h3>
+<p><strong>教训一：小鼠耐受 ≠ 人类耐受（VNP20009）。</strong> Forbes 等对 VNP20009 的系统复盘与 Broadway 等的全基因组测序指出了四个根因：(1) 人类对革兰氏阴性菌菌血症与 TLR4 信号远比小鼠敏感，治疗窗塌缩；(2) 化学/紫外随机诱变意外造成约 108 kb 的“Suwwan”缺失（涉及 128 个基因）、约 50 个非同义单核苷酸变异以及 <em>purM</em> 区域的 Tn10 倒位，菌株与最初设计不一致；(3) 运动与趋化性受损，主动穿透肿瘤的能力被削弱；(4) 人类肿瘤基质与灌注的异质性远高于均质的小鼠异种移植瘤 <sup class="inline-cite"><a href="#ref-ref-forbes-2010-nrc" data-ref-id="ref-forbes-2010-nrc" title="查看来源 ref-forbes-2010-nrc">[30]</a></sup> <sup class="inline-cite"><a href="#ref-ref-broadway-2014-vnp-genome" data-ref-id="ref-broadway-2014-vnp-genome" title="查看来源 ref-broadway-2014-vnp-genome">[29]</a></sup> <sup class="inline-cite"><a href="#ref-ref-toso-2002-vnp20009" data-ref-id="ref-toso-2002-vnp20009" title="查看来源 ref-toso-2002-vnp20009">[26]</a></sup>。</p>
+<p><strong>教训二：腔内催化与系统疗效需要分别验证（SYNB1934 与 SYNB1020）。</strong> 尿 HA 和 D5-HA 回收量是 SYNB1934 代谢反应发生的指标，血 Phe 则反映吸收、内源蛋白周转与清除的净结果。自由饮食波动、给药与进餐的时间差，以及肠腔清除相对全身 Phe 池的通量不足，都是解释 Synpheny-1 与 Synpheny-3 结果差距的候选假设。公开资料尚无按同期饮食、服药时序、尿 HA 与血 Phe 联合分层的结果，无法给这些机制分配因果权重。SYNB1020 在健康志愿者中观察到氨代谢药效信号，肝硬化患者研究未显示血氨下降。这项经验支持分别检验局部药效和血中疗效 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kurtz-2019-synb1020" data-ref-id="ref-kurtz-2019-synb1020" title="查看来源 ref-kurtz-2019-synb1020">[5]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synb1020" data-ref-id="ref-nct-synb1020" title="查看来源 ref-nct-synb1020">[53]</a></sup>。</p>
+<p><strong>教训三：市场标尺会在你试验期间上移（PKU）。</strong> 在 Synlogic 开发 SYNB1934 的同一时期，BioMarin 的皮下聚乙二醇化苯丙氨酸解氨酶 Palynziq（pegvaliase）已将血 Phe 降至接近正常 <sup class="inline-cite"><a href="#ref-ref-fda-palynziq" data-ref-id="ref-fda-palynziq" title="查看来源 ref-fda-palynziq">[58]</a></sup>；PTC Therapeutics 的口服 Sephience（sepiapterin）于 2025 年 7 月 28 日获 FDA 批准（APHENITY III 期）<sup class="inline-cite"><a href="#ref-ref-fda-sephience" data-ref-id="ref-fda-sephience" title="查看来源 ref-fda-sephience">[63]</a></sup>；Jnana 与 Otsuka 的口服 SLC6A19 抑制剂 JNT-517 进入全球 III 期。高 CFU 口服活菌在疗效与便利性上同时失去差异化，这是比统计学失败更深层的商业失败。</p>
+<p><strong>教训四：持续定植、功能保留和停药清除须分别验证（NOV-001）。</strong> I 期 39 名健康志愿者随机至七组。四个用菌组共 19 人达到定植标准，停止紫菜聚糖 56 天后，仍有 4 人粪便检出工程菌，其他 15 人降到检测限以下。四人的分离株均出现丧失原有条件控制的遗传改变；尽管体外对所用抗生素敏感，短疗程在多数持续定植者中未清除菌株。19 是已定植者分母，39 是包含对照的全期随机分母。接受治疗者的总体持留风险和随访期限仍需更大的研究估计 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-nov001" data-ref-id="ref-nct-nov001" title="查看来源 ref-nct-nov001">[45]</a></sup>。</p>
+<p>IIa 期纳入减重手术后肠源性高草酸尿症（EH）患者，9 例接受 NOV-001，3 例接受安慰剂。定植较 I 期不一致。研究者从 5 名患者的分离株中证实大型水平基因转移，其中有工程株丢失草酸降解及条件遏制功能，也有原生菌获得紫菜聚糖利用功能。预设尿草酸分析的组间差异均未达统计显著。事后分析中，全部用药者相比安慰剂的尿草酸／肌酐比下降 27%（P=0.13）；按治疗后的定植状态分组另有名义信号，该分组受治疗本身和宿主环境影响，适合提出假设 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</p>
+<p><strong>教训五：活菌的“最后一公里”是外科与器械现实（ADXS11-001）。</strong> 减毒李斯特菌 ADXS11-001 曾在 NRG/GOG-0265 II 期（铂耐药宫颈癌）中接受评估，但 2015 年末因手术区域位点出现持续性李斯特菌感染的致命病例被 FDA 临床暂停，2019 年 AIM2CERV III 期又遭 CMC 部分暂停，并在 2021 年商业性终止 <sup class="inline-cite"><a href="#ref-ref-huh-2020-adxs-hpv" data-ref-id="ref-huh-2020-adxs-hpv" title="查看来源 ref-huh-2020-adxs-hpv">[35]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-adxs-aim2cerv" data-ref-id="ref-nct-adxs-aim2cerv" title="查看来源 ref-nct-adxs-aim2cerv">[54]</a></sup>。这一病史提示，疑似深部或器械相关感染时，临床团队要分别判断感染部位、移除病灶或器械的可行性和治疗后是否仍有持续感染。体外药敏提供用药线索，临床疗效需要独立评估。FDA 微生物基因治疗载体指南将抗生素使用作为依产品和人群评估的风险管理议题 <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup>。</p>
+<h3 id="24-公司层面的财务与组织结局">2.4 公司层面的财务与组织结局</h3>
+<p>Synlogic 于 2024 年 2 月 8 日宣布终止 Synpheny-3。公司在独立数据监查委员会（DMC）原定评估前审阅了初步数据，判断试验不太可能达到主要终点，安全性和耐受性未触发终止。试验登记于同年 6 月公布汇总结果，列实际入组 35 例。参与者流程显示随机撤药期有 17 人开始（继续用药 9 人、安慰剂 8 人），登记的疗效结果则报告开放剂量递增期。公开资料仍缺少公司内部审阅的完整材料及随机撤药疗效的组间估计 <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup>。公司随后裁员超过 90%，并于 2026 年 7 月 28 日宣布与 Caldera Therapeutics 签订全股票合并协议，伴随拟议的 2.78 亿美元融资 <sup class="inline-cite"><a href="#ref-ref-sec-synlogic" data-ref-id="ref-sec-synlogic" title="查看来源 ref-sec-synlogic">[59]</a></sup>。Novome 在 4350 万美元 B 轮之后关闭。</p>
+<h3 id="25-关键试验设计细节与读数口径速查">2.5 关键试验设计细节与读数口径速查</h3>
+<p>为避免把不同口径的数字混用，下表把本文反复引用的几项人体研究的设计、分母与可核对口径集中列出：</p>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>设计</th>
+<th>分母（N）</th>
+<th>最关键的读数</th>
+<th>口径提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SYNB1618 I/IIa（NCT03516487）</td>
+<td>单次递增（SAD）+ 多次递增（MAD，最高 TID × 7 天）；健康志愿者 + PKU 患者</td>
+<td>N=70（56 例健康志愿者 + 14 例基线血 Phe ≥600 μM 的 PKU 患者）</td>
+<td>尿 D5-HA 回收随剂量递增；D5-Phe 示踪代谢可测 <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup></td>
+<td>主要证明“腔内催化”，非稳态血 Phe 疗效</td>
+</tr>
+<tr>
+<td>Synpheny-1（NCT04534842）</td>
+<td>II 期，比较 SYNB1618 与 SYNB1934</td>
+<td>N=20（11 例 SYNB1618 + 9 例 SYNB1934；15 例完成）</td>
+<td>SYNB1618 臂示踪 D5-Phe AUC<sub>0–24</sub> −34%、平均空腹血浆 Phe −20%；SYNB1934 臂 −43% 与 −40% <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup></td>
+<td>探索性，臂间无正式检验功效；SYNB1934 臂仅 9 例</td>
+</tr>
+<tr>
+<td>SYNB1891 I 期（NCT04167137）</td>
+<td>瘤内注射，单药 6 个队列 + 联用阿替利珠单抗 2 个队列</td>
+<td>N=32（24 + 8）</td>
+<td>5 例 CRS（单药），1 例 3 级 DLT；4 例 SD；0 CR/PR <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup></td>
+<td>药效学活跃而无缓解</td>
+</tr>
+<tr>
+<td><em>C. novyi</em>-NT 单药（NCT01924689）</td>
+<td>瘤内孢子剂量递增</td>
+<td>N=22 可评估</td>
+<td>MTD 1×10<sup>6</sup> 孢子；9/22 注射病灶缩小；86% SD <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup></td>
+<td>重大 DLT 全部发生在 >8 cm 肿瘤</td>
+</tr>
+<tr>
+<td><em>C. novyi</em>-NT + 帕博利珠单抗（NCT03435952）</td>
+<td>Ib 期，孢子 + 帕博利珠单抗 200 mg Q3W</td>
+<td>N=16</td>
+<td>ORR 25%、SD 69%、mDOR 10.93 个月 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup></td>
+<td>无对照</td>
+</tr>
+<tr>
+<td>ECLIPSE（NCT02004262）</td>
+<td>II b 期随机三臂</td>
+<td>N=213</td>
+<td>mOS 3.7、5.4、4.6 个月（三臂） <sup class="inline-cite"><a href="#ref-ref-le-2019-eclipse" data-ref-id="ref-le-2019-eclipse" title="查看来源 ref-le-2019-eclipse">[34]</a></sup></td>
+<td>未达主要 OS 终点</td>
+</tr>
+<tr>
+<td>SYNB8802 I 期</td>
+<td>健康志愿者饮食诱导研究与减重手术后 EH 研究分别开展</td>
+<td>EH 研究 N=11（7 例用药、4 例安慰剂）</td>
+<td>申办方按药效模型估计，高剂量期间相对安慰剂的尿草酸变化为 −38% <sup class="inline-cite"><a href="#ref-ref-nct-synb8802" data-ref-id="ref-nct-synb8802" title="查看来源 ref-nct-synb8802">[44]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synb8802-rygb" data-ref-id="ref-nct-synb8802-rygb" title="查看来源 ref-nct-synb8802-rygb">[52]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synb8802" data-ref-id="ref-sec-synb8802" title="查看来源 ref-sec-synb8802">[64]</a></sup></td>
+<td>短期住院研究，组间差受饮食控制及模型假设影响</td>
+</tr>
+</tbody>
+</table>
+<p><strong>解读两阶段试验。</strong> 开放递增期回答初始效果有多常见，随机撤药期回答撤除治疗后效果能否维持。Synpheny-3 的方案以血 Phe 下降 ≥20% 定义应答者，撤药期主要疗效分析针对该人群。公开结果显示开放递增期有 6 人在至少一个评估时间点达到这个降幅。随机撤药期的 17 名开始者是参与者流程分母，不能当作达到应答标准的人数。Synpheny-1 的 40% 空腹血 Phe 降幅和 95% CI −52% 至 −24% 是 SYNB1934 臂自己的估计。单臂降幅回答短期生化变化，随机撤药的组间差才回答维持效果。后者还应并列报告开放期完成率及达到临床目标浓度的比例，让读者能判断维持效果覆盖了多少初始患者 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup> <sup class="inline-cite"><a href="#ref-ref-synpheny3-protocol" data-ref-id="ref-synpheny3-protocol" title="查看来源 ref-synpheny3-protocol">[61]</a></sup>。</p>
+<h3 id="26-2002-年以来的方法论教训从能不能杀菌到能不能控制">2.6 2002 年以来的方法论教训：从“能不能杀菌”到“能不能控制”</h3>
+<p>回望整个演进史，可以看到研究重点从“让细菌进入人体并存活”（第一阶段），转到“让细菌在人体里按电路工作”（第二、三阶段），再转到“让细菌在人体里被可靠地控制与撤回”（第四阶段）。这一变化的本质是风险认知的成熟：早期研究者主要担心细菌杀不死肿瘤，后来的研究者更担心细菌杀不死自己。VNP20009 的 MTD 受限于宿主炎症，Synlogic 的 III 期受限于预计疗效，具体机制待验证，Novome 的受限于遏制与 HGT，<em>C. novyi</em>-NT 的受限于瘤内增殖失控，ADXS11-001 的受限于手术部位持续感染；这五类“限制因子”分别对应毒理学、药理学、生态学、肿瘤生物学与外科学五个学科，没有任何一个可以靠单一的基因改造解决，这也是该模态在全库临床成熟度仅得 2 分的根本原因。</p>
+<h2 id="3-分子设计原理与工程参数">3. 分子设计原理与工程参数</h2>
+<h3 id="31-工程细菌的三重核心张力">3.1 工程细菌的三重核心张力</h3>
+<p>工程细菌的设计空间可以压缩成三条相互牵制的张力，任何路线都是在这三条线上选点：</p>
+<ol>
+<li><strong>药效通量 vs 生物遏制</strong>：细菌代谢通量越高（高拷贝质粒、强启动子、更高给药 CFU），越需要遏制；遏制越严（营养缺陷、自毁开关），在体内的生存与表达越弱。SYNB1934 靠双营养缺陷与 <em>Δpks</em> 底盘 <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>，NOV-001 靠专属多糖碳源 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>，两者在通量与遏制之间选了不同的点，也都付出了代价。</li>
+<li><strong>免疫可见度 vs 免疫耐受</strong>：想在肿瘤里点燃 STING/TLR 信号，就要保留 LPS 等病原体相关分子模式；想静脉给药不引发败血症，就要把它们藏起来。iCAP 荚膜隐身与脂质 A 改造正是在这根轴上找“循环中隐身、瘤内显形”的窗口 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup> <sup class="inline-cite"><a href="#ref-ref-leventhal-2020-synb1891" data-ref-id="ref-leventhal-2020-synb1891" title="查看来源 ref-leventhal-2020-synb1891">[10]</a></sup>。</li>
+<li><strong>自主性 vs 可控性</strong>：细菌的价值在于自主繁殖与感知，风险也恰恰在于不可召回。同步裂解电路通过周期性裂解把“种群大小”变成可编程变量；CRISPR 自毁开关则试图把逃逸率压到 10<sup>−9</sup> 以下 <sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup> <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup>。</li>
+</ol>
+<h3 id="32-生物遏制与线路组件的工程细节">3.2 生物遏制与线路组件的工程细节</h3>
+<p><strong>营养缺陷（auxotrophy）。</strong> <em>ΔthyA</em>（胸苷）与 <em>ΔdapA</em>（二氨基庚二酸 DAP）是临床上最成熟的两把锁。Braat 等 2006 年以 <em>ΔthyA</em> 的 IL-10 分泌乳球菌在克罗恩病中首次证明其人体可行性 <sup class="inline-cite"><a href="#ref-ref-braat-2006-il10" data-ref-id="ref-braat-2006-il10" title="查看来源 ref-braat-2006-il10">[38]</a></sup>；SYNB1891 与 SYNB1934 则采用 <em>ΔdapA ΔthyA</em> 双缺陷 <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。局限是：肿瘤坏死碎片富含胸苷，可部分挽救 <em>ΔthyA</em>；单一杀伤开关的逃逸率可达 10<sup>−6</sup>–10<sup>−8</sup>/细胞/代（常经 IS 元件插入），Stirling 等对此做了系统的进化稳定性设计 <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup>。</p>
+<p><strong>多层与 CRISPR 开关。</strong> Chan 等的“Deadman”与“Passcode”开关以逻辑组合要求多个环境信号同时在场，细菌才能存活 <sup class="inline-cite"><a href="#ref-ref-chan-2016-deadman" data-ref-id="ref-chan-2016-deadman" title="查看来源 ref-chan-2016-deadman">[39]</a></sup>；Rottinghaus 等的基于 CRISPR 的开关在小鼠与体外测试中把逃逸频率降到 10<sup>−9</sup> 以下，并保持遗传稳定 <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup>。本文提醒：这些指标来自小鼠与体外，而 NOV-001 的人体数据已证明，实验室里的遏制指标会系统性低估人类生态的复杂度。</p>
+<p><strong>底盘去风险（<em>Δpks</em>）。</strong> 野生型 EcN 带有 <em>pks</em> 岛，合成 DNA 交联性基因毒素<strong>大肠杆菌素（colibactin）</strong>。Nougayrède 等与 Massip 等分别综述并证实了 EcN 的基因毒性与诱变活性；Kalantari 等进一步表明删除 <em>pks</em> 簇后底盘的适应度与 SYNB1934 的药效学不受损 <sup class="inline-cite"><a href="#ref-ref-nougayrede-2021-colibactin" data-ref-id="ref-nougayrede-2021-colibactin" title="查看来源 ref-nougayrede-2021-colibactin">[7]</a></sup> <sup class="inline-cite"><a href="#ref-ref-massip-2019-nissle-colibactin" data-ref-id="ref-massip-2019-nissle-colibactin" title="查看来源 ref-massip-2019-nissle-colibactin">[8]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>。这是“益生菌 ≠ 无风险底盘”的有力例证：当把益生菌当作药物给慢性病患者长期服用时，基因毒性的风险–收益评估必须重做。</p>
+<p><strong>传感器与诊断回路。</strong> 工程细菌也可以只做传感器：Daeffler 等基于硫代硫酸盐/连四硫酸盐感应设计肠道炎症报告菌；Mimee 等的 IMBED 把血红素感应细菌与可吞咽电子胶囊整合；Inda-Webb 等的小于 1.4 cm<sup>3</sup> 胶囊可在体内原位检测不稳定的炎症生物标志物 <sup class="inline-cite"><a href="#ref-ref-daeffler-2017-sensors" data-ref-id="ref-daeffler-2017-sensors" title="查看来源 ref-daeffler-2017-sensors">[16]</a></sup> <sup class="inline-cite"><a href="#ref-ref-mimee-2018-imbed" data-ref-id="ref-mimee-2018-imbed" title="查看来源 ref-mimee-2018-imbed">[17]</a></sup> <sup class="inline-cite"><a href="#ref-ref-indawebb-2023-capsule" data-ref-id="ref-indawebb-2023-capsule" title="查看来源 ref-indawebb-2023-capsule">[18]</a></sup>。它们尚未成为治疗药物，却是未来“感知—响应”闭环给药最重要的前置验证。</p>
+<p><strong>肿瘤归巢与感应—响应线路。</strong> (1) <strong>同步裂解电路</strong>：luxI/luxR 正反馈群体感应与 ΦX174E 裂解蛋白，使菌群在瘤内达到阈值密度时周期性集体裂解、脉冲释放载荷（CD47 纳米抗体、PD-L1/CTLA-4 纳米抗体、CXCL16 等）并重置种群 <sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup> <sup class="inline-cite"><a href="#ref-ref-chowdhury-2019-cd47" data-ref-id="ref-chowdhury-2019-cd47" title="查看来源 ref-chowdhury-2019-cd47">[20]</a></sup> <sup class="inline-cite"><a href="#ref-ref-gurbatri-2020-nanobody" data-ref-id="ref-gurbatri-2020-nanobody" title="查看来源 ref-gurbatri-2020-nanobody">[21]</a></sup>。(2) <strong>环境 AND 门</strong>：Chien 等分别研究乏氧、酸性 pH 和高乳酸传感器，临床前验证的肿瘤 AND 门仅组合乏氧与高乳酸两个输入。酸性 pH 属于单独表征的输入 <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup>。(3) <strong>iCAP 诱导荚膜</strong>：在 IV 循环期把 EcN 包上可调多糖荚膜，使 MTD 提高约 10 倍，进入肿瘤后再脱衣被免疫清除 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup>。(4) <strong>ProCAR</strong>：让工程益生菌在瘤内“喷涂”合成标签（GFP 标签），再用针对标签的通用 CAR-T 攻击，这是细菌×细胞疗法的概念验证（临床前）<sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup>。(5) <strong>新抗原阵列</strong>：Redenti 等在 <em>Nature</em> 2024 报道 EcN 益生菌新抗原递送载体，同样仍属临床前 <sup class="inline-cite"><a href="#ref-ref-redenti-2024-neoantigen" data-ref-id="ref-redenti-2024-neoantigen" title="查看来源 ref-redenti-2024-neoantigen">[25]</a></sup>。</p>
+<p>该双输入设计把乏氧感应与乳酸感应分别连接到两个不同的必需基因，使生长同时依赖两个环境条件。技术上的关键是把“报告蛋白有信号”与“菌群能持续生长”分开验证。单个传感器在体外有响应，并不保证能在活体内区分肿瘤与正常器官；肠道本身也有乏氧区域。对这条路线的后续研究，作者建议同时报告肿瘤菌量、肝脾等非靶器官菌量、两者随时间的变化和载荷功能。肿瘤与正常器官的比值提高可能来自正常器官菌量下降；若瘤内菌量也显著降低，还需验证是否保留足够药效。这些是从小鼠选择性走向人体治疗窗时需要回答的不同问题 <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup>。</p>
+<p><strong>载荷稳定性。</strong> 高拷贝质粒带来超过 10%–20% 的适应度负担，会在肿瘤或肠道里驱动质粒丢失与功能失效突变。临床转化因此要求：基因组单/多拷贝整合（attTn7、λ-Red、CRISPR 敲入）、毒素—抗毒素质粒锁（hok/sok、axe/txe），或把载荷盒与营养缺陷互补绑定。</p>
+<h3 id="33-模态内技术路线工程对比表">3.3 模态内技术路线工程对比表</h3>
+<table>
+<thead>
+<tr>
+<th>技术路线</th>
+<th>代表资产</th>
+<th>底盘与关键改造</th>
+<th>给药与停留</th>
+<th>药理“抓手”</th>
+<th>已知失败/限制</th>
+<th>人体证据口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>肠腔代谢型（非定植）</td>
+<td>SYNB1934、SYNB8802、SYNB1020</td>
+<td>EcN，<em>ΔdapA ΔthyA</em>、PAL/LAAD、草酸降解通路、精氨酸合成</td>
+<td>口服，随餐 TID，数小时通过</td>
+<td>腔内酶通量 × 暴露时间</td>
+<td>系统疗效待确证；重复高剂量可能影响依从性</td>
+<td>同行评审 + 登记 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-lubkowicz-2022-synb8802" data-ref-id="ref-lubkowicz-2022-synb8802" title="查看来源 ref-lubkowicz-2022-synb8802">[6]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kurtz-2019-synb1020" data-ref-id="ref-kurtz-2019-synb1020" title="查看来源 ref-kurtz-2019-synb1020">[5]</a></sup></td>
+</tr>
+<tr>
+<td>可控定植型</td>
+<td>NOV-001（NB1000S + NB2000P）</td>
+<td>人肠共生菌 <em>P. vulgatus</em> + 5 基因草酸降解通路 + 紫菜聚糖碳源</td>
+<td>口服，饮食开关</td>
+<td>低剂量长期驻留</td>
+<td>进化逃逸、HGT、植入不一致</td>
+<td><em>Science</em> 2025 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+</tr>
+<tr>
+<td>局部活菌调控型（STING）</td>
+<td>SYNB1891</td>
+<td>EcN，P<sub>fnrS</sub>-<em>dacA</em> 产 c-di-AMP</td>
+<td>瘤内注射</td>
+<td>局部 STING/TLR4 激活</td>
+<td>单药 0% ORR；CRS</td>
+<td>同行评审 I 期 <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup></td>
+</tr>
+<tr>
+<td>肿瘤自然趋向孢子型</td>
+<td><em>C. novyi</em>-NT</td>
+<td>专性厌氧孢子，<em>Δα-毒素</em></td>
+<td>瘤内注射</td>
+<td>乏氧坏死核萌发溶瘤</td>
+<td>>8 cm 肿瘤脓肿/气性坏疽/败血症</td>
+<td>同行评审 Ib <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup></td>
+</tr>
+<tr>
+<td>减毒沙门氏菌型</td>
+<td>VNP20009、SGN1、Saltikva、ZH9</td>
+<td><em>ΔmsbB ΔpurI</em>；甲硫氨酸酶；IL-2；<em>ΔaroC ΔssaV</em></td>
+<td>IV / IT / 口服 / 膀胱灌注</td>
+<td>免疫佐剂 + 局部载荷</td>
+<td>内毒素、菌株漂移、过度减毒</td>
+<td>论文/登记/会议混合 <sup class="inline-cite"><a href="#ref-ref-heimann-2003-vnp20009" data-ref-id="ref-heimann-2003-vnp20009" title="查看来源 ref-heimann-2003-vnp20009">[27]</a></sup> <sup class="inline-cite"><a href="#ref-ref-batist-2026-saltikva" data-ref-id="ref-batist-2026-saltikva" title="查看来源 ref-batist-2026-saltikva">[36]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup></td>
+</tr>
+<tr>
+<td>减毒李斯特菌型</td>
+<td>ADXS11-001、CRS-207、OST-HER2</td>
+<td><em>ΔactA/ΔinlB</em> 或 <em>prfA</em> 质粒，表达抗原</td>
+<td>静脉</td>
+<td>胞内抗原递呈、细胞免疫</td>
+<td>持续性李斯特菌感染；CMC 暂停</td>
+<td>论文 + 登记 <sup class="inline-cite"><a href="#ref-ref-le-2019-eclipse" data-ref-id="ref-le-2019-eclipse" title="查看来源 ref-le-2019-eclipse">[34]</a></sup> <sup class="inline-cite"><a href="#ref-ref-huh-2020-adxs-hpv" data-ref-id="ref-huh-2020-adxs-hpv" title="查看来源 ref-huh-2020-adxs-hpv">[35]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup></td>
+</tr>
+<tr>
+<td>局部皮肤/创面型</td>
+<td>ATR-12、ATR-04、AUP-16</td>
+<td>工程 <em>S. epidermidis</em>；<em>L. cremoris</em> 共表达 FGF-2/IL-4/CSF-1</td>
+<td>局部涂抹</td>
+<td>局部表达缺失蛋白/细胞因子</td>
+<td>样本小；多为企业披露</td>
+<td>试验登记 <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr04" data-ref-id="ref-nct-atr04" title="查看来源 ref-nct-atr04">[51]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup></td>
+</tr>
+<tr>
+<td>非活体衍生物</td>
+<td>EDV 微细胞（TargomiRs）、OMV</td>
+<td>无核微细胞/外膜囊泡</td>
+<td>静脉</td>
+<td>靶向递送、佐剂</td>
+<td>放弃自主复制与感应</td>
+<td>论文 <sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-线路设计的七项量化抓手作者综合用于评估任何新的工程菌提案">3.4 线路设计的七项量化抓手（作者综合，用于评估任何新的工程菌提案）</h3>
+<ol>
+<li><strong>遏制层数与独立性</strong>：至少两层互不共享失效模式的开关（营养缺陷 + 环境信号门或 CRISPR 自毁），逃逸率相乘而非相加；单层 <em>ΔthyA</em> 或 <em>ΔdapA</em> 的逃逸率约为 10<sup>−6</sup>–10<sup>−8</sup>，已被证明不足以应对大规模暴露 <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup> <sup class="inline-cite"><a href="#ref-ref-chan-2016-deadman" data-ref-id="ref-chan-2016-deadman" title="查看来源 ref-chan-2016-deadman">[39]</a></sup>。</li>
+<li><strong>载荷整合方式</strong>：染色体整合优于质粒；若必须用质粒，要有毒素—抗毒素锁或营养缺陷互补，避免质粒丢失导致的“无药菌”在体内占据位点。</li>
+<li><strong>底盘基因毒性</strong>：对 EcN 衍生菌，<em>pks</em> 缺失应作为默认设计，而非可选项 <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>。</li>
+<li><strong>环境信号特异性</strong>：瘤内应用至少采用乏氧 + 另一个肿瘤特异信号（pH 或乳酸）的 AND 门，以降低肿瘤外泄漏表达 <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup>。</li>
+<li><strong>内毒素管理</strong>：静脉应用必须有内毒素缓解策略（脂质 A 改造或 iCAP 荚膜）；而瘤内/局部应用则要预设 CRS 的监测与处置方案 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup> <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。</li>
+<li><strong>临床感染处置预案</strong>：对存在菌血症或深部感染风险的路线，按产品和宿主风险设计抗生素处置预案并在存在生物膜或外科硬件时重新评估清除；体外药敏（MIC）本身无法确认体内清除，且脱落指南并不规定统一的 MIC 救援门槛 <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</li>
+<li><strong>可测量性</strong>：人体研究里应能区分工程菌与内源菌株（菌株特异 qPCR、宏基因组），否则无法判断 HGT 与定植动力学。</li>
+</ol>
+<p>上述七项构成一份“人体就绪度核对表”；本文认为，截至 2026 年 11 月，没有任何一个在研项目能同时满足全部七项，最接近的是局部隔室化项目，因为它们可以通过解剖封闭同时放宽第 1、5、6 项的压力。</p>
+<h2 id="4-上游支撑技术与递送栈">4. 上游支撑技术与递送栈</h2>
+<h3 id="41-合成生物学电路全模态核心引擎">4.1 合成生物学电路：全模态核心引擎</h3>
+<p><a href="/biomedicine-rd-landscape/technologies/tech-synbio-circuits">合成生物学线路与基因逻辑</a>是支撑该模态功能构建的关键技术：群体感应同步裂解、乏氧/乳酸启动子、营养缺陷锁、CRISPR 自毁开关与诱导型荚膜开关均源于这一技术栈。其工程优化集中于三个方面：（a）<strong>部件正交性</strong>：同一细胞内多个 lux/las/rhl 系统互不串扰；（b）<strong>进化稳定性</strong>：基因线路在人体内大量细胞分裂过程中不被失活突变淘汰（Stirling 等的设计原则）<sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup>；（c）<strong>宿主情境依赖性</strong>：启动子在肠腔、肿瘤与皮肤上的真实表达强度需要体内标定。SYNB1934 的 mPAL 酶是“生物传感器辅助定向进化”的代表性案例：Adolfsen 等用产物响应型报告系统高通量筛选 PAL 变体，显著提高了每个细胞的酶活 <sup class="inline-cite"><a href="#ref-ref-adolfsen-2021-mpal" data-ref-id="ref-adolfsen-2021-mpal" title="查看来源 ref-adolfsen-2021-mpal">[2]</a></sup>。</p>
+<h3 id="42-非活体细菌载体omv-与微细胞">4.2 非活体细菌载体：OMV 与微细胞</h3>
+<p><a href="/biomedicine-rd-landscape/technologies/tech-nonviral-bio-carriers">非病毒生物载体</a>提供了保留“细菌型归巢与佐剂性质、却无复制与感染风险”的路线。EnGeneIC 的靶向微细胞（EDV）在 TargomiRs I 期（NCT02369198，MesomiR 1）中以 EGFR 靶向的 miR-16 模拟物治疗复发性恶性胸膜间皮瘤，van Zandwijk 等报告了人体安全性与部分缓解 <sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup>。外膜囊泡（OMV）同样可以作为疫苗与佐剂载体。代价是：放弃了工程活菌最诱人的“原位自主合成”，递送每剂药物的分子量受限于外部装载，并且回到了与 <a href="/biomedicine-rd-landscape/technologies/tech-lnp-nanoparticle">LNP 与肠外靶向纳米递送</a> 的成本与靶向性竞争。另一种非活体替代路线是 Eligo 的噬菌体衍生衣壳：不使用活的工程细菌，而是向肠道内的原生大肠杆菌原位递送碱基编辑器，规避了工程菌植入与脱落的全部问题，其概念验证发表于 <em>Nature</em> 2024（小鼠）<sup class="inline-cite"><a href="#ref-ref-brodel-2024-eligo" data-ref-id="ref-brodel-2024-eligo" title="查看来源 ref-brodel-2024-eligo">[15]</a></sup>。</p>
+<h3 id="43-细胞制造与生物工艺">4.3 细胞制造与生物工艺</h3>
+<p><a href="/biomedicine-rd-landscape/technologies/tech-cell-manufacturing">细胞与活体产品制造</a>与<a href="/biomedicine-rd-landscape/technologies/tech-continuous-bioprocessing">连续生物工艺</a>影响活菌产品的成本和批间一致性。FDA CBER 2016 年早期 LBP CMC 指南建议在 IND 中提交菌株来源和身份、细胞库及制造过程、纯度、效价与稳定性资料。指南建议采用互补方法确认种和株，表征菌株药敏，视情况评估耐药的可转移性，并记录减毒及药理相关性状的稳定性。这些建议不等于所有产品均须全基因组测序或均须证明不存在毒力岛。本文提出的工程控制是按底盘及作用机制选择全基因组表征、特定毒力因子检测，以及活菌数量之外的转基因功能测定；具体组合需在产品风险评估中论证 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup>。</p>
+<p>该 LBP 指南的范围排除了溶瘤细菌、溶瘤病毒及用于基因治疗的载体。肿瘤项目应先根据治疗目的和作用机制与 CBER 确认 IND 归口。微生物基因治疗载体适用 FDA 的《微生物基因治疗载体建议》，溶瘤细菌可依《病毒或细菌基因治疗及溶瘤产品脱落研究的设计与分析》评估脱落，并就 CMC 与临床前证据和审评部门确认产品特定资料 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</p>
+<h3 id="44-脱落研究环境释放与伴随诊断">4.4 脱落研究、环境释放与伴随诊断</h3>
+<p>FDA 2015 年脱落指南关注产品从患者体内排向外界及接触者暴露的可能性。粪便、尿液、唾液或给药部位分泌物的选取及随访期限由给药途径、组织嗜性、亲本自然传播和既有数据决定；血中药代与组织分布另行回答患者体内暴露。对可复制产品，若检出核酸，通常需要能判断感染性或活性的资料。若已建立 qPCR 与活性试验的关联且信号处于后者检测限或以下，或复杂样本成分使感染性培养不适用，可说明理由后仅用 qPCR 分析；复制缺陷产品也可能适合以 qPCR 为主 <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</p>
+<p>接触者风险依据实际脱落途径及活性证据评估。菌血症或深部感染的临床处置则是患者安全问题。药敏是活菌项目风险评估中的一类资料，体外最低抑菌浓度本身无法确认肠道或病灶内的清除效果。FDA 微生物基因治疗载体指南另行讨论抗生素，适用性取决于产品、给药途径和患者免疫状态 <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup>。</p>
+<h3 id="45-上游技术与具体瓶颈的对应关系">4.5 上游技术与具体瓶颈的对应关系</h3>
+<table>
+<thead>
+<tr>
+<th>上游技术</th>
+<th>本模态里的具体角色</th>
+<th>当前量化瓶颈</th>
+<th>失效时的后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/biomedicine-rd-landscape/technologies/tech-synbio-circuits">合成生物学线路</a></td>
+<td>SLC、AND 门、营养缺陷、CRISPR 开关、iCAP</td>
+<td>遏制逃逸率 10<sup>−6</sup>–10<sup>−9</sup>/细胞/代；人体里 HGT 与进化重排 <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup> <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup></td>
+<td>持续定植、治疗模块丢失 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+</tr>
+<tr>
+<td><a href="/biomedicine-rd-landscape/technologies/tech-nonviral-bio-carriers">非病毒生物载体</a></td>
+<td>OMV、EDV 微细胞、噬菌体衍生衣壳</td>
+<td>装载量与靶向特异性有限；放弃自主复制</td>
+<td>回到传统递送的成本与靶向竞争 <sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup></td>
+</tr>
+<tr>
+<td><a href="/biomedicine-rd-landscape/technologies/tech-cell-manufacturing">细胞与活体产品制造</a></td>
+<td>MCB/WCB、冻干 CFU 稳定性、与风险匹配的遗传表征</td>
+<td>非终端除菌；作者建议同时追踪存活菌量与治疗功能，并依产品适用指南论证效价方案 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup></td>
+<td>放行失败、批间差异</td>
+</tr>
+<tr>
+<td><a href="/biomedicine-rd-landscape/technologies/tech-continuous-bioprocessing">连续生物工艺</a></td>
+<td>厌氧/兼性厌氧高密度发酵与下游冻干</td>
+<td>专性厌氧孢子的萌发率一致性</td>
+<td>剂量不一致，瘤内增殖风险放大</td>
+</tr>
+<tr>
+<td><a href="/biomedicine-rd-landscape/technologies/tech-biomarker-companion-dx">伴随诊断与生物标志物</a></td>
+<td>基线宏基因组分层、肿瘤体积与坏死评分</td>
+<td>缺少预先验证的分层标志物</td>
+<td>个体间植入与安全性差异无法预测</td>
+</tr>
+</tbody>
+</table>
+<h3 id="46-工程成熟度的诚实评估作者综合">4.6 工程成熟度的诚实评估（作者综合）</h3>
+<p>在整个上游工艺与检测链条中，本文认为<strong>最成熟的是发酵与冻干</strong>（成本低、工艺标准化），<strong>最不成熟的是人体里的遏制验证与分层生物标志物</strong>。前者支撑 cmc_scalability=4 的评分，后者是该模态在 2024–2026 年屡次在人体研究中遇到预期外事件的根源。工程菌并不缺乏实现预设功能的体外改造能力，短板在于缺少定量表征其人体内实际行为的测量体系：单菌株追踪、宏基因组 HGT 监测、瘤内菌载量动态与活检配对，目前均没有标准化流程。这一测量缺口也解释了为何临床前领域最活跃的实验室，其高影响因子论文至今几乎都停留在小鼠模型阶段。</p>
+<h2 id="5-跨疾病与器官应用场景">5. 跨疾病与器官应用场景</h2>
+<p>每张决策表先锁定患者、治疗阶段和结局尺度。团队可用表格判断该患者有哪些可比较的证据、做治疗决策需要补什么资料。混合队列和不同终点的研究列作背景。</p>
+<h3 id="51-场景-a现有管理下血-phe-持续升高的成人-pku">5.1 场景 A：现有管理下血 Phe 持续升高的成人 PKU</h3>
+<p><strong>固定患者。</strong> 限 Phe 饮食管理下血 Phe 仍持续高于 600 μmol/L 的成人，准备增加降 Phe 治疗。共同结局为固定时间窗内血 Phe 相对基线变化，以及全体开始治疗者中达到预先设定目标浓度的人数。应答富集后的随机估计用于判断维持期效果，开始治疗者的分母用于判断这一效果能覆盖多少患者。</p>
+<table>
+<thead>
+<tr>
+<th>方案与模态</th>
+<th>血 Phe 证据</th>
+<th>对固定患者的决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SYNB1934，口服工程菌</td>
+<td>Synpheny-1 共 20 例，SYNB1934 臂 9 例，14 天开放试验报告该臂空腹血 Phe −40%（95% CI −52% 至 −24%）。III 期 Synpheny-3 实际入组 35 例，在开放递增期公布部分血 Phe 结果，未报告随机撤药疗效的组间估计 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup></td>
+<td>已停止开发。尿 HA 和示踪 Phe 用于解释腔内药理，维持期血 Phe 控制仍缺确证</td>
+</tr>
+<tr>
+<td>Pegvaliase，皮下酶替代</td>
+<td>标签成人研究将既往治疗降幅达到 ≥20% 者纳入随机撤药疗效人群；第 8 周继续治疗者维持血 Phe 控制，撤药至安慰剂者回升 <sup class="inline-cite"><a href="#ref-ref-fda-palynziq" data-ref-id="ref-fda-palynziq" title="查看来源 ref-fda-palynziq">[58]</a></sup></td>
+<td>符合既有管理下血 Phe >600 μmol/L 的成人标签条件；比较时纳入诱导滴定时长、注射和严重过敏反应管理</td>
+</tr>
+<tr>
+<td>Sepiapterin，口服小分子</td>
+<td>APHENITY 第 2 部分主要分析含开放期血 Phe 降幅 ≥30% 的成人与儿童（每臂 49 人）。第 5、6 周血 Phe 平均变化为 −62.8% 对 +1.4%，属富集后的混龄估计 <sup class="inline-cite"><a href="#ref-ref-fda-sephience" data-ref-id="ref-fda-sephience" title="查看来源 ref-fda-sephience">[63]</a></sup></td>
+<td>标签适用于 sepiapterin 应答者。可在饮食管理背景下评估生化响应，之后看达到目标浓度所需时长和饮食负担</td>
+</tr>
+</tbody>
+</table>
+<p>开放递增期、维持期与起始用药后的时间窗各有不同。比较时可先用同一饮食背景和同样的重复监测规则观察初始血 Phe，再报告达到目标浓度的比例、持续时间，以及因不耐受退出的例数。开放期退出即使缺少后续血样，也会改变初始患者能够持续接受治疗的比例。</p>
+<p><strong>相关开发背景。</strong> JNT-517 为抑制肾近端小管中性氨基酸重吸收的口服小分子。Synpheny-1 的示踪 D5-Phe 可用于评价肠腔反应，具体给药选择仍以本场景的系统血 Phe 控制及患者负担为主要尺度 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup>。</p>
+<h3 id="52-场景-b减重手术后持续肠源性高草酸尿症">5.2 场景 B：减重手术后持续肠源性高草酸尿症</h3>
+<p><strong>固定患者。</strong> 成年人减重手术后因脂肪吸收不良导致 EH，在饮食和结石风险管理相对稳定时仍有尿草酸升高。考虑加用肠腔降草酸治疗，比较开始治疗后首月的重复 24 小时尿草酸相对基线变化，另行随访症状性结石和肾功能。</p>
+<table>
+<thead>
+<tr>
+<th>方案与模态</th>
+<th>同一临床阶段的 24 小时尿草酸证据</th>
+<th>会影响选择的因素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SYNB8802，非定植口服工程菌</td>
+<td>减重手术后患者住院早期试验 7 例用药、4 例安慰剂。申办方的药效模型估计高剂量期相对安慰剂的尿草酸变化为 −38%，分析时窗短于四周 <sup class="inline-cite"><a href="#ref-ref-nct-synb8802-rygb" data-ref-id="ref-nct-synb8802-rygb" title="查看来源 ref-nct-synb8802-rygb">[52]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synb8802" data-ref-id="ref-sec-synb8802" title="查看来源 ref-sec-synb8802">[64]</a></sup></td>
+<td>提供短期活菌药理信号。离开住院饮食控制后，日间变异与用药负担尚待验证</td>
+</tr>
+<tr>
+<td>NOV-001，定植型口服工程菌</td>
+<td>减重手术后患者 IIa 期以 28 天为治疗窗，9 例治疗、3 例安慰剂，预设尿草酸分析均未达显著。尿草酸／肌酐比为事后分析，保留在机制背景，不与 24 小时排泄量合并 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+<td>定植不一致且有 HGT 证据。停药后的菌株持留与治疗期间结石风险是不同问题</td>
+</tr>
+<tr>
+<td>Reloxaliase，口服非活体重组酶</td>
+<td>URIROX-1 随机 115 人，减重手术亚组 40 对 38 人。第 1–4 周几何平均尿草酸较基线下降 21.2% 对 6.0%，模型估计相对安慰剂多降 16.2 个百分点（95% CI 4.2 至 26.7），是层级检验中的次要亚组分析 <sup class="inline-cite"><a href="#ref-ref-lieske-2022-reloxaliase" data-ref-id="ref-lieske-2022-reloxaliase" title="查看来源 ref-lieske-2022-reloxaliase">[65]</a></sup></td>
+<td>提供直接作用于肠腔底物的非活体临床参照，判定是否持久仍需观察排泄量、结石事件与肾功能</td>
+</tr>
+</tbody>
+</table>
+<p>用多次完整的 24 小时尿样估计变化，并记录饮食、肾功能和尿量。尿草酸排泄会随饮食、采样完整性和肾功能变化。降幅一致时，持续结石事件减少才有助于判断能否给患者带来实际收益。原有结石和新发症状也应分别记录，以免把入组前已形成的结石误判成治疗期间的新事件 <sup class="inline-cite"><a href="#ref-ref-lieske-2022-reloxaliase" data-ref-id="ref-lieske-2022-reloxaliase" title="查看来源 ref-lieske-2022-reloxaliase">[65]</a></sup> <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</p>
+<p><strong>相关背景。</strong> SYNB8802 的健康志愿者饮食诱导研究回答生理药效问题。NOV-001 的 −27% 是 IIa 期全用药组相对安慰剂的事后尿草酸／肌酐比分析（P=0.13）。Oxabact ePHex 属 <strong>原发性高草酸尿症</strong>，纳入 25 例，主要终点为<strong>第 52 周血浆草酸相对基线变化</strong>；组间最小二乘均值差 −3.80 μmol/L（95% CI −7.83 至 0.23；P=0.064）。原发性高草酸尿症以肝源性过度生成草酸为病理背景，此试验用于理解该适应证和血浆终点 <sup class="inline-cite"><a href="#ref-ref-nct-synb8802" data-ref-id="ref-nct-synb8802" title="查看来源 ref-nct-synb8802">[44]</a></sup> <sup class="inline-cite"><a href="#ref-ref-lubkowicz-2022-synb8802" data-ref-id="ref-lubkowicz-2022-synb8802" title="查看来源 ref-lubkowicz-2022-synb8802">[6]</a></sup> <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup> <sup class="inline-cite"><a href="#ref-ref-ariceta-2023-ephex" data-ref-id="ref-ariceta-2023-ephex" title="查看来源 ref-ariceta-2023-ephex">[13]</a></sup>。</p>
+<h3 id="53-场景-c含-cis-的-bcg-无应答高危非肌层浸润性膀胱癌">5.3 场景 C：含 CIS 的 BCG 无应答高危非肌层浸润性膀胱癌</h3>
+<p><strong>固定患者。</strong> 足量 BCG 后仍出现原位癌（CIS）、可伴乳头状病灶的成人，已经评估根治性膀胱切除，目前考虑保膀胱方案。共同观察膀胱镜、尿细胞学和必要的活检所判定的完全缓解（CR），以及缓解持续时间（DOR）。固定访视的 CR 和任一时间 CR 都报告时，优先保留各自分母和评估窗口。</p>
+<table>
+<thead>
+<tr>
+<th>方案与模态</th>
+<th>该人群的 CR 与随访口径</th>
+<th>对固定患者的决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ZH9，研究性膀胱灌注活菌</td>
+<td>尚缺单列 BCG 无应答 CIS 的 CR 与 DOR <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup> <sup class="inline-cite"><a href="#ref-ref-prokarium-2026-zh9" data-ref-id="ref-prokarium-2026-zh9" title="查看来源 ref-prokarium-2026-zh9">[66]</a></sup></td>
+<td>评估的是研究资格和安全证据，保膀胱效果仍待匹配队列验证</td>
+</tr>
+<tr>
+<td>Cretostimogene，研究性膀胱灌注溶瘤病毒</td>
+<td>BOND-003 Cohort C，公司披露 83/110（75.5%）任一时间 CR；同一数据截止时有 46% 的患者在治疗后 12 个月处于 CR <sup class="inline-cite"><a href="#ref-ref-sec-cretostimogene-bond003" data-ref-id="ref-sec-cretostimogene-bond003" title="查看来源 ref-sec-cretostimogene-bond003">[67]</a></sup></td>
+<td>单臂数据；确认治疗、基线筛查及随访规则决定读数可用范围</td>
+</tr>
+<tr>
+<td>Adstiladrin，已获批膀胱灌注基因疗法</td>
+<td>单臂 CS-003 中 98 例可评估，CR 51%（50/98），其中 23/50（46%）缓解持续至少 12 个月 <sup class="inline-cite"><a href="#ref-ref-fda-adstiladrin" data-ref-id="ref-fda-adstiladrin" title="查看来源 ref-fda-adstiladrin">[68]</a></sup></td>
+<td>需有灌注和膀胱镜随访条件；标签的人群与所定场景匹配</td>
+</tr>
+<tr>
+<td>Inlexzo，已获批膀胱内缓释化疗</td>
+<td>单臂 SunRISe-1 队列 2 共 83 例，任一时间 CR 82%，其中 51% 的应答者 DOR ≥12 个月；有预定活检和中央病理复核 <sup class="inline-cite"><a href="#ref-ref-fda-inlexzo" data-ref-id="ref-fda-inlexzo" title="查看来源 ref-fda-inlexzo">[69]</a></sup></td>
+<td>把装置留置和取出、膀胱相关风险与组织学复核纳入选择</td>
+</tr>
+</tbody>
+</table>
+<p>DOR 的起点是首次确认缓解，固定月的 CR 则从治疗起算。若要比较 12 个月保膀胱效果，应在同一时间起点把仍处于缓解、进展、接受切除及失访的患者分别计数。尤其需要看持续 CIS 或进展时有无及时转向切除的路径；只统计完成随访者会遗漏这部分患者和风险 <sup class="inline-cite"><a href="#ref-ref-fda-adstiladrin" data-ref-id="ref-fda-adstiladrin" title="查看来源 ref-fda-adstiladrin">[68]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-inlexzo" data-ref-id="ref-fda-inlexzo" title="查看来源 ref-fda-inlexzo">[69]</a></sup>。</p>
+<p><strong>相关背景。</strong> PARADIGM-1 的 22 人给药集混合中危、高危和 BCG 无应答队列。企业报告完成并可评估的 11 人中 10 人在 12 个月时无复发，这是随访完成者的无复发读数。中危人群的 PIVOT-006 比较术后复发，适合用于解释该人群的辅助治疗。两项研究的读数保留各自的疾病阶段与终点 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup> <sup class="inline-cite"><a href="#ref-ref-prokarium-2026-zh9" data-ref-id="ref-prokarium-2026-zh9" title="查看来源 ref-prokarium-2026-zh9">[66]</a></sup>。</p>
+<h3 id="54-场景-d抗-pd-1-后进展的晚期皮肤黑色素瘤">5.4 场景 D：抗 PD-1 后进展的晚期皮肤黑色素瘤</h3>
+<p><strong>固定患者。</strong> 成人不可切除晚期皮肤黑色素瘤，对既往抗 PD-1 治疗原发耐药，尚未接受 CTLA-4 抑制剂，有至少一个可注射病灶及一个可评估的非注射病灶。比较下一线治疗的患者级 RECIST 客观缓解率（ORR）和 DOR，同时记录非注射灶改变。</p>
+<table>
+<thead>
+<tr>
+<th>方案与模态</th>
+<th>可交叉核对的疗效尺度</th>
+<th>对固定患者的决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>瘤内活菌</td>
+<td>现有混合肿瘤研究尚无该患者亚群的 ORR 与 DOR <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup> <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup></td>
+<td>以肿瘤类型和既往用药匹配研究资格，在新研究中同时测注射与非注射病灶</td>
+</tr>
+<tr>
+<td>Tudriqev（RP1）＋纳武利尤单抗，溶瘤病毒联合检查点抑制剂</td>
+<td>标签支持成人抗 PD-1 后进展的黑色素瘤，但本场景同时限定“原发耐药且未用 CTLA-4 抑制剂”的独立 ORR 与 DOR 未在所引标签中单列；广义注册队列数值移至下方背景 <sup class="inline-cite"><a href="#ref-ref-fda-tudriqev" data-ref-id="ref-fda-tudriqev" title="查看来源 ref-fda-tudriqev">[70]</a></sup></td>
+<td>可按标签及可注射性评估选择；估计该患者预期缓解概率仍需匹配亚组，不能直接借用全队列比例</td>
+</tr>
+<tr>
+<td>纳武利尤单抗＋伊匹木单抗，系统性双检查点抑制</td>
+<td>S1616 纳入抗 PD-1/L1 原发耐药且既往未用 CTLA-4 抑制剂者。随机 69 对 23 人，双药对比伊匹木单抗单药的 ORR 为 28% 对 9%，属次要终点 <sup class="inline-cite"><a href="#ref-ref-vanderwalde-2023-s1616" data-ref-id="ref-vanderwalde-2023-s1616" title="查看来源 ref-vanderwalde-2023-s1616">[71]</a></sup></td>
+<td>可覆盖无法逐一注射的病灶；试验中 ≥3 级治疗相关不良事件分别为 57% 和 35%，需把毒性与未注射灶的控制一并考虑</td>
+</tr>
+</tbody>
+</table>
+<p>强化局部免疫治疗的证据重点是患者级缓解和未注射部位是否改变。单个注射灶缩小可能含局部破坏或炎症后的体积变化，与全身肿瘤负荷的变化应分别记录。试验设计还需固定既往 PD-1 暴露、是否用过 CTLA-4 抑制剂及病灶可注射性，才能判断局部递送是否在同一后线阶段增加临床获益 <sup class="inline-cite"><a href="#ref-ref-fda-tudriqev" data-ref-id="ref-fda-tudriqev" title="查看来源 ref-fda-tudriqev">[70]</a></sup> <sup class="inline-cite"><a href="#ref-ref-vanderwalde-2023-s1616" data-ref-id="ref-vanderwalde-2023-s1616" title="查看来源 ref-vanderwalde-2023-s1616">[71]</a></sup>。</p>
+<p><strong>相关背景。</strong> <em>C. novyi</em>-NT ＋帕博利珠单抗的 25% ORR（4/16）来自混合晚期实体瘤 Ib 期单臂试验；SYNB1891 的 0/32 客观缓解来自难治性实体瘤或淋巴瘤 I 期。前者和后者可帮助界定给药可行性与安全事件，后者的局部药效信号尚未对应客观缓解 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup> <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。RP1 联合纳武利尤单抗于 2026 年 8 月 6 日获 FDA 加速批准；IGNYTE 共 140 例，其中 91 例至少有一个非注射病灶者纳入标签疗效分析，ORR 为 24.2%（95% CI 15.8% 至 34.3%），中位 DOR 14.1 个月。该总体估计包含不同抗 PD-1 耐药类型，用于界定注册证据范围，不给固定患者的原发耐药亚群赋值 <sup class="inline-cite"><a href="#ref-ref-fda-tudriqev" data-ref-id="ref-fda-tudriqev" title="查看来源 ref-fda-tudriqev">[70]</a></sup>。</p>
+<h3 id="55-背景证据转移性胰腺导管腺癌的不同治疗线">5.5 背景证据：转移性胰腺导管腺癌的不同治疗线</h3>
+<p>Saltikva 联合 FOLFIRINOX 的研究加扩展用药合计入组 34 人，26 人接受 FOLFIRINOX。在用药超过五次的 20 人中，ORR 70%（均为 PR）、中位 PFS 15.0 个月、中位 OS 20.3 个月。该汇总以治疗后的给药次数选择人群，早期进展或停药者可能被排除。若要估计活菌在这一阶段的增量，应用同一化疗背景作随机对照，自入组起统计事件并报告全部随机患者的 ORR 和 OS <sup class="inline-cite"><a href="#ref-ref-batist-2026-saltikva" data-ref-id="ref-batist-2026-saltikva" title="查看来源 ref-batist-2026-saltikva">[36]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-saltikva" data-ref-id="ref-nct-saltikva" title="查看来源 ref-nct-saltikva">[48]</a></sup>。</p>
+<p>ECLIPSE 评估既往至少接受两线治疗的患者。主要分析中 Cy/GVAX 联合 CRS-207、CRS-207 单药与化疗的中位 OS 分别为 3.7、5.4、4.6 个月，未达主要 OS 终点。此结果反映一个不同治疗阶段的细菌免疫治疗尝试 <sup class="inline-cite"><a href="#ref-ref-le-2019-eclipse" data-ref-id="ref-le-2019-eclipse" title="查看来源 ref-le-2019-eclipse">[34]</a></sup>。</p>
+<h3 id="56-背景证据局部皮肤与创面人群与终点各自独立">5.6 背景证据：局部皮肤与创面（人群与终点各自独立）</h3>
+<ul>
+<li><strong>Netherton 综合征（成人，局部涂抹）</strong>：Azitra ATR-12（ATR12-351，表达 rhLEKTI）Ib 期（NCT06137157；约 12 例成人，每日两次 × 14 天）于 2026 年 7 月完成，企业披露局部安全性/耐受性良好 <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup>；EGFR 抑制剂相关皮疹方面，ATR-04（ATR04-484，NCT06830863）I/II 期自 2025 年开始给药，并于 2026 年末扩展至 KRAS/MEK 抑制剂皮疹与 NF1 <sup class="inline-cite"><a href="#ref-ref-nct-atr04" data-ref-id="ref-nct-atr04" title="查看来源 ref-nct-atr04">[51]</a></sup>。</li>
+<li><strong>神经缺血性糖尿病足溃疡</strong>：Aurealis 的 AUP-16（登记名 AUP12602-C，DIAMEND II 期，NCT06111183）为工程 <em>L. cremoris</em> 共表达 FGF-2、IL-4、CSF-1，每周两次局部涂抹；N=64 随机，企业披露完全愈合 64% vs 20%（按方案 3.2 倍，p&#x3C;0.05；ITT 2.5 倍）；该结果尚未见同行评审论文 <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup>。</li>
+</ul>
+<p><strong>边界</strong>：以上两类人群、终点、疗程均不同，也与 Netherton 的蛋白替代与创面愈合无共同比较基础；样本均小，且为企业披露。</p>
+<h3 id="57-背景证据克罗恩病局部免疫与新发一型糖尿病">5.7 背景证据：克罗恩病局部免疫与新发一型糖尿病</h3>
+<ul>
+<li><strong>克罗恩病。</strong> Braat 等的 I 期研究为工程乳球菌局部递送 IL-10 提供了人体可行性资料。若进入同病同线的比较，需预先固定活动性和背景治疗，以内镜和患者症状的变化判断局部治疗效果 <sup class="inline-cite"><a href="#ref-ref-braat-2006-il10" data-ref-id="ref-braat-2006-il10" title="查看来源 ref-braat-2006-il10">[38]</a></sup>。</li>
+<li><strong>新发一型糖尿病。</strong> AG019 的 Ib 期开放和 IIa 期随机双盲研究考察黏膜免疫耐受，目标器官为胰岛，评估包含 C 肽保留和免疫读数 <sup class="inline-cite"><a href="#ref-ref-mathieu-2024-ag019" data-ref-id="ref-mathieu-2024-ag019" title="查看来源 ref-mathieu-2024-ag019">[14]</a></sup>。</li>
+</ul>
+<h3 id="58-跨场景选择决策矩阵作者综合不含新数据">5.8 跨场景选择决策矩阵（作者综合，不含新数据）</h3>
+<table>
+<thead>
+<tr>
+<th>场景特征</th>
+<th>适合本模态的程度</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>底物或靶点主要位于肠腔（肠源性草酸、肠内毒素）</td>
+<td>中</td>
+<td>腔内通量与病灶位置一致；但仍须证明稳态疗效</td>
+</tr>
+<tr>
+<td>底物来自全身代谢池（PKU、血氨）</td>
+<td>低</td>
+<td>腔内清除仅覆盖饮食/肠循环部分；SYNB1934、SYNB1020 提示局部药效与系统终点应分别验证</td>
+</tr>
+<tr>
+<td>解剖封闭的黏膜腔（膀胱）</td>
+<td>高</td>
+<td>局部暴露、全身暴露低、嵌入既有诊室流程</td>
+</tr>
+<tr>
+<td>皮肤表面与创面</td>
+<td>高</td>
+<td>局部定植、可直接观察、给药依从性高</td>
+</tr>
+<tr>
+<td>实体瘤乏氧坏死核（瘤内注射）</td>
+<td>中</td>
+<td>强溶瘤，但体积与位置决定安全；需要分层</td>
+</tr>
+<tr>
+<td>全身静脉给药治疗转移灶</td>
+<td>低</td>
+<td>内毒素红线；iCAP 仍在小鼠阶段 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup></td>
+</tr>
+<tr>
+<td>需要长期稳定定植的慢病</td>
+<td>低至中</td>
+<td>遏制逃逸与 HGT 已在人体出现</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-关键限制生物学瓶颈与待解问题">6. 关键限制、生物学瓶颈与待解问题</h2>
+<h3 id="61-瓶颈一肠腔化学计量学与过路菌的药效上限">6.1 瓶颈一：肠腔化学计量学与“过路菌”的药效上限</h3>
+<p>肠腔代谢型工程菌的稳态药效可以粗略写成：全身池下降量 ≈ 腔内酶通量 × 菌在肠道的暴露时间 × 底物进入腔内的比例，减去体内池向肠腔的回流。对 Phe 而言，肠腔里只能清除<strong>饮食来源</strong>和<strong>肠肝循环入腔</strong>的那一部分，肌肉蛋白周转向血中持续返还的 Phe 并不经过肠腔；对氨与草酸，同样只有饮食与肠内来源可以被截获。这解释了为什么“尿 HA 回收率”（证明酶在腔内催化了）与“血浆 Phe 稳态下降”（证明系统疗效）之间存在不可忽视的鸿沟 <sup class="inline-cite"><a href="#ref-ref-puurunen-2021-synb1618" data-ref-id="ref-puurunen-2021-synb1618" title="查看来源 ref-puurunen-2021-synb1618">[3]</a></sup> <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup>。本文的综合判断是：腔内过路菌最适合<strong>底物主要来自肠道本身</strong>的疾病（肠源性高草酸尿症、肠内毒素、局部炎症），而不适合底物主要来自全身代谢的疾病。</p>
+<p>克服这一药效上限主要有三条路径：（1）提高每个细胞的酶活，如 mPAL 的生物传感器辅助进化 <sup class="inline-cite"><a href="#ref-ref-adolfsen-2021-mpal" data-ref-id="ref-adolfsen-2021-mpal" title="查看来源 ref-adolfsen-2021-mpal">[2]</a></sup>；（2）延长暴露时间，这正是 NOV-001 追求“可控定植”的动因，但其代价是遏制风险 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>；（3）把疾病重新定义为局部肠黏膜病灶（如 IBD 局部抑炎蛋白分泌），使腔内通量与病灶位置相匹配。</p>
+<h3 id="62-瓶颈二内毒素与全身炎症对静脉活菌的剂量限制">6.2 瓶颈二：内毒素与全身炎症对静脉活菌的剂量限制</h3>
+<p>人类对脂多糖（LPS）和菌血症的耐受阈值远低于小鼠。VNP20009 在 3×10<sup>8</sup> cfu/m<sup>2</sup> 就已触及 MTD，1×10<sup>9</sup> cfu/m<sup>2</sup> 出现 DLT 与炎症细胞因子风暴 <sup class="inline-cite"><a href="#ref-ref-toso-2002-vnp20009" data-ref-id="ref-toso-2002-vnp20009" title="查看来源 ref-toso-2002-vnp20009">[26]</a></sup>。SYNB1891 即便经瘤内注射也在单药组出现 5 例 CRS，含 1 例 3 级 DLT <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。前沿方案有三种：（1）改造脂质 A 降低内毒素毒性，但会同时削弱佐剂强度；（2）iCAP 诱导荚膜，使静脉 MTD 约提高 10 倍，进入肿瘤后再脱衣 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup>；（3）放弃静脉，转用瘤内、膀胱腔内、局部涂抹等隔室化给药，这已是 2024 年后行业的事实选择。</p>
+<h3 id="63-瓶颈三瘤内增殖失控与窄安全窗约束">6.3 瓶颈三：瘤内增殖失控与窄安全窗约束</h3>
+<p><em>C. novyi</em>-NT 的疗效来自对乏氧坏死核的强力溶解，而其风险恰恰来自同一机制：单药 I 期（N=22 可评估）中 MTD 为 1×10<sup>6</sup> 孢子，DLT 包括 4 级败血症（2 例）与 4 级气性坏疽（1 例），<strong>全部发生在 >8 cm 的肿瘤</strong>；还有 ≥3 级肢体脓肿、软组织感染与病理性骨折各 1 例；9/22（41%）注射病灶缩小，SD 86% <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup>。联合帕博利珠单抗的 Ib 期把这一窗口压缩到 1 例 3 级脓肿 DLT，但依然是 N=16 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup>。本文的综合判断：瘤内孢子疗法的临床路径应由<strong>肿瘤体积、坏死分数与解剖位置</strong>预先筛选，这些伴随分层（影像学坏死评分、注射深度控制）比基因改造本身更决定安全性。</p>
+<h3 id="64-瓶颈四遏制逃逸与水平基因转移的人体实证">6.4 瓶颈四：遏制逃逸与水平基因转移的人体实证</h3>
+<p>实验室的较低逃逸频率来自特定试验模型 <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup> <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup>。NOV-001 有两个不同的人体观察：I 期健康志愿者中，持续定植者接受抗生素后多数仍检出菌株，虽分离株在体外有药敏；IIa 期 EH 患者中，分离株测序发现水平基因转移 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。前者提示体外药敏与人体可清除性是不同证据，后者表明某个 DNA 标记可在原产品失去预期功能后继续检出。临床解释需区分原菌株持留、功能丢失和内源菌获得标记，再判断继续观察或处置的必要性。脱落评价本身按产品与传播风险制定 <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup>。</p>
+<h3 id="65-瓶颈五质粒丢失载荷负担与染色体整合">6.5 瓶颈五：质粒丢失、载荷负担与染色体整合</h3>
+<p>高拷贝质粒带来超过 10%–20% 的适应度负担，在肿瘤与肠道里快速丢失或突变失活。临床级菌株因而必须采用染色体整合、毒素—抗毒素质粒锁或营养缺陷互补。SYNB1934 的基因组整合与 <em>Δpks</em> 去风险就是这类设计 <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>。</p>
+<h3 id="66-瓶颈六益生菌底盘并非天然安全">6.6 瓶颈六：益生菌底盘并非“天然安全”</h3>
+<p>Nougayrède 等指出 EcN 的 <em>pks</em> 岛使其具备基因毒性与诱变活性；Massip 等研究了其益生活性与基因毒性的交织 <sup class="inline-cite"><a href="#ref-ref-nougayrede-2021-colibactin" data-ref-id="ref-nougayrede-2021-colibactin" title="查看来源 ref-nougayrede-2021-colibactin">[7]</a></sup> <sup class="inline-cite"><a href="#ref-ref-massip-2019-nissle-colibactin" data-ref-id="ref-massip-2019-nissle-colibactin" title="查看来源 ref-massip-2019-nissle-colibactin">[8]</a></sup>。Kalantari 等证明删除 <em>pks</em> 后底盘性能不受影响 <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>。这是该模态里少数“工程做得对”的去风险案例，但也提醒监管机构：对长期服用的慢性病患者，底盘的长期基因毒性需要独立的风险评估，而不能依据“GRAS 益生菌”的历史安全性直接外推。</p>
+<h3 id="67-瓶颈七支付方与竞争标尺">6.7 瓶颈七：支付方与竞争标尺</h3>
+<p>PKU 是最清晰的反例：Palynziq、Sephience 与 JNT-517 三个竞品在同期抬高了“有效性 + 便利性”的门槛，使高 CFU 口服活菌失去商业空间。局部隔室化路线同样面对既有疗法的竞争：膀胱癌里是 BCG 与溶瘤病毒，皮肤里是外用生物制剂，足溃疡里是创面敷料与生长因子。该模态能够站稳的生态位很少靠单药绝对效力胜出，而是依托给药方便、全身暴露低与制造成本低。</p>
+<h3 id="68-待突破前沿清单">6.8 待突破前沿清单</h3>
+<table>
+<thead>
+<tr>
+<th>前沿</th>
+<th>当前状态</th>
+<th>决定性实验</th>
+<th>失败信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>稳定可控定植</td>
+<td>NOV-001 人体已出现逃逸与 HGT</td>
+<td>多层独立遏制 + 长期宏基因组追踪的 I/II 期</td>
+<td>任一层逃逸导致持续定植</td>
+</tr>
+<tr>
+<td>静脉安全窗</td>
+<td>iCAP 为小鼠数据</td>
+<td>人体内毒素阈值与荚膜诱导物的首次剂量递增</td>
+<td>CRS 与败血症</td>
+</tr>
+<tr>
+<td>瘤内联合检查点</td>
+<td><em>C. novyi</em>-NT + 帕博利珠单抗 Ib（N=16）</td>
+<td>随机、含体积分层的 II 期</td>
+<td>无增益 + 感染事件</td>
+</tr>
+<tr>
+<td>局部抗炎（IBD）</td>
+<td>概念与临床前证据（Braat 等 2006 为 I 期先例）</td>
+<td>随机对照的局部黏膜愈合终点</td>
+<td>无黏膜愈合信号</td>
+</tr>
+<tr>
+<td>通用 CAR-T 靶标喷涂（ProCAR）</td>
+<td>临床前</td>
+<td>人体首次瘤内标签递送与 CAR-T 联用</td>
+<td>标签未在瘤内稳定表达</td>
+</tr>
+</tbody>
+</table>
+<h3 id="69-失败模式树把九项失败映射到根因作者综合">6.9 失败模式树：把九项失败映射到根因（作者综合）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>表层失败</th>
+<th>直接原因</th>
+<th>根本原因</th>
+<th>能否靠基因工程补救</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VNP20009</td>
+<td>无客观缓解</td>
+<td>人体耐受剂量下肿瘤内定植极少（MTD 水平 3 例中仅 1 例检出）</td>
+<td>宿主 TLR4 敏感性 + 随机诱变造成基因组缺失 + 运动性受损 <sup class="inline-cite"><a href="#ref-ref-broadway-2014-vnp-genome" data-ref-id="ref-broadway-2014-vnp-genome" title="查看来源 ref-broadway-2014-vnp-genome">[29]</a></sup></td>
+<td>部分（可重建菌株），但敏感性不可改</td>
+</tr>
+<tr>
+<td>SYNB1020</td>
+<td>肝硬化患者血氨未降</td>
+<td>肠腔氨池相对系统氨池太小</td>
+<td>靶点位置与病理池不匹配 <sup class="inline-cite"><a href="#ref-ref-kurtz-2019-synb1020" data-ref-id="ref-kurtz-2019-synb1020" title="查看来源 ref-kurtz-2019-synb1020">[5]</a></sup></td>
+<td>否</td>
+</tr>
+<tr>
+<td>SYNB1934</td>
+<td>申办方内部审阅后终止 III 期，登记实际入组 35 例</td>
+<td>开放递增期公布部分血 Phe 数据；随机撤药疗效未报告</td>
+<td>自由饮食、给药时序与腔内通量是待验证假设 <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup></td>
+<td>缺少同期暴露、药效和临床终点的联合数据，无法判断能否补救</td>
+</tr>
+<tr>
+<td>SYNB1891</td>
+<td>0 例 CR/PR</td>
+<td>局部 STING 激活不足以克服检查点难治</td>
+<td>单点激动剂的免疫学上限</td>
+<td>部分（联合/多载荷）</td>
+</tr>
+<tr>
+<td>NOV-001</td>
+<td>IIa 期预设尿草酸分析未达显著</td>
+<td>I 期健康志愿者出现持续定植；IIa 期 EH 患者有 HGT</td>
+<td>持留、功能改变与宿主生态差异分别影响解释 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+<td>需证明人体可清除性与疗效能够同时维持</td>
+</tr>
+<tr>
+<td>ADXS11-001</td>
+<td>临床暂停 + 商业终止</td>
+<td>手术部位持续性李斯特菌感染；CMC 暂停</td>
+<td>活菌与外科硬件/生物膜相互作用 <sup class="inline-cite"><a href="#ref-ref-huh-2020-adxs-hpv" data-ref-id="ref-huh-2020-adxs-hpv" title="查看来源 ref-huh-2020-adxs-hpv">[35]</a></sup></td>
+<td>部分</td>
+</tr>
+<tr>
+<td>CRS-207</td>
+<td>ECLIPSE 未达 OS 终点</td>
+<td>后线 PDAC 免疫抑制严重</td>
+<td>人群与终点选择 <sup class="inline-cite"><a href="#ref-ref-le-2019-eclipse" data-ref-id="ref-le-2019-eclipse" title="查看来源 ref-le-2019-eclipse">[34]</a></sup></td>
+<td>否（人群问题）</td>
+</tr>
+<tr>
+<td><em>C. novyi</em>-NT 单药</td>
+<td>大瘤败血症/气性坏疽</td>
+<td>孢子萌发无法在 >8 cm 瘤里被限制</td>
+<td>增殖自主性与瘤负荷耦合 <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup></td>
+<td>靠分层，而非基因</td>
+</tr>
+<tr>
+<td>Oxabact（非工程）</td>
+<td>原发性高草酸尿症 ePHex 未达第 52 周血浆草酸主要终点（P=0.064）</td>
+<td>有定植证据，组间血浆草酸差异未达显著</td>
+<td>试验未确证血浆草酸获益 <sup class="inline-cite"><a href="#ref-ref-ariceta-2023-ephex" data-ref-id="ref-ariceta-2023-ephex" title="查看来源 ref-ariceta-2023-ephex">[13]</a></sup></td>
+<td>同一肾功能分层内仍需验证临床效应</td>
+</tr>
+</tbody>
+</table>
+<p>从这张表可以看到，<strong>九项失败里真正主要由“基因线路不够好”导致的只有一两项</strong>，其余的根因在靶点—病理池匹配、宿主生理学与人群选择。这对未来的立项逻辑有直接含义：在投入线路工程之前，应先用“靶点位置是否与病理池重合、给药区域是否解剖封闭、对手标尺在 III 期读数时会在哪”这三个问题做前置筛选。</p>
+<h2 id="7-当前研究进展与未来-310-年方向">7. 当前研究进展与未来 3–10 年方向</h2>
+<h3 id="71-近期战场20262028局部隔室的小而确定读数">7.1 近期战场（2026–2028）：局部隔室的“小而确定”读数</h3>
+<ul>
+<li><strong>膀胱内灌注</strong>：ZH9 将从 PARADIGM-1 的 22 例走向 II 期，关键看能否获得同行评审的持久性数据以及与 BCG/溶瘤病毒相比的真实世界便利性 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup>。</li>
+<li><strong>局部皮肤与创面</strong>：Azitra 的 ATR-12 与 ATR-04、Aurealis 的 AUP-16 将检验“局部表达缺失蛋白或细胞因子”能否成为工程细菌率先实现商业化的适应症方向 <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr04" data-ref-id="ref-nct-atr04" title="查看来源 ref-nct-atr04">[51]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup>。</li>
+<li><strong>骨肉瘤李斯特菌佐剂</strong>：OS Therapies 的 OST-HER2（登记名 OST31-164，NCT04974008）在已切除肺转移骨肉瘤（N≈41）中披露 12 个月 EFS 33% vs 20%、3 年 OS 72.7% vs 45.8%（p=0.0006）；该公司于 2026 年 1 月启动 BLA 滚动提交，目标加速批准与罕见儿科优先审评券，<strong>截至 2026 年 11 月 FDA 受理与行动状态未决</strong>，全文同行评审亦未见 <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup> <sup class="inline-cite"><a href="#ref-ref-mason-2016-listeria-her2" data-ref-id="ref-mason-2016-listeria-her2" title="查看来源 ref-mason-2016-listeria-her2">[42]</a></sup>。</li>
+<li><strong>SGN1</strong>（NCT05038150、NCT05103345）I/IIa 仍在招募，成熟的同行评审疗效与安全数据尚未发表 <sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup>。</li>
+<li><strong>Saltikva</strong>：需要随机 III 期验证单臂亚组信号 <sup class="inline-cite"><a href="#ref-ref-batist-2026-saltikva" data-ref-id="ref-batist-2026-saltikva" title="查看来源 ref-batist-2026-saltikva">[36]</a></sup>。</li>
+</ul>
+<h3 id="72-中期20282031感应响应闭环与细菌--细胞联用">7.2 中期（2028–2031）：感应—响应闭环与“细菌 + 细胞”联用</h3>
+<ol>
+<li><strong>诊断—治疗一体化</strong>：把 Daeffler/Mimee/Inda-Webb 式的炎症传感器与治疗载荷整合，实现“检测到连四硫酸盐才分泌抗炎肽”的闭环 <sup class="inline-cite"><a href="#ref-ref-daeffler-2017-sensors" data-ref-id="ref-daeffler-2017-sensors" title="查看来源 ref-daeffler-2017-sensors">[16]</a></sup> <sup class="inline-cite"><a href="#ref-ref-mimee-2018-imbed" data-ref-id="ref-mimee-2018-imbed" title="查看来源 ref-mimee-2018-imbed">[17]</a></sup> <sup class="inline-cite"><a href="#ref-ref-indawebb-2023-capsule" data-ref-id="ref-indawebb-2023-capsule" title="查看来源 ref-indawebb-2023-capsule">[18]</a></sup>。</li>
+<li><strong>ProCAR 与新抗原阵列走向人体</strong>：Vincent 等和 Redenti 等的概念需要证明人体瘤内表达稳定性、免疫原性与安全性 <sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup> <sup class="inline-cite"><a href="#ref-ref-redenti-2024-neoantigen" data-ref-id="ref-redenti-2024-neoantigen" title="查看来源 ref-redenti-2024-neoantigen">[25]</a></sup>。</li>
+<li><strong>区分感应证据与选择性证据</strong>。Chien 等表征了乏氧、pH、乳酸三种独立传感器，报道了乏氧与高乳酸双输入的 AND 门临床前验证。临床转化还要区分肿瘤内选择性和患者体内安全性证据 <sup class="inline-cite"><a href="#ref-ref-chien-2022-and-gate" data-ref-id="ref-chien-2022-and-gate" title="查看来源 ref-chien-2022-and-gate">[22]</a></sup>。</li>
+</ol>
+<h3 id="73-远期20312036从活体药物到活体非活体分层平台">7.3 远期（2031–2036）：从“活体药物”到“活体—非活体分层平台”</h3>
+<p>本文的综合判断是，行业将按风险分层：<strong>高风险场景（静脉、长期定植）逐步让位于非活体衍生物（OMV、微细胞、噬菌体衍生衣壳）</strong>；<strong>低风险隔室场景（皮肤、膀胱、局部黏膜）保留活体</strong>。Eligo 的非活体碱基编辑递送与 EDV 微细胞是这种分层的两个先例 <sup class="inline-cite"><a href="#ref-ref-brodel-2024-eligo" data-ref-id="ref-brodel-2024-eligo" title="查看来源 ref-brodel-2024-eligo">[15]</a></sup> <sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup>。同时，微生物群手术式编辑可以与<a href="/biomedicine-rd-landscape/modalities/mic-phage">工程化噬菌体疗法</a>互补：先用噬菌体或衣壳拔除特定菌株，再由<a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome">LBP</a>或工程菌填充功能位。</p>
+<h3 id="74-三个应当警惕的叙事">7.4 三个“应当警惕的叙事”</h3>
+<ul>
+<li><strong>“实验室遏制指标达标 = 临床安全”</strong>：NOV-001 的人体数据否定了这一等式。</li>
+<li><strong>“药效学活跃 = 临床缓解”</strong>：SYNB1891 的 0% ORR 与 SYNB1934 的尿 HA 回收率是同类教训。</li>
+<li><strong>“小样本高 ORR = 疗效”</strong>：Saltikva 的 70%（n=20 亚组）与 <em>C. novyi</em>-NT 的 25%（N=16）都只能算假设生成。</li>
+</ul>
+<h3 id="75-技术就绪度矩阵作者综合截至-2026-年-11-月">7.5 技术就绪度矩阵（作者综合，截至 2026 年 11 月）</h3>
+<table>
+<thead>
+<tr>
+<th>技术元件</th>
+<th>已有最高级别人体证据</th>
+<th>就绪判断</th>
+<th>主要缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>营养缺陷遏制</td>
+<td>I 期以上多项（乳球菌 IL-10、SYNB1891、SYNB1934）<sup class="inline-cite"><a href="#ref-ref-braat-2006-il10" data-ref-id="ref-braat-2006-il10" title="查看来源 ref-braat-2006-il10">[38]</a></sup></td>
+<td>临床可用，但单层不足</td>
+<td>逃逸率与人体长期随访</td>
+</tr>
+<tr>
+<td>CRISPR/多层开关</td>
+<td>小鼠与体外 <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup></td>
+<td>临床前</td>
+<td>人体验证</td>
+</tr>
+<tr>
+<td>同步裂解电路</td>
+<td>小鼠 <sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup></td>
+<td>临床前</td>
+<td>人体内群体感应动力学与脱落</td>
+</tr>
+<tr>
+<td>iCAP 荚膜</td>
+<td>小鼠 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup></td>
+<td>临床前</td>
+<td>内毒素与荚膜诱导物的人体剂量</td>
+</tr>
+<tr>
+<td>ProCAR / 新抗原阵列</td>
+<td>小鼠 <sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup> <sup class="inline-cite"><a href="#ref-ref-redenti-2024-neoantigen" data-ref-id="ref-redenti-2024-neoantigen" title="查看来源 ref-redenti-2024-neoantigen">[25]</a></sup></td>
+<td>临床前</td>
+<td>人体瘤内标签表达</td>
+</tr>
+<tr>
+<td>局部活菌（膀胱、皮肤、创面）</td>
+<td>I/Ib–II 期登记 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup></td>
+<td>早期临床</td>
+<td>同行评审与随机对照</td>
+</tr>
+<tr>
+<td>瘤内孢子 + 检查点</td>
+<td>Ib 期论文 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup></td>
+<td>早期临床</td>
+<td>体积分层、随机化</td>
+</tr>
+<tr>
+<td>非活体衍生物</td>
+<td>I 期论文（EDV）<sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup></td>
+<td>早期临床</td>
+<td>疗效追平活菌</td>
+</tr>
+</tbody>
+</table>
+<h3 id="76-对研发立项的五条实用建议作者综合">7.6 对研发立项的五条实用建议（作者综合）</h3>
+<ol>
+<li><strong>先问“病理池在哪里”</strong>：靶点池若在肠腔外，不要用肠腔过路菌。</li>
+<li><strong>优先隔室化</strong>：膀胱、皮肤与创面是最先能拿到确证读数的地方。</li>
+<li><strong>把遏制当作主要终点之一</strong>：把宏基因组 HGT 监测与逃逸检测写入 I/II 期方案，而不是仅作为 CMC 要求。</li>
+<li><strong>瘤内给药必须有体积与坏死分层</strong>：<em>C. novyi</em>-NT 的重大安全事件全部集中在大瘤。</li>
+<li><strong>用对手的未来标尺设计终点</strong>：PKU 的教训是，标尺会在你的 III 期期间上移。</li>
+</ol>
+<h2 id="8-临床转化商业化与竞争格局">8. 临床转化、商业化与竞争格局</h2>
+<h3 id="81-商业经济学成本优势与适应症选择的错位">8.1 商业经济学：成本优势与适应症选择的错位</h3>
+<p>工程细菌的制造成本优势是真实的：标准微生物发酵与冻干、无需体外病毒转导，COGS 在本库细胞与基因疗法里最低。但商业成败从来不由 COGS 决定，而取决于三件事：<strong>临床差异化、给药场景是否嵌入既有工作流、支付方是否买单</strong>。</p>
+<ul>
+<li>口服肠腔代谢菌（PKU、高草酸尿症）的失败，是“制造便宜但疗效与便利性双输”的典型：对手是已获批的口服小分子与皮下酶替代，而它自己要求高 CFU、随餐 TID 服用 <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-palynziq" data-ref-id="ref-fda-palynziq" title="查看来源 ref-fda-palynziq">[58]</a></sup>。</li>
+<li>膀胱灌注（ZH9）则借用泌尿诊室现有 BCG 灌注流程，每年 4–5 次，具备工作流适配的天然优势；这与溶瘤病毒 Cretostimogene 的商业逻辑相同 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup>。</li>
+<li>局部皮肤/创面类（ATR-12、ATR-04、AUP-16）的商业价值取决于罕见病定价（Netherton 综合征）和糖尿病足这类高成本慢性创面的医保空间；EMA 曾对 AUP-16 授予 PRIME 资格（2024）<sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup>。</li>
+</ul>
+<h3 id="82-全球核心企业与管线竞争图谱截至-2026-年-11-月">8.2 全球核心企业与管线竞争图谱（截至 2026 年 11 月）</h3>
+<table>
+<thead>
+<tr>
+<th>机构</th>
+<th>资产</th>
+<th>底盘/路线</th>
+<th>阶段与状态（本文取证口径）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Synlogic</td>
+<td>SYNB1934、SYNB8802、SYNB1020、SYNB1891</td>
+<td>EcN</td>
+<td>SYNB1934 III 期 2024 年 2 月宣布终止；其余搁置；2026 年 7 月宣布与 Caldera 的合并协议 <sup class="inline-cite"><a href="#ref-ref-sec-synlogic" data-ref-id="ref-sec-synlogic" title="查看来源 ref-sec-synlogic">[59]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup></td>
+</tr>
+<tr>
+<td>Novome</td>
+<td>NOV-001</td>
+<td><em>P. vulgatus</em> + 紫菜聚糖</td>
+<td>I 期健康志愿者出现遏制逃逸；IIa 期 EH 患者定植不一致并有 HGT；公司关闭 <sup class="inline-cite"><a href="#ref-ref-nct-nov001" data-ref-id="ref-nct-nov001" title="查看来源 ref-nct-nov001">[45]</a></sup> <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+</tr>
+<tr>
+<td>BioMed Valley Discoveries</td>
+<td><em>C. novyi</em>-NT</td>
+<td>厌氧孢子</td>
+<td>Ib 期 + 帕博利珠单抗已发表 <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup></td>
+</tr>
+<tr>
+<td>Prokarium</td>
+<td>ZH9</td>
+<td><em>S. enterica</em> Typhi，<em>ΔaroC ΔssaV</em></td>
+<td>I/Ib 期完成，推进 II 期 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup></td>
+</tr>
+<tr>
+<td>OS Therapies</td>
+<td>OST-HER2</td>
+<td><em>L. monocytogenes</em></td>
+<td>BLA 滚动提交于 2026 年 1 月启动，状态未决 <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup></td>
+</tr>
+<tr>
+<td>Saltikva</td>
+<td>Salspera</td>
+<td>口服 <em>S. typhimurium</em>-IL-2</td>
+<td>活跃，谋求 III 期；单臂亚组偏倚 <sup class="inline-cite"><a href="#ref-ref-nct-saltikva" data-ref-id="ref-nct-saltikva" title="查看来源 ref-nct-saltikva">[48]</a></sup></td>
+</tr>
+<tr>
+<td>Guangzhou Sinogen</td>
+<td>SGN1</td>
+<td>VNP20009-M，甲硫氨酸酶</td>
+<td>I/IIa 招募中，缺同行评审数据 <sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup></td>
+</tr>
+<tr>
+<td>Azitra</td>
+<td>ATR-12、ATR-04</td>
+<td>工程 <em>S. epidermidis</em></td>
+<td>Ib 期完成；I/II 期招募 <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr04" data-ref-id="ref-nct-atr04" title="查看来源 ref-nct-atr04">[51]</a></sup></td>
+</tr>
+<tr>
+<td>Aurealis</td>
+<td>AUP-16</td>
+<td>工程 <em>L. cremoris</em></td>
+<td>II 期完成，企业披露阳性 <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup></td>
+</tr>
+<tr>
+<td>Precigen ActoBio</td>
+<td>AG019</td>
+<td>口服 <em>L. lactis</em>（人胰岛素原 + IL-10）</td>
+<td>新发 T1D Ib/IIa 期已发表 <sup class="inline-cite"><a href="#ref-ref-mathieu-2024-ag019" data-ref-id="ref-mathieu-2024-ag019" title="查看来源 ref-mathieu-2024-ag019">[14]</a></sup></td>
+</tr>
+<tr>
+<td>EnGeneIC</td>
+<td>EDV 微细胞</td>
+<td>靶向无核微细胞</td>
+<td>I 期已发表 <sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup></td>
+</tr>
+<tr>
+<td>Eligo Bioscience</td>
+<td>噬菌体衍生衣壳</td>
+<td>非活体</td>
+<td>小鼠 <em>Nature</em> 2024 <sup class="inline-cite"><a href="#ref-ref-brodel-2024-eligo" data-ref-id="ref-brodel-2024-eligo" title="查看来源 ref-brodel-2024-eligo">[15]</a></sup></td>
+</tr>
+<tr>
+<td>历史退出者</td>
+<td>ADXS11-001、CRS-207</td>
+<td>李斯特菌</td>
+<td>2021 年前后终止 <sup class="inline-cite"><a href="#ref-ref-huh-2020-adxs-hpv" data-ref-id="ref-huh-2020-adxs-hpv" title="查看来源 ref-huh-2020-adxs-hpv">[35]</a></sup> <sup class="inline-cite"><a href="#ref-ref-le-2019-eclipse" data-ref-id="ref-le-2019-eclipse" title="查看来源 ref-le-2019-eclipse">[34]</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="83-clean-room-知识产权生物安全与监管门槛">8.3 Clean-Room 知识产权、生物安全与监管门槛</h3>
+<p>在 Clean-Room 三层口径下，本模态的“资产”必须分别审计：<strong>代码层</strong>（线路设计、基因序列与工具链，如 attTn7 整合工具）；<strong>权重/生物材料层</strong>（工程菌株、质粒、主细胞库，它们受材料转移协议与专利保护，不能自由转让）；<strong>数据层</strong>（临床与基准数据）。对工程菌，更关键的是**方法权利要求自由实施（Method-Claim FTO）**与序列自由实施（Sequence FTO）的区分：营养缺陷型、群体感应裂解电路、iCAP 与新抗原递送等均有学术机构与企业的专利覆盖，序列层面的避让并不意味着方法权利要求层面自由。本文不给出任何“100% FTO”结论，且未对特定司法辖区的权利要求做审查。</p>
+<p>监管上，按用途区分早期 LBP CMC、微生物基因治疗载体与溶瘤产品的脱落指南。机构生物安全审查与环境评估分别取决于研究及产品的适用规则。NOV-001 的结果为持续定植产品讨论人体随访、菌株身份和停药后可清除性提供了实例；观察期及监测项目应依据风险和试验设计确定 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup> <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</p>
+<h3 id="84-估值与资本周期的三个观察本文作者综合">8.4 估值与资本周期的三个观察（本文作者综合）</h3>
+<ol>
+<li>肠腔代谢菌的资本周期短而陡：Synlogic 一次 III 期失败即裁员超九成，Novome 在 B 轮后关闭 <sup class="inline-cite"><a href="#ref-ref-sec-synlogic" data-ref-id="ref-sec-synlogic" title="查看来源 ref-sec-synlogic">[59]</a></sup>。</li>
+<li>局部隔室化资产的早期临床验证节点样本更小、周期更短（22 例、64 例、41 例的数据），这既降低了融资门槛，也容易产生<strong>小样本乐观偏倚</strong>。</li>
+<li>监管上“加速批准”对罕见儿科（OST-HER2）更友好，但依赖外部对照与替代终点的可靠性；其最终是否被受理尚无公开信息。</li>
+</ol>
+<h3 id="85-未来-1224-个月的催化剂清单截至-2026-年-11-月均为待发生非已发生">8.5 未来 12–24 个月的催化剂清单（截至 2026 年 11 月；均为“待发生”，非已发生）</h3>
+<table>
+<thead>
+<tr>
+<th>催化剂</th>
+<th>预期事件</th>
+<th>为什么重要</th>
+<th>不确定性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OST-HER2 的 BLA</td>
+<td>FDA 受理决定与后续行动</td>
+<td>将成为第一个基于李斯特菌的现代细菌类生物药获批候选</td>
+<td>受理与行动状态未知 <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup></td>
+</tr>
+<tr>
+<td>ZH9 II 期启动</td>
+<td>中危/高危/BCG 无应答的入组设计</td>
+<td>决定是否能与溶瘤病毒形成可比较的终点</td>
+<td>会议数据未同行评审 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup></td>
+</tr>
+<tr>
+<td>ATR-04 扩展队列</td>
+<td>KRAS/MEK 抑制剂皮疹与 NF1 的读数</td>
+<td>验证局部活菌用于靶向药物相关皮肤毒性</td>
+<td>小样本 <sup class="inline-cite"><a href="#ref-ref-nct-atr04" data-ref-id="ref-nct-atr04" title="查看来源 ref-nct-atr04">[51]</a></sup></td>
+</tr>
+<tr>
+<td>SGN1 I/IIa 数据</td>
+<td>成熟的同行评审或大会披露</td>
+<td>甲硫氨酸耗竭 + 检查点联用的首次人体证据</td>
+<td>尚无成熟数据 <sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup></td>
+</tr>
+<tr>
+<td>Saltikva 的 III 期设计</td>
+<td>随机对照方案公布</td>
+<td>检验单臂亚组偏倚</td>
+<td>融资与监管路径未知 <sup class="inline-cite"><a href="#ref-ref-nct-saltikva" data-ref-id="ref-nct-saltikva" title="查看来源 ref-nct-saltikva">[48]</a></sup></td>
+</tr>
+<tr>
+<td>Synlogic–Caldera 合并后的资产处置</td>
+<td>工程菌资产的保留或出售</td>
+<td>判断 EcN 平台是否还有后续主体</td>
+<td>公司披露有限 <sup class="inline-cite"><a href="#ref-ref-sec-synlogic" data-ref-id="ref-sec-synlogic" title="查看来源 ref-sec-synlogic">[59]</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="86-如何判读下一个读数七个检查问题作者综合">8.6 如何判读下一个读数：七个检查问题（作者综合）</h3>
+<ol>
+<li>分母是全体入组者还是预选子集？（Saltikva、Synpheny-3 的富集设计）</li>
+<li>终点是药效学替代指标，还是临床终点？（尿 HA 与血 Phe；STING 基因上调与 ORR）</li>
+<li>是否有对照？（Ib 期 N=16 无对照）</li>
+<li>是否有同行评审全文，还是会议/企业披露？（ZH9、ATR-12、AUP-16）</li>
+<li>是否包含对 HGT、遏制逃逸与脱落的人体监测？（NOV-001 之后应成为标配）</li>
+<li>肿瘤体积、坏死与注射深度是否分层？（<em>C. novyi</em>-NT）</li>
+<li>同期对手标尺在读数时位于何处？（PKU 的 Palynziq、Sephience、JNT-517；NMIBC 的溶瘤病毒与 BCG）</li>
+</ol>
+<h3 id="87-与相邻模态的商业互补与替代关系作者综合">8.7 与相邻模态的商业互补与替代关系（作者综合）</h3>
+<ul>
+<li><strong>相对溶瘤病毒</strong>：在膀胱与皮肤等局部场景，工程细菌与<a href="/biomedicine-rd-landscape/modalities/mic-oncolytic-virus">溶瘤病毒</a>争夺同一类诊室流程；细菌的优势是发酵 COGS 低、可用抗生素回收（具体储运条件因菌株而异，本文不作定量断言）；病毒的优势是 III 期数据领先，Cretostimogene 已有 BOND-003 与 PIVOT-006 两项 III 期阳性读数。ZH9 因此更可能以“便利性与不依赖 BCG”而非“更高疗效”作为差异化叙事 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup>。</li>
+<li><strong>相对 LBP</strong>：<a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome">活体菌群与 LBP 疗法</a>已经走通了 FDA 对活体生物药的 CMC 与临床路径，本模态在监管上可以借鉴其 CMC 框架，但无法借鉴其“非转基因”的安全叙事；两者在肠道里更像上下游关系：LBP 重建生态位，工程菌执行精准功能 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup>。</li>
+<li><strong>相对噬菌体</strong>：<a href="/biomedicine-rd-landscape/modalities/mic-phage">噬菌体</a>与本模态都属于“活体抗菌/微生态编辑”的工具，但噬菌体通过清除特定菌株改变生态，工程菌通过添加功能改变生态；二者联用的“先拔除、后填充”是合理但尚未有人体数据的设想。</li>
+<li><strong>相对细胞治疗</strong>：<a href="/biomedicine-rd-landscape/modalities/cell-car-t">CAR-T</a>提供强杀伤但进不去实体瘤核心；细菌能进去却缺乏特异杀伤。ProCAR 把两者拼接，是目前最具想象力也最远离临床的组合 <sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup>。</li>
+</ul>
+<p>总体判断：本模态在商业上更可能以局部专科产品和联合治疗协同组件的形式存在，难以像 CAR-T 那样形成独立的大品类。因此，在投资与立项评估中，需要把估值锚定在单一适应症可预期的小规模现金流上，而非平台型技术的远期期权。</p>
+<h2 id="9-学术评议争议焦点与开放问题">9. 学术评议、争议焦点与开放问题</h2>
+<p><strong>证据分层声明</strong>：本节将（A）论文主结论、（B）FDA 标签/指南现实、（C）本文综合判断严格分开；专家姓名仅在能够锚定到已验证 PMID 的论文作者的范围内引用，不代表这些专家个人持有（C）部分的观点。</p>
+<h3 id="91-论文主结论锚定的专家判断">9.1 论文主结论锚定的专家判断</h3>
+<table>
+<thead>
+<tr>
+<th>专家/团队（论文）</th>
+<th>（A）论文主结论</th>
+<th>证据口径与局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Din MO 等（<em>Nature</em> 2016）<sup class="inline-cite"><a href="#ref-ref-din-2016-slc" data-ref-id="ref-din-2016-slc" title="查看来源 ref-din-2016-slc">[19]</a></sup></td>
+<td>群体感应同步裂解电路可在小鼠肿瘤内实现周期性裂解释放载荷</td>
+<td>小鼠；奠定电路概念，未验证人体</td>
+</tr>
+<tr>
+<td>Chowdhury S 等（<em>Nat Med</em> 2019）<sup class="inline-cite"><a href="#ref-ref-chowdhury-2019-cd47" data-ref-id="ref-chowdhury-2019-cd47" title="查看来源 ref-chowdhury-2019-cd47">[20]</a></sup></td>
+<td>可编程细菌释放抗 CD47 纳米抗体，诱导持久肿瘤消退与系统抗肿瘤免疫</td>
+<td>小鼠</td>
+</tr>
+<tr>
+<td>Gurbatri CR 等（<em>Sci Transl Med</em> 2020）<sup class="inline-cite"><a href="#ref-ref-gurbatri-2020-nanobody" data-ref-id="ref-gurbatri-2020-nanobody" title="查看来源 ref-gurbatri-2020-nanobody">[21]</a></sup></td>
+<td>工程益生菌可局部递送检查点阻断纳米抗体</td>
+<td>小鼠</td>
+</tr>
+<tr>
+<td>Harimoto T 等（<em>Nat Biotechnol</em> 2022）<sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup></td>
+<td>可编程荚膜改善静脉递送并提高耐受剂量</td>
+<td>小鼠</td>
+</tr>
+<tr>
+<td>Vincent RL 等（<em>Science</em> 2023）<sup class="inline-cite"><a href="#ref-ref-vincent-2023-procar" data-ref-id="ref-vincent-2023-procar" title="查看来源 ref-vincent-2023-procar">[24]</a></sup></td>
+<td>益生菌引导 CAR-T 靶向实体瘤</td>
+<td>小鼠</td>
+</tr>
+<tr>
+<td>Luke JJ 等（<em>Clin Cancer Res</em> 2023）<sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup></td>
+<td>SYNB1891 瘤内给药局部 STING 激活、可控</td>
+<td>I 期，N=32，0 例 CR/PR</td>
+</tr>
+<tr>
+<td>Vockley J 等（<em>Nat Metab</em> 2023）<sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup></td>
+<td>SYNB1934 臂示踪 Phe 与空腹血浆 Phe 分别下降 43% 和 40%</td>
+<td>II 期共 20 例，SYNB1934 臂 9 例，全研究 15 例完成</td>
+</tr>
+<tr>
+<td>Whitaker WR 等（<em>Science</em> 2025）<sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></td>
+<td>健康志愿者有停用紫菜聚糖后仍定植的案例；EH 患者的菌株分离与测序发现 HGT</td>
+<td>I 期 39 名健康志愿者随机，19 人达到定植标准，4 人持续检出；IIa 期 9 人治疗、3 人安慰剂，预设尿草酸分析未达显著</td>
+</tr>
+<tr>
+<td>Nelson BE、Janku F 等（<em>Clin Cancer Res</em> 2025）<sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup> <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup></td>
+<td><em>C. novyi</em>-NT 联合帕博利珠单抗可行，ORR 25%（N=16）</td>
+<td>Ib 期，无对照</td>
+</tr>
+<tr>
+<td>Forbes NS（<em>Nat Rev Cancer</em> 2010；<em>JITC</em> 2018）<sup class="inline-cite"><a href="#ref-ref-forbes-2010-nrc" data-ref-id="ref-forbes-2010-nrc" title="查看来源 ref-forbes-2010-nrc">[30]</a></sup> <sup class="inline-cite"><a href="#ref-ref-forbes-2018-whitepaper" data-ref-id="ref-forbes-2018-whitepaper" title="查看来源 ref-forbes-2018-whitepaper">[31]</a></sup></td>
+<td>细菌抗癌疗法需要系统解决毒性、穿透与遏制</td>
+<td>综述/白皮书</td>
+</tr>
+</tbody>
+</table>
+<h3 id="92-fda-文件与标签现实b">9.2 FDA 文件与标签现实（B）</h3>
+<ul>
+<li>FDA CBER《早期 LBP 临床试验 CMC 信息》（2016）涵盖身份、细胞库、制造、纯度、效价、药敏与稳定性等资料。基因治疗载体和溶瘤细菌排除在其范围外。微生物基因治疗载体有独立的 IND 指南 <sup class="inline-cite"><a href="#ref-ref-fda-lbp-cmc-2016" data-ref-id="ref-fda-lbp-cmc-2016" title="查看来源 ref-fda-lbp-cmc-2016">[56]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup>。</li>
+<li>FDA《脱落研究设计与分析》（2015）适用于细菌或病毒基因治疗及溶瘤产品，区分对外脱落与体内生物分布，并按复制能力、样本和方法性能选择分析策略。抗生素的使用属于微生物基因治疗载体指南按风险讨论的临床管理内容 <sup class="inline-cite"><a href="#ref-ref-fda-shedding-2015" data-ref-id="ref-fda-shedding-2015" title="查看来源 ref-fda-shedding-2015">[57]</a></sup> <sup class="inline-cite"><a href="#ref-ref-fda-mvgt-2016" data-ref-id="ref-fda-mvgt-2016" title="查看来源 ref-fda-mvgt-2016">[62]</a></sup>。</li>
+<li>Palynziq（BLA 761079）是 PKU 里已获批的皮下酶替代标准，说明高 CFU 口服活菌在 PKU 上面对的是已经存在的获批对手 <sup class="inline-cite"><a href="#ref-ref-fda-palynziq" data-ref-id="ref-fda-palynziq" title="查看来源 ref-fda-palynziq">[58]</a></sup>。</li>
+<li><strong>截至 2026 年 11 月，基因线路工程细菌药物仍在临床开发中</strong>；OST-HER2 的 BLA 状态仍待 FDA 受理/行动。</li>
+</ul>
+<h3 id="93-四大核心争议本文构建的争议框架属c">9.3 四大核心争议（本文构建的争议框架，属（C））</h3>
+<p><strong>争议一：肠腔代谢菌是死路，还是“方案错了”？</strong> 悲观观点认为 SYNB1934 与 NOV-001 证明了该路线无解；乐观观点认为 PKU 是错误的靶点，肠源性高草酸尿症这类底物源自肠内的疾病仍有机会（SYNB8802 的 N=11 信号 −38%）<sup class="inline-cite"><a href="#ref-ref-nct-synb8802-rygb" data-ref-id="ref-nct-synb8802-rygb" title="查看来源 ref-nct-synb8802-rygb">[52]</a></sup>。本文倾向于后一种，但必须强调 N=11 只是“有信号”。</p>
+<p><strong>争议二：活体遏制是否可以被工程化到“足够好”？</strong> Stirling 与 Rottinghaus 的设计表明实验室可达到 10<sup>−9</sup> 以下，但 NOV-001 的人体数据显示生态与进化压力是另一个量级 <sup class="inline-cite"><a href="#ref-ref-stirling-2017-killswitch" data-ref-id="ref-stirling-2017-killswitch" title="查看来源 ref-stirling-2017-killswitch">[40]</a></sup> <sup class="inline-cite"><a href="#ref-ref-rottinghaus-2022-crispr" data-ref-id="ref-rottinghaus-2022-crispr" title="查看来源 ref-rottinghaus-2022-crispr">[41]</a></sup> <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。本文的判断是：在遏制策略获得人体多层验证之前，定植型工程菌的监管门槛将保持很高。</p>
+<p><strong>争议三：瘤内活菌应该追求“更强”还是“更安全”？</strong> <em>C. novyi</em>-NT 的强溶瘤与 >8 cm 瘤的败血症风险是同一枚硬币的两面 <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup>。一派主张继续增强免疫激动（如 STING 路线），另一派主张通过体积分层与联合检查点压低风险；SYNB1891 的 0% ORR 对前一派是否定性提示 <sup class="inline-cite"><a href="#ref-ref-luke-2023-synb1891" data-ref-id="ref-luke-2023-synb1891" title="查看来源 ref-luke-2023-synb1891">[11]</a></sup>。</p>
+<p><strong>争议四：基因毒性与“益生菌豁免”。</strong> <em>pks</em> 的存在使 EcN 底盘的长期安全性成为前提性问题；是否所有 EcN 衍生药物都应去除 <em>pks</em>，监管上尚无明确要求 <sup class="inline-cite"><a href="#ref-ref-nougayrede-2021-colibactin" data-ref-id="ref-nougayrede-2021-colibactin" title="查看来源 ref-nougayrede-2021-colibactin">[7]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kalantari-2023-pks" data-ref-id="ref-kalantari-2023-pks" title="查看来源 ref-kalantari-2023-pks">[9]</a></sup>。</p>
+<h3 id="94-20272031-年六大决定性开放问题">9.4 2027–2031 年六大决定性开放问题</h3>
+<ol>
+<li><strong>ZH9 的 II 期</strong>能否在中危/高危/BCG 无应答中给出同行评审的持久性数据，并与溶瘤病毒形成可比较的终点？<sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup></li>
+<li><strong>OST-HER2 的 BLA</strong> 能否被 FDA 受理并获加速批准，加速批准后的确证性试验如何设计？<sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup></li>
+<li><strong>SGN1 的 I/IIa 期</strong>成熟数据能否证明甲硫氨酸耗竭 + 检查点上调的人体可行性？<sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup></li>
+<li><strong>任何定植型工程菌</strong>能否在人体里实现多层遏制且无 HGT？<sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup></li>
+<li><strong>静脉工程菌</strong>（iCAP 等）能否首次在人体显示足够高的耐受剂量与瘤内增殖？<sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup></li>
+<li>**非活体路线（OMV、微细胞、噬菌体衍生衣壳）**能否在疗效上追平工程活菌，同时保持安全性？<sup class="inline-cite"><a href="#ref-ref-vanzandwijk-2017-targomir" data-ref-id="ref-vanzandwijk-2017-targomir" title="查看来源 ref-vanzandwijk-2017-targomir">[37]</a></sup> <sup class="inline-cite"><a href="#ref-ref-brodel-2024-eligo" data-ref-id="ref-brodel-2024-eligo" title="查看来源 ref-brodel-2024-eligo">[15]</a></sup></li>
+</ol>
+<h3 id="95-未解决与未披露事项保持未披露不外推">9.5 未解决与未披露事项（保持“未披露”，不外推）</h3>
+<ol>
+<li>Synpheny-3 已登记实际入组 35 例及开放递增期疗效数据。仍缺公司的内部期中审阅材料、随机撤药疗效组间估计，以及尿 HA 与血 Phe 的患者级对应关系 <sup class="inline-cite"><a href="#ref-ref-nct-synpheny3" data-ref-id="ref-nct-synpheny3" title="查看来源 ref-nct-synpheny3">[43]</a></sup> <sup class="inline-cite"><a href="#ref-ref-sec-synpheny3-stop" data-ref-id="ref-sec-synpheny3-stop" title="查看来源 ref-sec-synpheny3-stop">[60]</a></sup>。</li>
+<li>SGN1 的成熟 I/IIa 期疗效/MTD/安全性尚未在同行评审期刊发表 <sup class="inline-cite"><a href="#ref-ref-nct-sgn1" data-ref-id="ref-nct-sgn1" title="查看来源 ref-nct-sgn1">[55]</a></sup>。</li>
+<li>OST-HER2 的 BLA 受理与行动状态在 2026 年 11 月仍待定 <sup class="inline-cite"><a href="#ref-ref-nct-ost-her2" data-ref-id="ref-nct-ost-her2" title="查看来源 ref-nct-ost-her2">[46]</a></sup>。</li>
+<li>NOV-001 两期的招募、分组与尿草酸主要比较已可从全文核对。尚未确定停用后持续定植的长期转归、HGT 在不同 EH 病因中的频率及其对结石复发的影响 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</li>
+<li>ZH9、ATR-12、AUP-16 的结果为会议或企业披露，尚无同行评审全文 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-atr12" data-ref-id="ref-nct-atr12" title="查看来源 ref-nct-atr12">[50]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nct-aurealis" data-ref-id="ref-nct-aurealis" title="查看来源 ref-nct-aurealis">[49]</a></sup>。</li>
+<li>动物（犬）HER2 李斯特菌研究支持了 OST-HER2 的免疫学合理性，但并不等于人体疗效证明 <sup class="inline-cite"><a href="#ref-ref-mason-2016-listeria-her2" data-ref-id="ref-mason-2016-listeria-her2" title="查看来源 ref-mason-2016-listeria-her2">[42]</a></sup>。</li>
+</ol>
+<h3 id="96-五条可证伪的判断本文作者综合属c">9.6 五条可证伪的判断（本文作者综合，属（C））</h3>
+<p>为了让上述判断可以被后来的数据检验，本文把核心观点写成可证伪的形式：</p>
+<ol>
+<li><strong>预测一</strong>：在 2028 年底之前，任何仅靠口服非定植工程菌治疗全身代谢病（血浆底物为终点）的 III 期试验，都不会在随机对照中击败同期已获批的口服小分子。证伪条件：出现一项阳性随机 III 期。依据：SYNB1934、SYNB1020 的结果与 PKU 对手标尺 <sup class="inline-cite"><a href="#ref-ref-vockley-2023-synpheny1" data-ref-id="ref-vockley-2023-synpheny1" title="查看来源 ref-vockley-2023-synpheny1">[4]</a></sup> <sup class="inline-cite"><a href="#ref-ref-kurtz-2019-synb1020" data-ref-id="ref-kurtz-2019-synb1020" title="查看来源 ref-kurtz-2019-synb1020">[5]</a></sup>。</li>
+<li><strong>预测二</strong>：膀胱灌注类细菌（ZH9）在 II 期若能获得同行评审的 12 个月以上持久性数据，将成为本模态最先进入注册路径的资产之一。证伪条件：II 期数据显示 12 个月无复发率显著低于当前 I/Ib 期会议披露的水平 <sup class="inline-cite"><a href="#ref-ref-nct-zh9" data-ref-id="ref-nct-zh9" title="查看来源 ref-nct-zh9">[47]</a></sup>。</li>
+<li><strong>预测三</strong>：定植型工程菌的持久疗效，需要在人体验证功能保持与停药可清除性。可检验结果：追踪同一受试者的产品标记、菌株身份和药效读数，确定这些读数何时分离及分离是否先于疗效降低。依据：NOV-001 的人体结果 <sup class="inline-cite"><a href="#ref-ref-whitaker-2025-nov001" data-ref-id="ref-whitaker-2025-nov001" title="查看来源 ref-whitaker-2025-nov001">[12]</a></sup>。</li>
+<li><strong>预测四</strong>：<em>C. novyi</em>-NT 类瘤内孢子疗法若采用体积分层并以随机设计联合检查点，其重大安全事件率将显著低于 Ib 期单药（>8 cm 肿瘤的 4 级事件）。证伪条件：分层后仍出现败血症或气性坏疽 <sup class="inline-cite"><a href="#ref-ref-janku-2021-cnovyi" data-ref-id="ref-janku-2021-cnovyi" title="查看来源 ref-janku-2021-cnovyi">[32]</a></sup> <sup class="inline-cite"><a href="#ref-ref-nelson-2025-cnovyi-pembro" data-ref-id="ref-nelson-2025-cnovyi-pembro" title="查看来源 ref-nelson-2025-cnovyi-pembro">[33]</a></sup>。</li>
+<li><strong>预测五</strong>：iCAP 类静脉荚膜隐身策略首次人体研究的 MTD 提升不会达到小鼠中的约 10 倍。证伪条件：人体 MTD 提升接近或超过 10 倍。依据：VNP20009 的人鼠敏感性落差 <sup class="inline-cite"><a href="#ref-ref-harimoto-2022-icap" data-ref-id="ref-harimoto-2022-icap" title="查看来源 ref-harimoto-2022-icap">[23]</a></sup> <sup class="inline-cite"><a href="#ref-ref-toso-2002-vnp20009" data-ref-id="ref-toso-2002-vnp20009" title="查看来源 ref-toso-2002-vnp20009">[26]</a></sup>。</li>
+</ol>
+<p>这些预测并非数据，也不是任何专家的观点，仅是本文基于已核实文献的推断；读者应当把它们当作“待检验的假设清单”。</p> </div> <!-- Verified Citations --> <section class="mt-12 pt-6 border-t-2 border-[var(--paper-border-strong)]" id="references"><div class="flex items-baseline justify-between mb-4"><h2 class="font-editorial text-xl font-bold text-[var(--ink-primary)]">
+公开实证来源与参考文献 (71)
+</h2><span class="mono-tag text-[var(--ink-muted)]">100% 公开权威数据源核验</span></div><ol class="space-y-2.5 text-xs leading-relaxed"><li id="ref-ref-isabella-2018-synb1618" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[1]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 30102294</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2018</span><span class="text-[var(--ink-secondary)] font-medium">Isabella VM et al., Nat Biotechnol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/30102294/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Development of a synthetic live bacterial therapeutic for the human metabolic disease phenylketonuria</a></div></div></li><li id="ref-ref-adolfsen-2021-mpal" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[2]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 34711827</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">Adolfsen KJ et al., Nat Commun</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/34711827/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Improvement of a synthetic live bacterial therapeutic for phenylketonuria with biosensor-enabled enzyme engineering</a></div></div></li><li id="ref-ref-puurunen-2021-synb1618" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[3]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 34294923</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">Puurunen MK et al., Nat Metab</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/34294923/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety and pharmacodynamics of an engineered E. coli Nissle for the treatment of phenylketonuria: a first-in-human phase 1/2a study</a></div></div></li><li id="ref-ref-vockley-2023-synpheny1" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[4]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 37770764</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Vockley J et al., Nat Metab</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/37770764/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Efficacy and safety of a synthetic biotic for treatment of phenylketonuria: a phase 2 clinical trial</a></div></div></li><li id="ref-ref-kurtz-2019-synb1020" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[5]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 30651324</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2019</span><span class="text-[var(--ink-secondary)] font-medium">Kurtz CB et al., Sci Transl Med</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/30651324/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">An engineered E. coli Nissle improves hyperammonemia and survival in mice and shows dose-dependent exposure in healthy humans</a></div></div></li><li id="ref-ref-lubkowicz-2022-synb8802" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[6]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 35253995</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Lubkowicz D et al., Mol Syst Biol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/35253995/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">An engineered bacterial therapeutic lowers urinary oxalate in preclinical models and in silico simulations of enteric hyperoxaluria</a></div></div></li><li id="ref-ref-nougayrede-2021-colibactin" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[7]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 34378987</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">Nougayrède JP et al., mSphere</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/34378987/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A Toxic Friend: Genotoxic and Mutagenic Activity of the Probiotic Strain Escherichia coli Nissle 1917</a></div></div></li><li id="ref-ref-massip-2019-nissle-colibactin" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[8]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 31545853</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2019</span><span class="text-[var(--ink-secondary)] font-medium">Massip C et al., PLoS Pathog</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/31545853/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Deciphering the interplay between the genotoxic and probiotic activities of Escherichia coli Nissle 1917</a></div></div></li><li id="ref-ref-kalantari-2023-pks" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[9]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 36730255</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Kalantari A et al., PLoS One</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/36730255/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Robust performance of a live bacterial therapeutic chassis lacking the colibactin gene cluster</a></div></div></li><li id="ref-ref-leventhal-2020-synb1891" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[10]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 32483165</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2020</span><span class="text-[var(--ink-secondary)] font-medium">Leventhal DS et al., Nat Commun</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/32483165/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Immunotherapy with engineered bacteria by targeting the STING pathway for anti-tumor immunity</a></div></div></li><li id="ref-ref-luke-2023-synb1891" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[11]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 37227176</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Luke JJ et al., Clin Cancer Res</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/37227176/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Phase I Study of SYNB1891, an Engineered E. coli Nissle Strain Expressing STING Agonist, with and without Atezolizumab in Advanced Malignancies</a></div></div></li><li id="ref-ref-whitaker-2025-nov001" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[12]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 40674481</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">Whitaker WR et al., Science</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/40674481/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Controlled colonization of the human gut with a genetically engineered microbial therapeutic</a></div></div></li><li id="ref-ref-ariceta-2023-ephex" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[13]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 35552824</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Ariceta G et al., Pediatr Nephrol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/35552824/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">ePHex: a phase 3, double-blind, placebo-controlled, randomized study to evaluate long-term efficacy and safety of Oxalobacter formigenes in patients with primary hyperoxaluria</a></div></div></li><li id="ref-ref-mathieu-2024-ag019" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[14]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 37782353</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2024</span><span class="text-[var(--ink-secondary)] font-medium">Mathieu C et al., Diabetologia</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/37782353/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A first-in-human, open-label Phase 1b and a randomised, double-blind Phase 2a clinical trial in recent-onset type 1 diabetes with AG019 as monotherapy and in combination with teplizumab</a></div></div></li><li id="ref-ref-brodel-2024-eligo" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[15]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 38987595</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2024</span><span class="text-[var(--ink-secondary)] font-medium">Brödel AK et al., Nature</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/38987595/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">In situ targeted base editing of bacteria in the mouse gut</a></div></div></li><li id="ref-ref-daeffler-2017-sensors" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[16]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 28373240</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2017</span><span class="text-[var(--ink-secondary)] font-medium">Daeffler KN et al., Mol Syst Biol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/28373240/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Engineering bacterial thiosulfate and tetrathionate sensors for detecting gut inflammation</a></div></div></li><li id="ref-ref-mimee-2018-imbed" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[17]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 29798884</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2018</span><span class="text-[var(--ink-secondary)] font-medium">Mimee M et al., Science</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/29798884/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">An ingestible bacterial-electronic system to monitor gastrointestinal health</a></div></div></li><li id="ref-ref-indawebb-2023-capsule" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[18]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 37495692</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Inda-Webb ME et al., Nature</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/37495692/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Sub-1.4 cm(3) capsule for detecting labile inflammatory biomarkers in situ</a></div></div></li><li id="ref-ref-din-2016-slc" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[19]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 27437587</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">Din MO et al., Nature</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/27437587/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Synchronized cycles of bacterial lysis for in vivo delivery</a></div></div></li><li id="ref-ref-chowdhury-2019-cd47" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[20]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 31270504</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2019</span><span class="text-[var(--ink-secondary)] font-medium">Chowdhury S et al., Nat Med</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/31270504/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Programmable bacteria induce durable tumor regression and systemic antitumor immunity</a></div></div></li><li id="ref-ref-gurbatri-2020-nanobody" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[21]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 32051224</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2020</span><span class="text-[var(--ink-secondary)] font-medium">Gurbatri CR et al., Sci Transl Med</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/32051224/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Engineered probiotics for local tumor delivery of checkpoint blockade nanobodies</a></div></div></li><li id="ref-ref-chien-2022-and-gate" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[22]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 34326488</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Chien T et al., Nat Biomed Eng</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/34326488/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Enhancing the tropism of bacteria via genetically programmed biosensors</a></div></div></li><li id="ref-ref-harimoto-2022-icap" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[23]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 35301496</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Harimoto T et al., Nat Biotechnol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/35301496/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A programmable encapsulation system improves delivery of therapeutic bacteria in mice</a></div></div></li><li id="ref-ref-vincent-2023-procar" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[24]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 37824640</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Vincent RL et al., Science</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/37824640/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Probiotic-guided CAR-T cells for solid tumor targeting</a></div></div></li><li id="ref-ref-redenti-2024-neoantigen" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[25]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 39415001</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2024</span><span class="text-[var(--ink-secondary)] font-medium">Redenti A et al., Nature</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/39415001/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Probiotic neoantigen delivery vectors for precision cancer immunotherapy</a></div></div></li><li id="ref-ref-toso-2002-vnp20009" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[26]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 11773163</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2002</span><span class="text-[var(--ink-secondary)] font-medium">Toso JF et al., J Clin Oncol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/11773163/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Phase I study of the intravenous administration of attenuated Salmonella typhimurium to patients with metastatic melanoma</a></div></div></li><li id="ref-ref-heimann-2003-vnp20009" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[27]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 12616110</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2003</span><span class="text-[var(--ink-secondary)] font-medium">Heimann DM et al., J Immunother</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/12616110/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Continuous intravenous administration of live genetically modified salmonella typhimurium in patients with metastatic melanoma</a></div></div></li><li id="ref-ref-nemunaitis-2003-tapet" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[28]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 14502226</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2003</span><span class="text-[var(--ink-secondary)] font-medium">Nemunaitis J et al., Cancer Gene Ther</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/14502226/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Pilot trial of genetically modified, attenuated Salmonella expressing the E. coli cytosine deaminase gene in refractory cancer patients</a></div></div></li><li id="ref-ref-broadway-2014-vnp-genome" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[29]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 25046822</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2014</span><span class="text-[var(--ink-secondary)] font-medium">Broadway KM et al., J Biotechnol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/25046822/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Complete genome sequence of Salmonella enterica serovar Typhimurium VNP20009, a strain engineered for tumor targeting</a></div></div></li><li id="ref-ref-forbes-2010-nrc" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[30]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 20944664</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2010</span><span class="text-[var(--ink-secondary)] font-medium">Forbes NS et al., Nat Rev Cancer</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/20944664/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Engineering the perfect (bacterial) cancer therapy</a></div></div></li><li id="ref-ref-forbes-2018-whitepaper" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[31]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 30081947</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2018</span><span class="text-[var(--ink-secondary)] font-medium">Forbes NS et al., J Immunother Cancer</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/30081947/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">White paper on microbial anti-cancer therapy and prevention</a></div></div></li><li id="ref-ref-janku-2021-cnovyi" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[32]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 33046513</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">Janku F et al., Clin Cancer Res</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/33046513/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Intratumoral Injection of Clostridium novyi-NT Spores in Patients with Treatment-refractory Advanced Solid Tumors</a></div></div></li><li id="ref-ref-nelson-2025-cnovyi-pembro" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[33]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 40643985</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">Nelson BE et al., Clin Cancer Res</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/40643985/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Phase Ib Study of Pembrolizumab in Combination with Intratumoral Injection of Clostridium novyi-NT in Patients with Advanced Solid Tumors</a></div></div></li><li id="ref-ref-le-2019-eclipse" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[34]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 31126960</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2019</span><span class="text-[var(--ink-secondary)] font-medium">Le DT et al., Clin Cancer Res</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/31126960/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Results from a Phase IIb, Randomized, Multicenter Study of GVAX Pancreas and CRS-207 Compared with Chemotherapy in Adults with Previously Treated Metastatic Pancreatic Adenocarcinoma (ECLIPSE Study)</a></div></div></li><li id="ref-ref-huh-2020-adxs-hpv" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[35]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 32641240</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2020</span><span class="text-[var(--ink-secondary)] font-medium">Huh WK et al., Gynecol Oncol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/32641240/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Phase II study of axalimogene filolisbac (ADXS-HPV) for platinum-refractory cervical carcinoma: An NRG oncology/gynecologic oncology group study</a></div></div></li><li id="ref-ref-batist-2026-saltikva" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[36]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 41591505</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2026</span><span class="text-[var(--ink-secondary)] font-medium">Batist G et al., Cancer Immunol Immunother</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/41591505/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A phase 2 study of orally administered live biotherapeutic salmonella-IL2 with FOLFIRINOX for stage IV pancreatic cancer</a></div></div></li><li id="ref-ref-vanzandwijk-2017-targomir" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[37]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 28870611</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2017</span><span class="text-[var(--ink-secondary)] font-medium">van Zandwijk N et al., Lancet Oncol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/28870611/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety and activity of microRNA-loaded minicells in patients with recurrent malignant pleural mesothelioma: a first-in-man, phase 1, open-label, dose-escalation study</a></div></div></li><li id="ref-ref-braat-2006-il10" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[38]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 16716759</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2006</span><span class="text-[var(--ink-secondary)] font-medium">Braat H et al., Clin Gastroenterol Hepatol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/16716759/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A phase I trial with transgenic bacteria expressing interleukin-10 in Crohn&#39;s disease</a></div></div></li><li id="ref-ref-chan-2016-deadman" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[39]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 26641934</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">Chan CT et al., Nat Chem Biol</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/26641934/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">&#39;Deadman&#39; and &#39;Passcode&#39; microbial kill switches for bacterial containment</a></div></div></li><li id="ref-ref-stirling-2017-killswitch" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[40]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 29149596</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2017</span><span class="text-[var(--ink-secondary)] font-medium">Stirling F et al., Mol Cell</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/29149596/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Rational Design of Evolutionarily Stable Microbial Kill Switches</a></div></div></li><li id="ref-ref-rottinghaus-2022-crispr" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[41]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 35115506</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Rottinghaus AG et al., Nat Commun</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/35115506/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Genetically stable CRISPR-based kill switches for engineered microbes</a></div></div></li><li id="ref-ref-mason-2016-listeria-her2" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[42]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">PubMed: 26994144</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">Mason NJ et al., Clin Cancer Res</span></div><div><a href="https://pubmed.ncbi.nlm.nih.gov/26994144/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Immunotherapy with a HER2-Targeting Listeria Induces HER2-Specific Immunity and Demonstrates Potential Therapeutic Effects in a Phase I Trial in Canine Osteosarcoma</a></div></div></li><li id="ref-ref-nct-synpheny3" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[43]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT05764239</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT05764239" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Efficacy and Safety of SYNB1934 in Patients With PKU (SYNPHENY-3)</a></div></div></li><li id="ref-ref-nct-synb8802" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[44]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT04629170</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2020</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT04629170" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety and Tolerability of SYNB8802 in Healthy Adult Volunteers and Adult Subjects With Enteric Hyperoxaluria</a></div></div></li><li id="ref-ref-nct-nov001" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[45]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT04909723</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT04909723" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety, Tolerability, and Pharmacodynamics of NOV-001 in Adult Subjects</a></div></div></li><li id="ref-ref-nct-ost-her2" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[46]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT04974008</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT04974008" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Osteosarcoma Maintenance Therapy With OST31-164</a></div></div></li><li id="ref-ref-nct-zh9" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[47]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT06181266</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT06181266" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A Phase 1/1b Study of ZH9 Treatment in Patients With Non-Muscle Invasive Bladder Cancer</a></div></div></li><li id="ref-ref-nct-saltikva" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[48]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT04589234</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2020</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT04589234" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Saltikva for Metastatic Pancreatic Cancer</a></div></div></li><li id="ref-ref-nct-aurealis" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[49]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT06111183</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT06111183" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Evaluation of AUP12602-C as New Topical Treatment for DFUs (DIAMEND STUDY)</a></div></div></li><li id="ref-ref-nct-atr12" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[50]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT06137157</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT06137157" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Evaluation of Topical ATR12-351 in Adults With Netherton Syndrome</a></div></div></li><li id="ref-ref-nct-atr04" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[51]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT06830863</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT06830863" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">A Study to Evaluate Topical ATR04-484 for EGFRi-Associated Dermal Toxicity</a></div></div></li><li id="ref-ref-nct-synb8802-rygb" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[52]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT05377112</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT05377112" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety, Tolerability, and Pharmacodynamics of SYNB8802v1 in Subjects With History of Gastric Bypass Surgery or Short-bowel Syndrome</a></div></div></li><li id="ref-ref-nct-synb1020" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[53]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT03447730</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2018</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT03447730" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Safety, Tolerability and Pharmacodynamics of SYNB1020</a></div></div></li><li id="ref-ref-nct-adxs-aim2cerv" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[54]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT02853604</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT02853604" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Study of ADXS11-001 in Participants With High Risk Locally Advanced Cervical Cancer</a></div></div></li><li id="ref-ref-nct-sgn1" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[55]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">ClinicalTrials: NCT05038150</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2021</span><span class="text-[var(--ink-secondary)] font-medium">ClinicalTrials.gov registry record</span></div><div><a href="https://clinicaltrials.gov/study/NCT05038150" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Study of SGN1 in Patients With Advanced Solid Tumor</a></div></div></li><li id="ref-ref-fda-lbp-cmc-2016" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[56]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: FDA-LBP-CMC-2016</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">FDA CBER guidance</span></div><div><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-clinical-trials-live-biotherapeutic-products-chemistry-manufacturing-and-control-information" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Early Clinical Trials With Live Biotherapeutic Products: Chemistry, Manufacturing, and Control Information</a></div></div></li><li id="ref-ref-fda-shedding-2015" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[57]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: FDA-SHEDDING-2015</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2015</span><span class="text-[var(--ink-secondary)] font-medium">FDA CBER guidance</span></div><div><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-and-analysis-shedding-studies-virus-or-bacteria-based-gene-therapy-and-oncolytic-products" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Design and Analysis of Shedding Studies for Virus or Bacteria-Based Gene Therapy and Oncolytic Products</a></div></div></li><li id="ref-ref-fda-palynziq" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[58]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: BLA-761079</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2018</span><span class="text-[var(--ink-secondary)] font-medium">FDA Drugs@FDA</span></div><div><a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761079" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Palynziq (pegvaliase-pqpz) BLA 761079 approval record</a></div></div></li><li id="ref-ref-sec-synlogic" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[59]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: SEC-CIK-0001527599</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2026</span><span class="text-[var(--ink-secondary)] font-medium">U.S. SEC EDGAR</span></div><div><a href="https://www.sec.gov/edgar/browse/?CIK=0001527599" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Synlogic SEC EDGAR filings (CIK 0001527599) covering the February 2024 8-K and the July 2026 Caldera merger documents</a></div></div></li><li id="ref-ref-sec-synpheny3-stop" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[60]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: SEC-2024-SYNPHENY3-STOP</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2024</span><span class="text-[var(--ink-secondary)] font-medium">Synlogic 8-K Exhibit 99.1 filed with SEC</span></div><div><a href="https://www.sec.gov/Archives/edgar/data/1527599/000095017024013803/sybx-ex99_1.htm" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Synlogic Announces Decision to Discontinue Synpheny-3 Study and Provides Corporate Update</a></div></div></li><li id="ref-ref-synpheny3-protocol" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[61]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: SYNB1934-CP-003-PROTOCOL</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">Synlogic protocol archived by ClinicalTrials.gov</span></div><div><a href="https://cdn.clinicaltrials.gov/large-docs/39/NCT05764239/Prot_000.pdf" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Synpheny-3 Protocol SYNB1934-CP-003, Version 4.0 US</a></div></div></li><li id="ref-ref-fda-mvgt-2016" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[62]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: FDA-MVGT-2016</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2016</span><span class="text-[var(--ink-secondary)] font-medium">FDA CBER guidance</span></div><div><a href="https://www.fda.gov/media/94200/download" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Recommendations for Microbial Vectors Used for Gene Therapy</a></div></div></li><li id="ref-ref-fda-sephience" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[63]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: NDA-219666</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">FDA Drugs@FDA</span></div><div><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219666s000lbl.pdf" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Sephience (sepiapterin) prescribing information</a></div></div></li><li id="ref-ref-sec-synb8802" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[64]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: SEC-SYNB8802-2022</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Synlogic 8-K Exhibit 99.1 filed with SEC</span></div><div><a href="https://www.sec.gov/Archives/edgar/data/1527599/000119312522305412/d426522dex991.htm" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Synlogic Announces Achievement of Proof of Concept for SYNB8802 in Enteric Hyperoxaluria Based on Urinary Oxalate Lowering in Phase 1b Study</a></div></div></li><li id="ref-ref-lieske-2022-reloxaliase" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[65]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">DOI: 10.1056/EVIDoa2100053</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">Lieske JC et al., NEJM Evidence</span></div><div><a href="https://evidence.nejm.org/doi/full/10.1056/EVIDoa2100053" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Randomized Placebo-Controlled Trial of Reloxaliase in Enteric Hyperoxaluria</a></div></div></li><li id="ref-ref-prokarium-2026-zh9" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[66]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: PROKARIUM-AUA-2026-PARADIGM-1</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2026</span><span class="text-[var(--ink-secondary)] font-medium">Prokarium clinical disclosure</span></div><div><a href="https://www.prokarium.com/news/prokarium-reports-positive-interim-data-from-phase-1-1b-paradigm-1-trial-of-zh9-" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">PARADIGM-1 Phase 1/1b Interim Data Announced at AUA 2026</a></div></div></li><li id="ref-ref-sec-cretostimogene-bond003" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[67]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">Expert Commentary: SEC-BOND003-2025</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">CG Oncology 8-K Exhibit 99.1 filed with SEC</span></div><div><a href="https://www.sec.gov/Archives/edgar/data/1991792/000095017025043497/ck0001991792-ex99_1.htm" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">CG Oncology Presents BOND-003 Cohort C Results at the 2025 European Association of Urology Congress</a></div></div></li><li id="ref-ref-fda-adstiladrin" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[68]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: BLA-125700</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2022</span><span class="text-[var(--ink-secondary)] font-medium">FDA CBER</span></div><div><a href="https://www.fda.gov/media/164532/download" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Summary Basis for Regulatory Action for Adstiladrin</a></div></div></li><li id="ref-ref-fda-inlexzo" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[69]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: NDA-219683</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2025</span><span class="text-[var(--ink-secondary)] font-medium">FDA Oncology Center of Excellence</span></div><div><a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer</a></div></div></li><li id="ref-ref-fda-tudriqev" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[70]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">FDA: FDA-TUDRIQEV-2026</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2026</span><span class="text-[var(--ink-secondary)] font-medium">FDA Oncology Center of Excellence</span></div><div><a href="https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">FDA grants accelerated approval to vusolimogene oderparepvec-wtpg in combination with nivolumab for melanoma</a></div></div></li><li id="ref-ref-vanderwalde-2023-s1616" class="scroll-mt-24 p-2.5 rounded bg-[var(--paper-surface)] border border-[var(--paper-border)] flex items-start gap-2.5"><span class="font-mono-data text-[11px] font-semibold text-[var(--ink-muted)] shrink-0 mt-0.5">
+[71]
+</span><div class="space-y-0.5 min-w-0 flex-1"><div class="flex flex-wrap items-center gap-1.5"><span class="mono-tag px-1.5 py-0.2 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[var(--ink-primary)] font-semibold">DOI: 10.1038/s41591-023-02498-y</span><span class="font-mono-data text-[11px] text-[var(--ink-muted)]">2023</span><span class="text-[var(--ink-secondary)] font-medium">VanderWalde A et al., Nat Med</span></div><div><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10708907/" target="_blank" rel="noopener noreferrer" class="text-[var(--ink-accent)] hover:underline break-words">Ipilimumab with or without nivolumab in PD1/PDL1 blockade refractory metastatic melanoma: a randomized phase 2 trial</a></div></div></li></ol></section> </article> <!-- Right Structured Sidebar --> <div class="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-20"> <aside class="space-y-4 text-sm"> <!-- Core Profile Card --> <div class="paper-card p-4 space-y-3.5" style="border-top: 3px solid #4D7C3E;"> <div class="flex items-center justify-between gap-2"> <span class="mono-tag font-semibold px-2 py-0.5 rounded" style="background: #EFF5ED; color: #4D7C3E;"> 微生物疗法 </span> <span class="mono-tag text-[var(--ink-muted)]"> 9段深度档案 </span> </div> <div class="grid grid-cols-2 gap-2 text-xs pt-1 border-t border-[var(--paper-border)]"> <div> <div class="text-[var(--ink-muted)]">重点分级</div> <div class="font-semibold text-[var(--ink-primary)] mt-0.5">前沿突破</div> </div> <div> <div class="text-[var(--ink-muted)]">临床成熟度</div> <div class="font-semibold text-[var(--ink-primary)] mt-0.5">早期临床验证</div> </div> </div> <div class="pt-2 border-t border-[var(--paper-border)]"> <div class="text-xs text-[var(--ink-muted)] mb-1">核心工程权衡</div> <p class="text-xs leading-relaxed text-[var(--ink-secondary)]">活体工程菌具备感知局部缺氧/pH 并自主按需制造生物药的“活体逻辑工厂”潜力，但肠腔过路菌的代谢通量难以压过系统性病理池与已获批的口服小分子/酶替代疗法，静脉或瘤内活菌则始终面对内毒素败血症、瘤内增殖失控，以及 NOV-001 在人体暴露出的遏制逃逸与水平基因转移风险。</p> </div> <!-- 5-Axis Quantitative Profile --> <div class="pt-2 border-t border-[var(--paper-border)] space-y-2"> <div class="flex items-center justify-between"> <span class="text-xs font-semibold text-[var(--ink-primary)]">5 轴能力剖面 (1–5)</span> <a href="/biomedicine-rd-landscape/compare?ids=mic-engineered-bacteria" class="text-[11px] text-[var(--ink-accent)] hover:underline">
+加入对比 →
+</a> </div> <div class="space-y-0.5"> <div class="flex justify-between text-[11px]"> <span class="text-[var(--ink-secondary)]">可成药靶点广度</span> <span class="font-mono-data font-semibold text-[var(--ink-primary)]">3/5</span> </div> <div class="h-1.5 rounded-full bg-[var(--paper-subtle)] overflow-hidden"> <div class="h-full rounded-full" style="width: 60%; background-color: #4D7C3E;"></div> </div> </div><div class="space-y-0.5"> <div class="flex justify-between text-[11px]"> <span class="text-[var(--ink-secondary)]">组织穿透可达性</span> <span class="font-mono-data font-semibold text-[var(--ink-primary)]">2/5</span> </div> <div class="h-1.5 rounded-full bg-[var(--paper-subtle)] overflow-hidden"> <div class="h-full rounded-full" style="width: 40%; background-color: #4D7C3E;"></div> </div> </div><div class="space-y-0.5"> <div class="flex justify-between text-[11px]"> <span class="text-[var(--ink-secondary)]">模块化可编程性</span> <span class="font-mono-data font-semibold text-[var(--ink-primary)]">5/5</span> </div> <div class="h-1.5 rounded-full bg-[var(--paper-subtle)] overflow-hidden"> <div class="h-full rounded-full" style="width: 100%; background-color: #4D7C3E;"></div> </div> </div><div class="space-y-0.5"> <div class="flex justify-between text-[11px]"> <span class="text-[var(--ink-secondary)]">CMC 放大可控性</span> <span class="font-mono-data font-semibold text-[var(--ink-primary)]">4/5</span> </div> <div class="h-1.5 rounded-full bg-[var(--paper-subtle)] overflow-hidden"> <div class="h-full rounded-full" style="width: 80%; background-color: #4D7C3E;"></div> </div> </div><div class="space-y-0.5"> <div class="flex justify-between text-[11px]"> <span class="text-[var(--ink-secondary)]">临床转化成熟度</span> <span class="font-mono-data font-semibold text-[var(--ink-primary)]">2/5</span> </div> <div class="h-1.5 rounded-full bg-[var(--paper-subtle)] overflow-hidden"> <div class="h-full rounded-full" style="width: 40%; background-color: #4D7C3E;"></div> </div> </div> <p class="text-[11px] leading-relaxed text-[var(--ink-muted)] pt-1"> 可编程表达代谢酶、纳米抗体、细胞因子、趋化因子乃至人工肿瘤抗原标签（target_space=3）；主要受限于消化道肠腔与实体瘤局部缺氧区，系统静脉递送安全窗依然极窄（tissue_access=2）；细菌是合成生物学工具箱最成熟、基因线路逻辑门（群体感应/营养缺陷自杀锁）最易编程的底盘（programmability=5），发酵冻干成本极其低廉（cmc_scalability=4）；经历先驱 Synlogic III 期折戟后，整体仍处于早期临床验证与范式重构期（clinical_maturity=2）。 </p> </div> <!-- Intervention Levels & Delivery Routes --> <div class="pt-2 border-t border-[var(--paper-border)] space-y-2"> <div class="text-xs text-[var(--ink-muted)]">中心法则干预层级</div> <div class="flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[11px] text-[var(--ink-secondary)]"> 细胞与微生态重塑层 </span> </div> <div class="text-xs text-[var(--ink-muted)] pt-1">给药 / 物理路径</div> <div class="flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 rounded text-[11px] border bg-[var(--paper-surface)] border-[var(--paper-border-strong)] text-[var(--ink-primary)] font-medium" title="口服肠溶胶囊/粉剂，工程菌在胃肠腔内原位代谢或分泌局域免疫调节蛋白（如 SYNB1934、SYNB8802、AG019）；非定植菌随食糜数小时通过，需随餐高 CFU 重复给药"> 口服给药  </span><span class="px-2 py-0.5 rounded text-[11px] border bg-[var(--paper-surface)] border-[var(--paper-border-strong)] text-[var(--ink-primary)] font-medium" title="瘤内注射减毒厌氧芽孢（C. novyi-NT）或工程 EcN（SYNB1891），在乏氧坏死肿瘤中心定点萌发/增殖；重大安全事件集中于 >8 cm 大瘤"> 瘤内 / 局部病灶注射  </span><span class="px-2 py-0.5 rounded text-[11px] border bg-[var(--paper-subtle)] border-[var(--paper-border)] text-[var(--ink-muted)]" title="膀胱黏膜腔内灌注（Prokarium ZH9，每年 4–5 次）等黏膜隔室给药，借用泌尿诊室既有灌注流程、全身暴露低"> 吸入 / 黏膜给药  · 前沿 </span><span class="px-2 py-0.5 rounded text-[11px] border bg-[var(--paper-subtle)] border-[var(--paper-border)] text-[var(--ink-muted)]" title="局部涂抹工程表皮葡萄球菌（Azitra ATR-12、ATR-04）或工程乳球菌（Aurealis AUP-16）用于 Netherton 综合征、靶向药相关皮疹与糖尿病足溃疡"> 局部外用 / 透皮  · 前沿 </span><span class="px-2 py-0.5 rounded text-[11px] border bg-[var(--paper-subtle)] border-[var(--paper-border)] text-[var(--ink-muted)]" title="静脉活菌受内毒素/败血症红线制约（VNP20009 在 3×10^8 cfu/m^2 即触 MTD）；iCAP 诱导荚膜、脂质 A 改造等仍为临床前探索"> 静脉系统给药  · 前沿 </span> </div> </div> </div> <!-- Upstream Enabling Techs --> <div class="paper-card p-4 space-y-2.5"> <h3 class="font-editorial text-sm font-semibold text-[var(--ink-primary)]">
+上游支撑技术 (3)
+</h3> <ul class="space-y-2"> <li class="border-l-2 pl-2.5 border-[var(--paper-border-strong)]"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/technologies/tech-synbio-circuits" class="text-xs font-semibold text-[var(--ink-accent)] hover:underline"> 合成生物学基因线路与逻辑门 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[#FDF0ED] text-[#A23B26] font-semibold"> 核心瓶颈 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">群体感应同步裂解电路（Synchronized Lysis Circuit）、乏氧/乳酸启动子、严格营养缺陷型（Auxotrophy）生物防逃逸锁与诱导型荚膜隐身开关是全模态核心引擎</p> </li><li class="border-l-2 pl-2.5 border-[var(--paper-border-strong)]"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/technologies/tech-nonviral-bio-carriers" class="text-xs font-semibold text-[var(--ink-accent)] hover:underline"> 外泌体与 eVLP 仿生载体 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-primary)]"> 核心支撑 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">细菌外膜囊泡（OMV）与无活菌微细胞（Minicells）保留趋向与免疫佐剂功能的同时彻底消除活菌增殖感染风险</p> </li><li class="border-l-2 pl-2.5 border-[var(--paper-border-strong)]"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/technologies/tech-cell-manufacturing" class="text-xs font-semibold text-[var(--ink-accent)] hover:underline"> 自动化细胞与干细胞制造 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-primary)]"> 核心支撑 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">厌氧/兼性厌氧工程菌高密度发酵、冻干活菌滴度（CFU）稳定性、全基因组整合防质粒脱落与严格防环境播散监管放行</p> </li> </ul> </div> <!-- Disease Areas --> <div class="paper-card p-4 space-y-2.5"> <h3 class="font-editorial text-sm font-semibold text-[var(--ink-primary)]">
+主要疾病映射 (4)
+</h3> <ul class="space-y-2"> <li class="text-xs"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/diseases/dis-oncology-solid" class="font-semibold text-[var(--ink-primary)] hover:text-[var(--ink-accent)] hover:underline"> 实体瘤 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-muted)]"> 早期探索 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">肿瘤归巢工程菌通过激活 STING 通道（SYNB1891）、瘤内释放抗 CD47/PD-L1 纳米抗体或合成“人工靶标”引导 CAR-T 进入乏氧冷肿瘤中心</p> </li><li class="text-xs"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/diseases/dis-rare-genetic" class="font-semibold text-[var(--ink-primary)] hover:text-[var(--ink-accent)] hover:underline"> 罕见遗传病 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-muted)]"> 早期探索 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">肠道代谢工程菌（如 SYNB1934 表达苯丙氨酸解氨酶治疗苯丙酮尿症 PKU）验证口服非吸收活菌降低血浆毒性代谢物概念，但面临临床达标率与商业门槛考验</p> </li><li class="text-xs"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/diseases/dis-autoimmune" class="font-semibold text-[var(--ink-primary)] hover:text-[var(--ink-accent)] hover:underline"> 自身免疫病 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-muted)]"> 早期探索 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">口服工程益生菌在炎症性肠病（IBD）发炎结肠黏膜原位分泌抗 TNF/IL-10/IL-22 等局域抑炎蛋白，规避系统免疫抑制</p> </li><li class="text-xs"> <div class="flex items-center justify-between gap-2"> <a href="/biomedicine-rd-landscape/diseases/dis-metabolic" class="font-semibold text-[var(--ink-primary)] hover:text-[var(--ink-accent)] hover:underline"> 代谢疾病 </a> <span class="mono-tag px-1.5 py-0.5 rounded text-[10px] bg-[var(--paper-subtle)] text-[var(--ink-muted)]"> 早期探索 </span> </div> <p class="text-[11px] text-[var(--ink-muted)] mt-0.5 leading-snug">肠道工程菌探索原位产生短链脂肪酸、GLP-1 模拟肽或降解饮食草酸/尿酸以调节宿主代谢稳态</p> </li> </ul> </div> <!-- Biology Anchors & Related Modalities --> <div class="paper-card p-4 space-y-3"> <div> <h3 class="font-editorial text-sm font-semibold text-[var(--ink-primary)] mb-1.5">
+基础机制锚点 (Layer 1)
+</h3> <div class="flex flex-wrap gap-1.5"> <a href="/biomedicine-rd-landscape/biology/bio-host-microbiome" class="px-2 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[11px] text-[var(--ink-secondary)] hover:border-[var(--ink-accent)] hover:text-[var(--ink-accent)] transition-colors"> 宿主-微生物互作生态 </a><a href="/biomedicine-rd-landscape/biology/bio-cancer-immunity-cycle" class="px-2 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[11px] text-[var(--ink-secondary)] hover:border-[var(--ink-accent)] hover:text-[var(--ink-accent)] transition-colors"> 肿瘤免疫循环与 TME </a><a href="/biomedicine-rd-landscape/biology/bio-innate-sensing" class="px-2 py-0.5 rounded bg-[var(--paper-subtle)] border border-[var(--paper-border)] text-[11px] text-[var(--ink-secondary)] hover:border-[var(--ink-accent)] hover:text-[var(--ink-accent)] transition-colors"> 先天免疫感知与核酸免疫原性 </a> </div> </div> <div class="pt-2.5 border-t border-[var(--paper-border)]"> <h3 class="font-editorial text-sm font-semibold text-[var(--ink-primary)] mb-1.5">
+关联疗法关系
+</h3> <ul class="space-y-1.5 text-xs"> <li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[演进自]
+</span> <a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome" class="font-medium text-[var(--ink-accent)] hover:underline"> 活体生物药与菌群 LBP </a> <div class="text-[11px] text-[var(--ink-muted)]">从天然共生菌群生态修复升级为经过精准合成生物学基因线路编程、执行特定非天然药理功能的“合成生物机器人”</div> </li><li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[直接竞争]
+</span> <a href="/biomedicine-rd-landscape/modalities/mic-oncolytic-virus" class="font-medium text-[var(--ink-accent)] hover:underline"> 溶瘤病毒 OV </a> <div class="text-[11px] text-[var(--ink-muted)]">溶瘤病毒依赖存活的增殖肿瘤细胞复制，而工程厌氧菌偏爱穿透并定植在药物和病毒都难以到达的肿瘤中央乏氧坏死核</div> </li><li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[协同联用]
+</span> <a href="/biomedicine-rd-landscape/modalities/cell-car-t" class="font-medium text-[var(--ink-accent)] hover:underline"> CAR-T / CAR-NK / CAR-X </a> <div class="text-[11px] text-[var(--ink-muted)]">前沿“ProCAR”范式利用肿瘤归巢工程菌在实体瘤原位分泌带荧光/人工标签蛋白（如合成 GFP 标记肿瘤基质），为通用型 CAR-T 充当精准“激光制导信标”</div> </li><li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[协同联用]
+</span> <a href="/biomedicine-rd-landscape/modalities/mic-phage" class="font-medium text-[var(--ink-accent)] hover:underline"> 工程化噬菌体疗法 </a> <div class="text-[11px] text-[var(--ink-muted)]">工程化噬菌体可先精准拔除特定致病菌株，再由工程菌或 LBP 填充功能生态位；Eligo 的噬菌体衍生衣壳亦是规避活菌植入风险的非活体替代路线</div> </li><li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[直接竞争]
+</span> <a href="/biomedicine-rd-landscape/modalities/mic-lbp-microbiome" class="font-medium text-[var(--ink-accent)] hover:underline"> 活体生物药与菌群 LBP </a> <div class="text-[11px] text-[var(--ink-muted)]">LBP 依赖天然未转基因共生菌的生态与代谢协同，规避转基因监管与生物安全障碍，但无法像合成生物学工程菌那样定制表达外源治疗蛋白或感知-响应回路</div> </li><li class="leading-snug"> <span class="mono-tag text-[10px] text-[var(--ink-muted)] mr-1">
+[跨界桥接]
+</span> <a href="/biomedicine-rd-landscape/modalities/mic-phage" class="font-medium text-[var(--ink-accent)] hover:underline"> 工程化噬菌体疗法 </a> <div class="text-[11px] text-[var(--ink-muted)]">同属“活体微生物药”：工程菌自身携带线路，噬菌体则以非活体细胞的病毒形式递送序列特异性载荷；Eligo 式噬菌体衍生衣壳是两者的技术交汇点</div> </li> </ul> </div> <div class="pt-2 border-t border-[var(--paper-border)] flex justify-between text-[11px] font-mono-data text-[var(--ink-muted)]"> <span>ID: mic-engineered-bacteria</span> <span>核验: 2026-11-28</span> </div> </div> </aside> </div> </div>  </main> <footer class="border-t border-[var(--paper-border)] bg-[var(--paper-surface)] mt-14"> <div class="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[var(--ink-muted)]"> <div> <span class="font-editorial font-semibold text-[var(--ink-primary)]">Biomedicine R&amp;D Landscape</span> <span class="mx-2">·</span> <span>基础生物医学 → 关键技术平台 → 生物医药疗法知识图谱（基于公开文献与临床数据库构建）</span> </div> <div class="font-mono-data">
+Mode: PUBLIC · v1.0 Atlas
+</div> </div> </footer> </body></html>
