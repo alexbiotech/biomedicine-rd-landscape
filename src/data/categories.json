@@ -1,0 +1,32 @@
+[
+  {
+    "id": "small-molecule",
+    "name": "小分子与降解",
+    "color": "#2B5B84"
+  },
+  {
+    "id": "protein-conjugate",
+    "name": "蛋白与偶联药",
+    "color": "#7A4B94"
+  },
+  {
+    "id": "nucleic-acid-gene",
+    "name": "核酸与基因",
+    "color": "#2A7B6F"
+  },
+  {
+    "id": "cell-regenerative",
+    "name": "细胞与再生",
+    "color": "#B85D3B"
+  },
+  {
+    "id": "microbial",
+    "name": "微生物疗法",
+    "color": "#4D7C3E"
+  },
+  {
+    "id": "physical-device",
+    "name": "物理与器械",
+    "color": "#8C6D3F"
+  }
+]

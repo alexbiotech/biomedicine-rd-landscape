@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/alexbiotech/biomedicine-rd-landscape",
+  "baselineCommit": "ee2c0955",
+  "baselineSnapshot": "2026-11-28",
+  "revisionDate": "2026-12-02",
+  "originalGraphArchive": "/workspace/site-upgrade/evidence/biomed-original-graph-data.json",
+  "sourceNote": "Original source data retained separately. Bibliographic identity does not establish every scientific claim."
+}

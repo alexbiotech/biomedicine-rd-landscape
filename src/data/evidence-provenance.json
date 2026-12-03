@@ -1,0 +1,26 @@
+{
+  "syncedAt": "2026-12-03T00:29:23+00:00",
+  "siteReportedResearchCutoff": "2026-12-02",
+  "sourceFiles": {
+    "cgt": {
+      "file": "cgt-atlas/therapies.json",
+      "sha256": "fdbf776839a6392133965bff92d255c394ecf3f05a9b1a11b4142588c65a0970",
+      "recordCount": 421
+    },
+    "aibio": {
+      "file": "ai-bio-atlas/data.json",
+      "sha256": "83339278376835999f311d16defade5756cdffbd4aba4dd19d16c867c9dd98c3",
+      "recordCount": 349
+    }
+  },
+  "outputBeforeSHA256": "0b5c0c01302370b40feecb1d12bf4bb09279f833fc3cc1fe14ad08ba4b204cb0",
+  "outputSHA256": "0b5c0c01302370b40feecb1d12bf4bb09279f833fc3cc1fe14ad08ba4b204cb0",
+  "mirroredRecords": 770,
+  "changedRecords": [],
+  "newPrimaryRecordsAwaitingMapping": {
+    "cgt": [],
+    "ai": []
+  },
+  "mappingSHA256": "db7c119d3256baf3e157f7c7eb7e5130a45c432681972aa1ba99cbd4a74542e8",
+  "scope": "Mirrors factual fields from primary atlases. Preserves nodeIds, reviewed 97-node prose and 38 original depth-group editorial text. Does not represent independent medical review."
+}
