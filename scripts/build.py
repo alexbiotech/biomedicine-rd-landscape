@@ -77,4 +77,6 @@ write('search-index.json',[{'id':n['id'],'type':n['kind'],'title':n['title'],'su
 print(f'Built {len(nodes)} nodes, {len(evidence)} cross-site evidence entries. Initial data: {(ROOT/"data/index.json").stat().st_size:,} bytes.')
 # Keep implementation/count provenance distinct from clinical evidence.
 import runpy
+runpy.run_path(str(ROOT/'scripts/refresh-reading-lineage.py'),run_name='__main__')
 runpy.run_path(str(ROOT/'scripts/build-audit.py'),run_name='__main__')
+runpy.run_path(str(ROOT/'scripts/build-coverage-audit.py'),run_name='__main__')

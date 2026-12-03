@@ -1047,6 +1047,1615 @@
         "sourceDate": "2023-06-14",
         "sourceDateKind": "论文发表"
       }
+    ],
+    "na-aso-example-7": [
+      {
+        "id": "na-aso-example-7",
+        "name": "Eteplirsen（Exondys 51）",
+        "target": "DMD前体RNA的外显子51相关剪接",
+        "researchContext": "确认DMD基因突变且适合外显子51跳跃的杜氏肌营养不良症",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-label-exondys-51",
+          "title": "FDA structured label: EXONDYS 51",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22EXONDYS+51%22&limit=1",
+          "year": 2025,
+          "date": "2025-08-13",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证和加速批准条件。",
+          "identifier": "NDA206488",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所读美国标签的加速批准依据为肌营养不良蛋白增加；临床获益仍需验证，与另两药的亚型不能互换。",
+        "originalExampleId": "na-aso-example-7",
+        "originalName": "Eteplirsen (Exondys 51) / Golodirsen (Vyondys 53) / Casimersen (Amondys 45)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-08-13",
+        "sourceDateKind": "标签版本"
+      },
+      {
+        "id": "na-aso-example-7-part-2",
+        "name": "Golodirsen（Vyondys 53）",
+        "target": "DMD前体RNA的外显子53相关剪接",
+        "researchContext": "确认DMD基因突变且适合外显子53跳跃的杜氏肌营养不良症",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-label-vyondys-53",
+          "title": "FDA structured label: VYONDYS 53",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22VYONDYS+53%22&limit=1",
+          "year": 2025,
+          "date": "2025-03-13",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证和加速批准条件。",
+          "identifier": "NDA211970",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所读美国标签为加速批准，临床获益仍需验证；ESSENCE中的本产品亚型为外显子53。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-nct02500381",
+            "title": "Study of SRP-4045 (Casimersen) and SRP-4053 (Golodirsen) in Participants With Duchenne Muscular Dystrophy (DMD)",
+            "url": "https://clinicaltrials.gov/study/NCT02500381",
+            "year": 2025,
+            "date": "2025-11-18",
+            "type": "临床登记",
+            "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+            "identifier": "NCT02500381",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aso-example-7",
+        "originalName": "Eteplirsen (Exondys 51) / Golodirsen (Vyondys 53) / Casimersen (Amondys 45)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-03-13",
+        "sourceDateKind": "标签版本"
+      },
+      {
+        "id": "na-aso-example-7-part-3",
+        "name": "Casimersen（Amondys 45）",
+        "target": "DMD前体RNA的外显子45相关剪接",
+        "researchContext": "确认DMD基因突变且适合外显子45跳跃的杜氏肌营养不良症",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-label-amondys-45",
+          "title": "FDA structured label: AMONDYS 45",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22AMONDYS+45%22&limit=1",
+          "year": 2026,
+          "date": "2026-01-09",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证和加速批准条件。",
+          "identifier": "NDA213026",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所读美国标签为加速批准，临床获益仍需验证；ESSENCE中的本产品亚型为外显子45。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-nct02500381",
+            "title": "Study of SRP-4045 (Casimersen) and SRP-4053 (Golodirsen) in Participants With Duchenne Muscular Dystrophy (DMD)",
+            "url": "https://clinicaltrials.gov/study/NCT02500381",
+            "year": 2025,
+            "date": "2025-11-18",
+            "type": "临床登记",
+            "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+            "identifier": "NCT02500381",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aso-example-7",
+        "originalName": "Eteplirsen (Exondys 51) / Golodirsen (Vyondys 53) / Casimersen (Amondys 45)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-01-09",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "na-aso-example-10": [
+      {
+        "id": "na-aso-example-10",
+        "name": "DYNE-251（zeleciment rostudirsen）",
+        "target": "DMD外显子51相关剪接",
+        "researchContext": "适合外显子51跳跃的DMD研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05524883",
+          "title": "Safety, Tolerability, Pharmacodynamic, Efficacy, and Pharmacokinetic Study of DYNE-251 in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51 Skipping",
+          "url": "https://clinicaltrials.gov/study/NCT05524883",
+          "year": 2026,
+          "date": "2026-08-11",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05524883",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "na-aso-example-10",
+        "originalName": "DYNE-251 (zeleciment rostudirsen) & DYNE-101 (zeleciment basivarsen)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-08-11",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "na-aso-example-10-part-2",
+        "name": "DYNE-101（zeleciment basivarsen）",
+        "target": "DMPK相关RNA",
+        "researchContext": "1型强直性肌营养不良研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07486934",
+          "title": "Efficacy, Safety, and Tolerability of Zeleciment Basivarsen (DYNE-101) in Participants With Myotonic Dystrophy Type 1",
+          "url": "https://clinicaltrials.gov/study/NCT07486934",
+          "year": 2026,
+          "date": "2026-12-02",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07486934",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "该药研究DM1，与DYNE-251的DMD人群不同；这里列登记信息，不转用另一产品的结果。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-nct05481879",
+            "title": "Safety, Tolerability, Pharmacodynamic, Efficacy, and Pharmacokinetic Study of DYNE-101 in Participants With Myotonic Dystrophy Type 1",
+            "url": "https://clinicaltrials.gov/study/NCT05481879",
+            "year": 2026,
+            "date": "2026-09-23",
+            "type": "临床登记",
+            "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+            "identifier": "NCT05481879",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aso-example-10",
+        "originalName": "DYNE-251 (zeleciment rostudirsen) & DYNE-101 (zeleciment basivarsen)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-12-02",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-aso-example-11": [
+      {
+        "id": "na-aso-example-11",
+        "name": "Del-zota（AOC 1044）",
+        "target": "DMD外显子44相关剪接",
+        "researchContext": "适合外显子44跳跃的DMD；EXPLORE44研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42874619",
+          "title": "Safety and efficacy of delpacibart zotadirsen in Duchenne muscular dystrophy mutations amenable to exon 44 skipping in the USA (EXPLORE44): a randomised, placebo-controlled, double-blind, phase 1/2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
+          "year": 2026,
+          "date": "2026-11-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42874619",
+          "doi": "10.1016/s1474-4422(26)00337-6",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "na-aso-example-11",
+        "originalName": "Del-zota (AOC 1044) & WVE-N531",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-01",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "na-aso-example-11-part-2",
+        "name": "WVE-N531",
+        "target": "DMD外显子53相关剪接",
+        "researchContext": "适合外显子53跳跃的DMD；FORWARD-53登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct04906460",
+          "title": "Open-label Study of WVE-N531 in Patients With Duchenne Muscular Dystrophy (FORWARD-53)",
+          "url": "https://clinicaltrials.gov/study/NCT04906460",
+          "year": 2026,
+          "date": "2026-10-19",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04906460",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "不同产品和基因亚型；不能共用Del-zota的论文结果。",
+        "originalExampleId": "na-aso-example-11",
+        "originalName": "Del-zota (AOC 1044) & WVE-N531",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-10-19",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-aso-example-14": [
+      {
+        "id": "na-aso-example-14",
+        "name": "Inotersen（Tegsedi）",
+        "target": "TTR相关RNA",
+        "researchContext": "遗传性转甲状腺素蛋白淀粉样变性伴多发性神经病",
+        "sourceYear": 2018,
+        "source": {
+          "id": "reviewed-pmid-29972757",
+          "title": "Inotersen Treatment for Patients with Hereditary Transthyretin Amyloidosis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29972757/",
+          "year": 2018,
+          "date": "2018-07-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "29972757",
+          "doi": "10.1056/nejmoa1716793",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "na-aso-example-14",
+        "originalName": "Inotersen (Tegsedi) / Volanesorsen (Waylivra)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2018-07-01",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "na-aso-example-14-part-2",
+        "name": "Volanesorsen（Waylivra）",
+        "target": "APOC3相关RNA",
+        "researchContext": "家族性乳糜微粒血症综合征；原随机试验主要评价甘油三酯变化",
+        "sourceYear": 2019,
+        "source": {
+          "id": "reviewed-pmid-31390500",
+          "title": "Volanesorsen and Triglyceride Levels in Familial Chylomicronemia Syndrome.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31390500/",
+          "year": 2019,
+          "date": "2019-08-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "31390500",
+          "doi": "10.1056/nejmoa1715944",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "脂质指标、胰腺炎等临床结局需分别解读；不使用Inotersen论文作为本产品证据。",
+        "originalExampleId": "na-aso-example-14",
+        "originalName": "Inotersen (Tegsedi) / Volanesorsen (Waylivra)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2019-08-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "na-aso-example-15": [
+      {
+        "id": "na-aso-example-15",
+        "name": "BIIB078",
+        "target": "C9orf72相关RNA",
+        "researchContext": "C9orf72相关肌萎缩侧索硬化的研究",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-40865525",
+          "title": "Molecular impact of antisense oligonucleotide therapy in C9orf72-associated ALS.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40865525/",
+          "year": 2025,
+          "date": "2025-08-26",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "40865525",
+          "doi": "10.1016/j.cell.2025.07.045",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "论文区分靶标作用与临床获益：所述ALS试验未显示临床获益并已停止；不能借此支持DMD产品。",
+        "originalExampleId": "na-aso-example-15",
+        "originalName": "BIIB078 & SRP-5051 (vesleteplirsen)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-08-26",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "na-aso-example-15-part-2",
+        "name": "SRP-5051（vesleteplirsen）",
+        "target": "DMD外显子51相关剪接",
+        "researchContext": "适合外显子51跳跃的杜氏肌营养不良症；MOMENTUM登记",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct04004065",
+          "title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
+          "url": "https://clinicaltrials.gov/study/NCT04004065",
+          "year": 2025,
+          "date": "2025-03-10",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04004065",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所核2025-03-10登记列为提前终止；该状态限于所列试验。",
+        "originalExampleId": "na-aso-example-15",
+        "originalName": "BIIB078 & SRP-5051 (vesleteplirsen)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-03-10",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-mrna-circrna-example-7": [
+      {
+        "id": "na-mrna-circrna-example-7",
+        "name": "Autogene cevumeran：胰腺癌研究",
+        "target": "最多 20 个个体化新抗原",
+        "researchContext": "胰腺导管腺癌术后的Ⅰ期联合治疗研究",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37165196",
+          "title": "Personalized RNA neoantigen vaccines stimulate T cells in pancreatic cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37165196/",
+          "year": 2023,
+          "date": "2023-05-10",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "37165196",
+          "doi": "10.1038/s41586-023-06063-y",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "小规模Ⅰ期联合治疗研究；免疫应答与复发观察不能独立证明疫苗的临床效应。",
+        "originalExampleId": "na-mrna-circrna-example-7",
+        "originalName": "Autogene Cevumeran (BNT122 / RO7198457)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023-05-10",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "na-mrna-circrna-example-7-part-2",
+        "name": "Autogene cevumeran：结直肠癌研究",
+        "target": "最多 20 个个体化新抗原",
+        "researchContext": "ctDNA阳性、已切除高危Ⅱ期或Ⅲ期结直肠癌的Ⅱ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct04486378",
+          "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT04486378",
+          "year": 2026,
+          "date": "2026-10-07",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04486378",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "这一登记针对结直肠癌，不能作为胰腺癌研究的引用。",
+        "originalExampleId": "na-mrna-circrna-example-7",
+        "originalName": "Autogene Cevumeran (BNT122 / RO7198457)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-10-07",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-mrna-circrna-example-12": [
+      {
+        "id": "na-mrna-circrna-example-12",
+        "name": "CPTX2309",
+        "target": "CD19相关免疫细胞研究",
+        "researchContext": "健康志愿者及中重度类风湿关节炎或系统性红斑狼疮队列",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06917742",
+          "title": "A Study of Intravenous CPTX2309 in Healthy Participants and Participants With Moderate to Severe Rheumatoid Arthritis (RA) or Systemic Lupus Erythematosus (SLE)",
+          "url": "https://clinicaltrials.gov/study/NCT06917742",
+          "year": 2026,
+          "date": "2026-07-16",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06917742",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "na-mrna-circrna-example-12",
+        "originalName": "CPTX2309 / ORN-252",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-16",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "na-mrna-circrna-example-12-part-2",
+        "name": "ORN-252",
+        "target": "CD19相关免疫细胞研究",
+        "researchContext": "健康成人Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07439796",
+          "title": "A Study of ORN252 in Healthy Participants",
+          "url": "https://clinicaltrials.gov/study/NCT07439796",
+          "year": 2026,
+          "date": "2026-04-16",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07439796",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立产品与登记，不能把CPTX2309的自身免疫患者队列套用到ORN-252。",
+        "originalExampleId": "na-mrna-circrna-example-12",
+        "originalName": "CPTX2309 / ORN-252",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-04-16",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-rna-editing-example-10": [
+      {
+        "id": "na-rna-editing-example-10",
+        "name": "HG202",
+        "target": "VEGFA相关RNA",
+        "researchContext": "新生血管性年龄相关黄斑变性的Ⅰ期登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct06623279",
+          "title": "Open-laBel Dose-escalation Study for CRISPR/cas13- Rna TargetInG THerapy for the Treatment of Neovascular Age-related Macular Degeneration in Phase I Trial",
+          "url": "https://clinicaltrials.gov/study/NCT06623279",
+          "year": 2024,
+          "date": "2024-10-02",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06623279",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "na-rna-editing-example-10",
+        "originalName": "HG202 / HG204",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-10-02",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "na-rna-editing-example-10-part-2",
+        "name": "HG204",
+        "target": "MECP2相关RNA",
+        "researchContext": "MECP2重复综合征的首次人体研究登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct06615206",
+          "title": "A First-in-Human Clinical Trial to Evaluate the Safety, Tolerability, and Efficacy of a Novel CRISPR RNA-editing Therapy in Patients with Mecp2 Duplication Syndrome, a Rare Orphan Disease (HERO)",
+          "url": "https://clinicaltrials.gov/study/NCT06615206",
+          "year": 2024,
+          "date": "2024-11-26",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06615206",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "登记病种是MECP2重复综合征，不是Rett综合征；正式phase字段为不适用，不能擅自标成Ⅰ期或已证实疗法。",
+        "originalExampleId": "na-rna-editing-example-10",
+        "originalName": "HG202 / HG204",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-11-26",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-rna-editing-example-11": [
+      {
+        "id": "na-rna-editing-example-11",
+        "name": "REPAIR：RNA编辑研究",
+        "target": "RNA信息的A→I改变",
+        "researchContext": "2017年细胞层面的基础研究",
+        "sourceYear": 2017,
+        "source": {
+          "id": "reviewed-pmid-29070703",
+          "title": "RNA editing with CRISPR-Cas13.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29070703/",
+          "year": 2017,
+          "date": "2017-10-25",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "29070703",
+          "doi": "10.1126/science.aaq0180",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "研究方法例证；不代表已有临床有效性。",
+        "originalExampleId": "na-rna-editing-example-11",
+        "originalName": "REPAIR / RESCUE（外源 dCas13b-ADAR2dd 融合编辑器）",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2017-10-25",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "na-rna-editing-example-11-part-2",
+        "name": "RESCUE：RNA编辑研究",
+        "target": "RNA信息的C→U改变；原论文也报告A→I活性",
+        "researchContext": "2019年细胞层面的基础研究",
+        "sourceYear": 2019,
+        "source": {
+          "id": "reviewed-pmid-31296651",
+          "title": "A cytosine deaminase for programmable single-base RNA editing.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31296651/",
+          "year": 2019,
+          "date": "2019-07-11",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "31296651",
+          "doi": "10.1126/science.aax7063",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与REPAIR分开引证，仅概述研究性RNA信息改变，不把细胞表型当成人体获益。",
+        "originalExampleId": "na-rna-editing-example-11",
+        "originalName": "REPAIR / RESCUE（外源 dCas13b-ADAR2dd 融合编辑器）",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2019-07-11",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "na-sirna-example-11": [
+      {
+        "id": "na-sirna-example-11",
+        "name": "Olpasiran（AMG 890）",
+        "target": "LPA相关RNA与脂蛋白(a)",
+        "researchContext": "动脉粥样硬化性心血管疾病；OCEAN(a)-Outcomes登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05581303",
+          "title": "Olpasiran Trials of Cardiovascular Events and Lipoprotein(a) Reduction (OCEAN(a)) - Outcomes Trial",
+          "url": "https://clinicaltrials.gov/study/NCT05581303",
+          "year": 2026,
+          "date": "2026-10-27",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05581303",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "该试验评价心血管事件；不能借用Lepodisiran的脂质指标结果作为本产品结论。",
+        "originalExampleId": "na-sirna-example-11",
+        "originalName": "Olpasiran (AMG 890) / Lepodisiran (LY3819469)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-10-27",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "na-sirna-example-11-part-2",
+        "name": "Lepodisiran（LY3819469）",
+        "target": "LPA相关RNA与脂蛋白(a)",
+        "researchContext": "脂蛋白(a)升高人群；所引随机研究评价脂蛋白(a)变化",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-40162643",
+          "title": "Lepodisiran - A Long-Duration Small Interfering RNA Targeting Lipoprotein(a).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40162643/",
+          "year": 2025,
+          "date": "2025-03-30",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "40162643",
+          "doi": "10.1056/nejmoa2415818",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "生物标志物下降不能直接等同心血管事件减少；产品与Olpasiran不同。",
+        "originalExampleId": "na-sirna-example-11",
+        "originalName": "Olpasiran (AMG 890) / Lepodisiran (LY3819469)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-03-30",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-mab-example-7": [
+      {
+        "id": "prot-mab-example-7",
+        "name": "Clesrovimab（Enflonsia）",
+        "target": "RSV F蛋白；被动免疫预防",
+        "researchContext": "婴儿RSV相关下呼吸道疾病预防研究",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-40961446",
+          "title": "Clesrovimab for Prevention of RSV Disease in Healthy Infants.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40961446/",
+          "year": 2025,
+          "date": "2025-09-17",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "40961446",
+          "doi": "10.1056/nejmoa2502984",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "按本产品研究独立解读；当前地区标签需另核，不能借用Nirsevimab试验结果。",
+        "originalExampleId": "prot-mab-example-7",
+        "originalName": "Clesrovimab (Enflonsia) & Nirsevimab (Beyfortus)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-09-17",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-mab-example-7-part-2",
+        "name": "Nirsevimab（Beyfortus）",
+        "target": "RSV F蛋白；被动免疫预防",
+        "researchContext": "健康晚期早产儿及足月儿的RSV疾病预防研究",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-pmid-35235726",
+          "title": "Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35235726/",
+          "year": 2022,
+          "date": "2022-03-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "35235726",
+          "doi": "10.1056/nejmoa2110275",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所引MELODY试验评价特定婴儿人群；不把另一抗体的结果或标签混入。",
+        "originalExampleId": "prot-mab-example-7",
+        "originalName": "Clesrovimab (Enflonsia) & Nirsevimab (Beyfortus)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022-03-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-mab-example-10": [
+      {
+        "id": "prot-mab-example-10",
+        "name": "Nipocalimab（Imaavy）",
+        "target": "FcRn；单克隆抗体",
+        "researchContext": "成人全身型重症肌无力；Vivacity-MG3随机试验",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-39862879",
+          "title": "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3): a phase 3, randomised, double-blind, placebo-controlled study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39862879/",
+          "year": 2025,
+          "date": "2025-02-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39862879",
+          "doi": "10.1016/s1474-4422(24)00498-8",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "以gMG患者的临床终点评价，不能推广为所有自身免疫病的相同获益。",
+        "originalExampleId": "prot-mab-example-10",
+        "originalName": "Nipocalimab (Imaavy) & Efgartigimod (Vyvgart Hytrulo)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-02-01",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-mab-example-10-part-2",
+        "name": "Efgartigimod：CIDP研究",
+        "target": "FcRn；IgG1抗体Fc片段",
+        "researchContext": "成人慢性炎性脱髓鞘性多发性神经根神经病；ADHERE研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-39304241",
+          "title": "Safety, tolerability, and efficacy of subcutaneous efgartigimod in patients with chronic inflammatory demyelinating polyradiculoneuropathy (ADHERE): a multicentre, randomised-withdrawal, double-blind, placebo-controlled, phase 2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39304241/",
+          "year": 2024,
+          "date": "2024-10-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39304241",
+          "doi": "10.1016/s1474-4422(24)00309-0",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "本例为Fc片段药物的相邻路线比较，不是完整单克隆抗体；ADHERE采用随机撤药设计，不能套用Nipocalimab的gMG结果。",
+        "originalExampleId": "prot-mab-example-10",
+        "originalName": "Nipocalimab (Imaavy) & Efgartigimod (Vyvgart Hytrulo)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-10-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-mab-example-11": [
+      {
+        "id": "prot-mab-example-11",
+        "name": "Tulisokibart（MK-7240）",
+        "target": "TL1A",
+        "researchContext": "中重度活动性溃疡性结肠炎的Ⅱ期研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-39321363",
+          "title": "Phase 2 Trial of Anti-TL1A Monoclonal Antibody Tulisokibart for Ulcerative Colitis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39321363/",
+          "year": 2024,
+          "date": "2024-09-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39321363",
+          "doi": "10.1056/nejmoa2314076",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "prot-mab-example-11",
+        "originalName": "Tulisokibart (MK-7240) & Duvakitug (TEV-48574)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-09-01",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-mab-example-11-part-2",
+        "name": "Duvakitug：溃疡性结肠炎",
+        "target": "TL1A",
+        "researchContext": "中重度活动性溃疡性结肠炎的Ⅱb期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42462750",
+          "title": "Efficacy and safety of duvakitug in patients with ulcerative colitis (RELIEVE UCCD): a phase 2b, randomised, placebo-controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42462750/",
+          "year": 2026,
+          "date": "2026-07-16",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42462750",
+          "doi": "10.1016/s2468-1253(26)00120-2",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立产品、独立人群，不能借用Tulisokibart的研究结论。",
+        "originalExampleId": "prot-mab-example-11",
+        "originalName": "Tulisokibart (MK-7240) & Duvakitug (TEV-48574)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-16",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-mab-example-11-part-3",
+        "name": "Duvakitug：克罗恩病",
+        "target": "TL1A",
+        "researchContext": "中重度活动性克罗恩病的Ⅱb期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42462749",
+          "title": "Efficacy and safety of duvakitug in patients with Crohn's disease (RELIEVE UCCD): a phase 2b, randomised, placebo-controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42462749/",
+          "year": 2026,
+          "date": "2026-07-16",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42462749",
+          "doi": "10.1016/s2468-1253(26)00119-6",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与同产品的溃疡性结肠炎队列分别解读，疾病终点不能互换。",
+        "originalExampleId": "prot-mab-example-11",
+        "originalName": "Tulisokibart (MK-7240) & Duvakitug (TEV-48574)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-16",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-bispecific-tce-example-15": [
+      {
+        "id": "prot-bispecific-tce-example-15",
+        "name": "Solitomab（AMG 110）",
+        "target": "EpCAM / CD3",
+        "researchContext": "难治性实体瘤Ⅰ期研究",
+        "sourceYear": 2018,
+        "source": {
+          "id": "reviewed-pmid-30221040",
+          "title": "A multicenter phase 1 study of solitomab (MT110, AMG 110), a bispecific EpCAM/CD3 T-cell engager (BiTE®) antibody construct, in patients with refractory solid tumors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30221040/",
+          "year": 2018,
+          "date": "2018-04-18",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "30221040",
+          "doi": "10.1080/2162402x.2018.1450710",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "EpCAM相关双特异性药物，不是CEA靶向的Cibisatamab。",
+        "originalExampleId": "prot-bispecific-tce-example-15",
+        "originalName": "Solitomab (AMG 110) & Cibisatamab (RO6958688)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2018-04-18",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-bispecific-tce-example-15-part-2",
+        "name": "Cibisatamab（RO6958688）",
+        "target": "CEA / CD3",
+        "researchContext": "CEA阳性晚期实体瘤；两项Ⅰ期研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-38750034",
+          "title": "CEA-CD3 bispecific antibody cibisatamab with or without atezolizumab in patients with CEA-positive solid tumours: results of two multi-institutional Phase 1 trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38750034/",
+          "year": 2024,
+          "date": "2024-05-15",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "38750034",
+          "doi": "10.1038/s41467-024-48479-8",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "两试验的联合治疗背景不同，安全性与抗肿瘤信号分别解读。",
+        "originalExampleId": "prot-bispecific-tce-example-15",
+        "originalName": "Solitomab (AMG 110) & Cibisatamab (RO6958688)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-05-15",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-radiopharmaceutical-example-1": [
+      {
+        "id": "prot-radiopharmaceutical-example-1",
+        "name": "Pluvicto (177Lu-vipivotide tetraxetan / PSMA-617)",
+        "target": "PSMA",
+        "researchContext": "PSMA阳性、既往经治的转移性去势抵抗性前列腺癌；VISION研究人群",
+        "sourceYear": 2021,
+        "source": {
+          "id": "reviewed-pmid-34161051",
+          "title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34161051/",
+          "year": 2021,
+          "date": "2021-06-23",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "34161051",
+          "doi": "10.1056/nejmoa2107322",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "此处概括2021年VISION随机研究，不代表前列腺癌的全部转移阶段，也不替代现行产品标签。",
+        "originalExampleId": "prot-radiopharmaceutical-example-1",
+        "originalName": "Pluvicto (177Lu-vipivotide tetraxetan / PSMA-617)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2021-06-23",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-radiopharmaceutical-example-12": [
+      {
+        "id": "prot-radiopharmaceutical-example-12",
+        "name": "225Ac-ETN029（MC-339）",
+        "target": "DLL3相关靶向放射治疗",
+        "researchContext": "晚期DLL3相关实体瘤Ⅰ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07006727",
+          "title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07006727",
+          "year": 2026,
+          "date": "2026-09-22",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07006727",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "prot-radiopharmaceutical-example-12",
+        "originalName": "225Ac-ETN029 (MC-339) & 225Ac-ABD147",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-09-22",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "prot-radiopharmaceutical-example-12-part-2",
+        "name": "225Ac-ABD147",
+        "target": "DLL3相关靶向放射治疗",
+        "researchContext": "既往铂类治疗后的肺小细胞癌或大细胞神经内分泌癌Ⅰ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06736418",
+          "title": "Study of 225Ac-ABD147 to Establish Optimal Dose in Patients With SCLC and LCNEC of the Lung That Previously Received Platinum-based Chemotherapy",
+          "url": "https://clinicaltrials.gov/study/NCT06736418",
+          "year": 2026,
+          "date": "2026-04-24",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06736418",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立产品与人群；不能把ETN029的结果或条件直接用于ABD147。",
+        "originalExampleId": "prot-radiopharmaceutical-example-12",
+        "originalName": "225Ac-ETN029 (MC-339) & 225Ac-ABD147",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-04-24",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "prot-recombinant-cytokine-example-8": [
+      {
+        "id": "prot-recombinant-cytokine-example-8",
+        "name": "Rezpegaldesleukin：特应性皮炎",
+        "target": "IL-2相关免疫调节",
+        "researchContext": "中重度特应性皮炎；REZOLVE-ADⅡb期随机研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42628554",
+          "title": "Rezpegaldesleukin treatment of moderate-to-severe atopic dermatitis (REZOLVE-AD): final results from the 16-week induction period of an international, double-blind, placebo-controlled, randomised phase 2b study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42628554/",
+          "year": 2026,
+          "date": "2026-08-22",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42628554",
+          "doi": "10.1016/s0140-6736(26)01143-8",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "此论文针对特应性皮炎；IL-2相关作用与IL-15产品分开，不借此证明斑秃疗效。",
+        "originalExampleId": "prot-recombinant-cytokine-example-8",
+        "originalName": "Rezpegaldesleukin (NKTR-358 / LY3471851)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-08-22",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "prot-recombinant-cytokine-example-8-part-2",
+        "name": "Rezpegaldesleukin：斑秃",
+        "target": "IL-2相关免疫调节",
+        "researchContext": "成人重度至极重度斑秃；REZOLVE AA登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06340360",
+          "title": "A Phase 2b Study to Evaluate Rezpegaldesleukin (Rezpeg) in the Treatment of Severe to Very Severe Alopecia Areata in Adult Patients (Rezolve AA)",
+          "url": "https://clinicaltrials.gov/study/NCT06340360",
+          "year": 2026,
+          "date": "2026-11-30",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06340360",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与特应性皮炎研究的终点、人群和来源分别解读。",
+        "originalExampleId": "prot-recombinant-cytokine-example-8",
+        "originalName": "Rezpegaldesleukin (NKTR-358 / LY3471851)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-30",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "prot-xdc-adc-example-12": [
+      {
+        "id": "prot-xdc-adc-example-12",
+        "name": "Del-desiran（AOC 1001）",
+        "target": "DMPK相关RNA；抗体寡核苷酸偶联研究",
+        "researchContext": "1型强直性肌营养不良；HARBOR登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06411288",
+          "title": "Global Study of Del-desiran for the Treatment of DM1",
+          "url": "https://clinicaltrials.gov/study/NCT06411288",
+          "year": 2026,
+          "date": "2026-09-01",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06411288",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "非细胞毒性ADC的相邻偶联路线；与DMD产品的作用对象、人群不同。",
+        "originalExampleId": "prot-xdc-adc-example-12",
+        "originalName": "Del-desiran (AOC 1001) & Del-zota (AOC 1044)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-09-01",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "prot-xdc-adc-example-12-part-2",
+        "name": "Del-zota（AOC 1044）",
+        "target": "DMD外显子44相关剪接；抗体寡核苷酸偶联研究",
+        "researchContext": "适合外显子44跳跃的DMD；EXPLORE44研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42874619",
+          "title": "Safety and efficacy of delpacibart zotadirsen in Duchenne muscular dystrophy mutations amenable to exon 44 skipping in the USA (EXPLORE44): a randomised, placebo-controlled, double-blind, phase 1/2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
+          "year": 2026,
+          "date": "2026-11-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42874619",
+          "doi": "10.1016/s1474-4422(26)00337-6",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立产品与遗传亚型；不能借用Del-desiran的DM1登记作为证据。",
+        "originalExampleId": "prot-xdc-adc-example-12",
+        "originalName": "Del-desiran (AOC 1001) & Del-zota (AOC 1044)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "prot-xdc-adc-example-14": [
+      {
+        "id": "prot-xdc-adc-example-14",
+        "name": "BDC-1001",
+        "target": "HER2相关靶向与TLR7/8免疫信号",
+        "researchContext": "HER2相关晚期实体瘤研究",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct04278144",
+          "title": "A First-in-human Study Using BDC-1001 as a Single Agent and in Combination With Nivolumab in Advanced HER2-Expressing Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT04278144",
+          "year": 2025,
+          "date": "2025-09-15",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04278144",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "本条仅据所列试验登记；不把同靶向抗原的另一产品视为相同干预。",
+        "originalExampleId": "prot-xdc-adc-example-14",
+        "originalName": "BDC-1001 & SBT6050",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-09-15",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "prot-xdc-adc-example-14-part-2",
+        "name": "SBT6050",
+        "target": "HER2相关靶向与TLR8免疫信号",
+        "researchContext": "HER2相关癌症的联合治疗登记",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-nct05091528",
+          "title": "A Safety and Activity Study of SBT6050 in Combination With Other HER2-directed Therapies for HER2-positive Cancers",
+          "url": "https://clinicaltrials.gov/study/NCT05091528",
+          "year": 2022,
+          "date": "2022-08-18",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05091528",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所核2022-08-18版本列为提前终止；不借用BDC-1001的试验结果。",
+        "originalExampleId": "prot-xdc-adc-example-14",
+        "originalName": "BDC-1001 & SBT6050",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022-08-18",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "sm-epigenetic-example-3": [
+      {
+        "id": "sm-epigenetic-example-3",
+        "name": "Vorinostat（Zolinza）",
+        "target": "组蛋白去乙酰化酶相关作用",
+        "researchContext": "持续、进展或治疗难治的皮肤T细胞淋巴瘤；Ⅱb期研究",
+        "sourceYear": 2007,
+        "source": {
+          "id": "reviewed-pmid-17577020",
+          "title": "Phase IIb multicenter trial of vorinostat in patients with persistent, progressive, or treatment refractory cutaneous T-cell lymphoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17577020/",
+          "year": 2007,
+          "date": "2007-06-18",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "17577020",
+          "doi": "10.1200/jco.2006.10.2434",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "sm-epigenetic-example-3",
+        "originalName": "Vorinostat (Zolinza) & Belinostat (Beleodaq)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2007-06-18",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "sm-epigenetic-example-3-part-2",
+        "name": "Belinostat（Beleodaq）",
+        "target": "组蛋白去乙酰化酶相关作用",
+        "researchContext": "复发或难治外周T细胞淋巴瘤；BELIEF研究",
+        "sourceYear": 2015,
+        "source": {
+          "id": "reviewed-pmid-26101246",
+          "title": "Belinostat in Patients With Relapsed or Refractory Peripheral T-Cell Lymphoma: Results of the Pivotal Phase II BELIEF (CLN-19) Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26101246/",
+          "year": 2015,
+          "date": "2015-06-22",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "26101246",
+          "doi": "10.1200/jco.2014.59.2782",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "PTCL与Vorinostat所引CTCL研究不同，不能合并适用人群或结果。",
+        "originalExampleId": "sm-epigenetic-example-3",
+        "originalName": "Vorinostat (Zolinza) & Belinostat (Beleodaq)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2015-06-22",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "sm-epigenetic-example-8": [
+      {
+        "id": "sm-epigenetic-example-8",
+        "name": "Ivosidenib（Tibsovo）：AML研究",
+        "target": "突变型IDH1",
+        "researchContext": "不适合强化诱导治疗的初治IDH1突变AML；与阿扎胞苷联用的随机研究",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-pmid-35443108",
+          "title": "Ivosidenib and Azacitidine in IDH1-Mutated Acute Myeloid Leukemia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35443108/",
+          "year": 2022,
+          "date": "2022-04-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "35443108",
+          "doi": "10.1056/nejmoa2117344",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所引论文为AML联合治疗；不据该文证明胆管癌适用性或Olutasidenib疗效。",
+        "originalExampleId": "sm-epigenetic-example-8",
+        "originalName": "Ivosidenib (Tibsovo) & Olutasidenib (Rezlidhia)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022-04-01",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "sm-epigenetic-example-8-part-2",
+        "name": "Olutasidenib（Rezlidhia）",
+        "target": "突变型IDH1",
+        "researchContext": "复发或难治IDH1突变AML；既往未用IDH1抑制剂的原研究队列",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-36724515",
+          "title": "Olutasidenib (FT-2102) induces durable complete remissions in patients with relapsed or refractory IDH1-mutated AML.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36724515/",
+          "year": 2023,
+          "date": "2023-07-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "36724515",
+          "doi": "10.1182/bloodadvances.2022009411",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立药物与队列，不能借用Ivosidenib联合治疗结果。",
+        "originalExampleId": "sm-epigenetic-example-8",
+        "originalName": "Ivosidenib (Tibsovo) & Olutasidenib (Rezlidhia)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023-07-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "sm-epigenetic-example-13": [
+      {
+        "id": "sm-epigenetic-example-13",
+        "name": "AMG 193（anvumetostat）",
+        "target": "PRMT5相关作用",
+        "researchContext": "MTAP/CDKN2A缺失相关晚期实体瘤的Ⅰ期研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-39293516",
+          "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39293516/",
+          "year": 2024,
+          "date": "2024-09-16",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39293516",
+          "doi": "10.1016/j.annonc.2024.08.2339",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "sm-epigenetic-example-13",
+        "originalName": "AMG 193 (Anvumetostat) & Vopimetostat (TNG462)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-09-16",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "sm-epigenetic-example-13-part-2",
+        "name": "TNG462（vopimetostat）",
+        "target": "PRMT5相关作用",
+        "researchContext": "MTAP缺失局部晚期或转移性实体瘤登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05732831",
+          "title": "Safety and Tolerability of TNG462 in Patients With MTAP-deleted Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT05732831",
+          "year": 2026,
+          "date": "2026-09-08",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05732831",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立产品，原AMG 193论文不能作为其临床结果。",
+        "originalExampleId": "sm-epigenetic-example-13",
+        "originalName": "AMG 193 (Anvumetostat) & Vopimetostat (TNG462)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-09-08",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "sm-epigenetic-example-16": [
+      {
+        "id": "sm-epigenetic-example-16",
+        "name": "FHD-909（LY4050784）",
+        "target": "SMARCA2相关作用",
+        "researchContext": "晚期或转移性实体瘤；所列Ⅰ期登记包括SMARCA4缺陷肿瘤",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06561685",
+          "title": "A Study of LY4050784 in Participants With Advanced or Metastatic Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06561685",
+          "year": 2026,
+          "date": "2026-11-10",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06561685",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "sm-epigenetic-example-16",
+        "originalName": "FHD-909 (LY4050784) & FHD-286",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-10",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "sm-epigenetic-example-16-part-2",
+        "name": "FHD-286",
+        "target": "BRG1/BRM（SMARCA4/SMARCA2）相关作用",
+        "researchContext": "复发或难治AML或骨髓增生异常综合征；Ⅰ期研究",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-40238563",
+          "title": "A Phase I Study of FHD-286, a Dual BRG1/BRM (SMARCA4/SMARCA2) Inhibitor, in Patients with Advanced Myeloid Malignancies.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40238563/",
+          "year": 2025,
+          "date": "2025-06-01",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "40238563",
+          "doi": "10.1158/1078-0432.ccr-24-3790",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与FHD-909的分子作用范围和研究疾病不同；不合并结果。",
+        "originalExampleId": "sm-epigenetic-example-16",
+        "originalName": "FHD-909 (LY4050784) & FHD-286",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-06-01",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "sm-targeted-inhibitor-example-14": [
+      {
+        "id": "sm-targeted-inhibitor-example-14",
+        "name": "AMG 193（anvumetostat）",
+        "target": "PRMT5相关作用",
+        "researchContext": "MTAP/CDKN2A缺失相关晚期实体瘤的Ⅰ期研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-39293516",
+          "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39293516/",
+          "year": 2024,
+          "date": "2024-09-16",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39293516",
+          "doi": "10.1016/j.annonc.2024.08.2339",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
+        "originalExampleId": "sm-targeted-inhibitor-example-14",
+        "originalName": "AMG 193 (Anvumetostat) / BMS-986504 (Navlimetostat)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-09-16",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "sm-targeted-inhibitor-example-14-part-2",
+        "name": "BMS-986504（navlimetostat）",
+        "target": "PRMT5相关作用",
+        "researchContext": "MTAP纯合缺失、初治转移性胰腺导管腺癌；MountainTAP-30联合治疗登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07076121",
+          "title": "A Study Comparing Navlimetostat (BMS-986504) in Combination With Nab-paclitaxel and Gemcitabine Versus Placebo in Combination With Nab-paclitaxel and Gemcitabine in Participants With Untreated Metastatic Pancreatic Ductal Adenocarcinoma With Homozygous MTAP Deletion (MountainTAP-30)",
+          "url": "https://clinicaltrials.gov/study/NCT07076121",
+          "year": 2026,
+          "date": "2026-06-03",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07076121",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "本条按具体Ⅱ/Ⅲ期登记描述，不能借用AMG 193的Ⅰ期论文结果。",
+        "originalExampleId": "sm-targeted-inhibitor-example-14",
+        "originalName": "AMG 193 (Anvumetostat) / BMS-986504 (Navlimetostat)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-06-03",
+        "sourceDateKind": "登记更新"
+      }
     ]
   },
   "editorialNote": "保留原站具体例子的溯源，按产品、研究对象与来源分别阅读。日期可能是论文发表、登记版本、批准或申办方披露；未注明类型时不作互换。研究阶段、适应证与结果以对应来源为准。"

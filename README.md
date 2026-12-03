@@ -64,3 +64,9 @@ python scripts/build.py
 `src/data/mechanism-diagrams.json` 是可维护的图示数据，构建时仅写入对应机制节点的按需 JSON；`assets/mechanism-ui.js` 是单独加载的 SVG 渲染与交互模块。事实文案变动需要同步轻量审查记录；纯坐标和样式不改变科学论断。图示没有实验步骤、参数或构建设计。
 
 源核对后的深层修订保存在 `src/data/depth-curation.json`，按原例子 ID 覆盖并允许拆分；`originalExampleId` 保留一对多的溯源，来源日期注明其类型。
+
+## 覆盖与待查范围
+
+`data/coverage-audit.json` 区分题录返回、摘要可用、登记可访问、已做的产品/人群纠正及待查候选；方法页只按实际计数显示。它不声称全球穷尽，也不把访问成功当成逐句医学核验。`src/data/coverage-source-snapshot.json` 保存来源身份和返回内容哈希，构建按当前引用计算覆盖。
+
+`refresh-reading-lineage.py` 在构建时从原例子标识刷新一对多映射，防止新拆分后审计计数过期。

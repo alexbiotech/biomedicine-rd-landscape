@@ -60,4 +60,7 @@ if curation_file.exists():
  for id,references in json.loads(curation_file.read_text()).items():
   existing_urls={r['url'] for r in nd[id]['references']}
   nd[id]['references']=[r for r in references if r['url'] not in existing_urls]+nd[id]['references']
+fields_file=P/'src/data/curation-node-fields.json'
+if fields_file.exists():
+ for id,fields in json.loads(fields_file.read_text()).items():nd[id].update(fields)
 P.joinpath('src/data/nodes.json').write_text(json.dumps(nodes,ensure_ascii=False,indent=2));P.joinpath('src/data/evidence.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2));P.joinpath('src/data/categories.json').write_text(json.dumps([{'id':x['id'],'name':x['short_label'],'color':x['color_hex']} for x in orig['pillars']],ensure_ascii=False,indent=2));W.joinpath('reviews/biomed-new-nodes.json').write_text(json.dumps([{'id':n['id'],'kind':n['kind'],'title':n['title'],'summary':n['summary'],'input':n['input'],'output':n['output'],'pros':n['pros'],'cons':n['cons'],'evidenceNote':n['evidenceNote']} for n in nodes],ensure_ascii=False,indent=2));print('nodes',len(nodes),'references',sum(len(n['references']) for n in nodes),'evidence',len(evidence));print(collections.Counter(n['kind'] for n in nodes))

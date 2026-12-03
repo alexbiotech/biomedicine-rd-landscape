@@ -1179,7 +1179,7 @@
       "非目标蛋白反应可能增加毒性",
       "持久结合不等于更好的治疗窗口"
     ],
-    "question": "持续结合带来的收益能否超过不可逆作用的风险？",
+    "question": "在明确的人群与药物暴露背景中，靶点占有持续时间与获益和不良反应有何关系？",
     "relations": [
       "tech-chemoproteomics",
       "tech-structural-biology",
@@ -3479,7 +3479,7 @@
     "title": "表观遗传小分子",
     "subtitle": "Small-Molecule Epigenetic Modulators",
     "group": "small-molecule",
-    "summary": "调节参与染色质状态的蛋白，改变部分基因表达程序。作用范围通常不局限于一个基因。",
+    "summary": "调节参与染色质状态的蛋白，可改变多个基因的表达程序；具体影响取决于靶点和细胞背景。",
     "input": "疾病相关染色质状态和调节蛋白",
     "output": "转录状态及细胞功能变化",
     "pros": [
@@ -3490,7 +3490,7 @@
       "部分产品或方案存在明确毒性，不能仅由转录改变推断毒性原因",
       "生物标志物变化需要连接临床结局"
     ],
-    "question": "观察到的转录变化是否来自目标机制而非一般细胞应激？",
+    "question": "靶点相关变化、细胞应激与其他因素分别能解释多少观察到的转录变化？",
     "relations": [
       "tech-structural-biology",
       "tech-crispr-screening",
@@ -3514,6 +3514,28 @@
       "prot-mab"
     ],
     "references": [
+      {
+        "id": "primary-38165806",
+        "title": "Metabolic reprogramming by histone deacetylase inhibition preferentially targets NRF2-activated tumors.",
+        "url": "https://doi.org/10.1016/j.celrep.2023.113629",
+        "year": 2024,
+        "type": "原始研究",
+        "scope": "已读取摘要：特定细胞或动物模型中的染色质与多基因表达变化，不作整个类别的频率概括。",
+        "identifier": "38165806",
+        "doi": "10.1016/j.celrep.2023.113629",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "primary-21741596",
+        "title": "Selective killing of mixed lineage leukemia cells by a potent small-molecule DOT1L inhibitor.",
+        "url": "https://doi.org/10.1016/j.ccr.2011.06.009",
+        "year": 2011,
+        "type": "原始研究",
+        "scope": "已读取摘要：特定细胞或动物模型中的染色质与多基因表达变化，不作整个类别的频率概括。",
+        "identifier": "21741596",
+        "doi": "10.1016/j.ccr.2011.06.009",
+        "verifiedMetadata": true
+      },
       {
         "id": "ref-dawson-2012",
         "title": "Cancer epigenetics: from mechanism to therapy.",
@@ -57533,8 +57555,31 @@
       "mic-lbp-microbiome",
       "mic-phage"
     ],
-    "references": [],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "references": [
+      {
+        "id": "primary-35045228",
+        "title": "SER-109, an Oral Microbiome Therapy for Recurrent Clostridioides difficile Infection.",
+        "url": "https://doi.org/10.1056/nejmoa2106516",
+        "year": 2022,
+        "type": "原始临床研究",
+        "scope": "已读取随机试验摘要：抗菌治疗后复发风险的研究例证；不是急性感染单药治疗证据。",
+        "identifier": "35045228",
+        "doi": "10.1056/nejmoa2106516",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "primary-36791160",
+        "title": "Respiratory Syncytial Virus Prefusion F Protein Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1056/nejmoa2209604",
+        "year": 2023,
+        "type": "原始临床研究",
+        "scope": "已读取≥60岁成人随机试验摘要：RSV相关疾病预防；原试验范围不等于现行地区标签。",
+        "identifier": "36791160",
+        "doi": "10.1056/nejmoa2209604",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "例证分别来自2022年复发性艰难梭菌感染试验与2023年≥60岁成人RSV疫苗试验：前者评价抗菌治疗后的复发风险，后者评价预防性结局；人群与终点分别解读。",
     "cgIds": [],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57863,8 +57908,31 @@
       "na-aptamer-ncrna",
       "bio-neurodegeneration-proteopathy"
     ],
-    "references": [],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "references": [
+      {
+        "id": "primary-24836310",
+        "title": "Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis.",
+        "url": "https://doi.org/10.1056/nejmoa1402584",
+        "year": 2014,
+        "type": "原始临床研究",
+        "scope": "已读取IPF随机试验摘要：以肺功能下降为主要评价；不能推广为人体抗衰老有效性。",
+        "identifier": "24836310",
+        "doi": "10.1056/nejmoa1402584",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "primary-22048312",
+        "title": "Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders.",
+        "url": "https://doi.org/10.1038/nature10600",
+        "year": 2011,
+        "type": "原始研究",
+        "scope": "本轮已核验元数据与摘要。仅支持例证所述模型或人群。",
+        "identifier": "22048312",
+        "doi": "10.1038/nature10600",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "人体肺纤维化例证来自2014年以肺功能下降为主要终点的随机试验；衰老细胞例证来自2011年小鼠研究。两者不能合并为人体抗衰老或跨器官疗效证明。",
     "cgIds": [],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
