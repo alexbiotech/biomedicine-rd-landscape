@@ -1,0 +1,1396 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordId": "sm-targeted-inhibitor-example-1",
+    "scope": "therapy",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "此处限定 Philadelphia chromosome（费城染色体）阳性的 CML：BCR::ABL1 融合产生持续活跃的酪氨酸激酶，为白血病细胞提供异常生长信号。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "BCR::ABL1",
+        "kind": "protein",
+        "role": "disease_driver",
+        "explanation": "融合酪氨酸激酶是此处的异常驱动；它位于细胞内，不是细胞表面受体。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "Imatinib 抑制 BCR::ABL 激酶活性。此图聚焦 CML；其 KIT、PDGFR 相关适应证需要另行解释。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "既然白血病细胞的异常生长受 BCR::ABL 信号推动，抑制这个驱动可以降低其增殖并诱导凋亡，而不必把所有细胞分裂一律作为直接靶点。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "Ph+ CML",
+          "detail": "这里讨论含 BCR::ABL1 驱动的慢性髓性白血病。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "BCR::ABL1",
+          "detail": "异常融合激酶持续产生信号。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "Imatinib",
+          "detail": "小分子酪氨酸激酶抑制剂。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "proximal_effect",
+          "label": "激酶信号受抑",
+          "detail": "近端作用是抑制酶活性，不是切除融合基因。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "cell",
+          "kind": "disease_effect",
+          "label": "白血病细胞增殖受抑",
+          "detail": "细胞和患者来源样本支持抑制增殖、诱导凋亡。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "target",
+          "to": "disease",
+          "relation": "驱动异常生长",
+          "logic": "causal",
+          "detail": "BCR::ABL 是 Ph+ CML 的异常激酶驱动。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "target",
+          "relation": "抑制",
+          "logic": "causal",
+          "detail": "Imatinib 抑制 BCR::ABL 激酶。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "effect",
+          "relation": "降低激酶活性",
+          "logic": "causal",
+          "detail": "药物作用于蛋白活性。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "effect",
+          "to": "cell",
+          "relation": "抑制增殖／促进凋亡",
+          "logic": "causal",
+          "detail": "该近端机制在细胞与患者来源样本中有支持。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "机制解释要求疾病背景与 BCR::ABL 阳性相匹配；不能从 CML 自动推广到任意白血病。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "抑制蛋白活性不等于从所有白血病细胞中去除融合基因；图中也未证明永久治愈。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "此图不覆盖 KIT 突变 GIST 等其他适应证的独立选择条件。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若疾病并不依赖此驱动，这条理由不成立。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "标签列出骨髓抑制、液体潴留和肝毒性；靶向性不等于没有系统性风险。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "1996 年细胞和患者来源集落实验支持 Bcr-Abl 抑制与生长受抑。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "clinical": {
+        "text": "FDA 标签记载新诊断慢性期 CML 的随机比较研究，细胞遗传学和血液学反应优于 IFN+Ara-C；这与体外机制是不同层证据。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "这组来源不支持所有 BCR::ABL 阳性患者均有相同获益或停药后永久无病。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "CML",
+        "expansion": "Chronic myeloid leukemia",
+        "explanation": "慢性髓性白血病。"
+      },
+      {
+        "term": "BCR::ABL1",
+        "expansion": "BCR::ABL1 fusion",
+        "explanation": "两基因融合形成的异常激酶驱动。"
+      },
+      {
+        "term": "TKI",
+        "expansion": "Tyrosine kinase inhibitor",
+        "explanation": "抑制酪氨酸激酶活性的药物类别。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22GLEEVEC%22&limit=1",
+        "title": "GLEEVEC — FDA structured prescribing information (20260713)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1038/nm0596-561",
+        "title": "Effects of a selective inhibitor of the Abl tyrosine kinase on the growth of Bcr-Abl positive cells.",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": []
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "na-sirna-example-1",
+    "scope": "therapy",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "遗传性 TTR 淀粉样变性可引起多发性神经病。此处限定成人 hATTR 多发性神经病，讨论减少 TTR 蛋白来源的作用逻辑。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "TTR mRNA",
+        "kind": "gene",
+        "role": "disease_driver",
+        "explanation": "作用对象是编码 transthyretin 的信使 RNA；并非编辑 TTR 基因。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "Patisiran 是 siRNA，通过 RNA interference 促使突变型与野生型 TTR mRNA 降解，降低血清 TTR 和组织中的 TTR 蛋白沉积。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "减少形成淀粉样沉积的 TTR 来源，可以干预持续的组织负担；是否改善神经功能仍需独立临床终点验证。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "hATTR 多发性神经病",
+          "detail": "TTR 淀粉样变性相关的成人多发性神经病。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "TTR mRNA",
+          "detail": "突变型和野生型转录本均可受作用。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "Patisiran · siRNA",
+          "detail": "通过 RNAi 降解目标转录本。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "proximal_effect",
+          "label": "TTR 蛋白减少",
+          "detail": "血清 TTR 与组织沉积减少是标签描述的机制结果。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "神经病与生活质量",
+          "detail": "临床试验用神经损害评分和患者报告生活质量评价获益。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "drug",
+          "to": "target",
+          "relation": "促使降解",
+          "logic": "causal",
+          "detail": "RNA interference 降解 TTR mRNA。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "effect",
+          "relation": "转录本减少后",
+          "logic": "causal",
+          "detail": "TTR mRNA 降解后，TTR 蛋白产生减少。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "effect",
+          "to": "disease",
+          "relation": "减少相关蛋白负担",
+          "logic": "conditional",
+          "detail": "减少 TTR 是干预该淀粉样变性病理的理由。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "outcome",
+          "relation": "随机试验观察",
+          "logic": "association",
+          "detail": "18 个月研究的神经损害及生活质量评分优于安慰剂。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "所述人体证据适用于成人 hATTR 多发性神经病，不能自动扩展到所有淀粉样变性。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "mRNA 降解不改写遗传变异，TTR 下降也不能单独证明所有受损神经已修复。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "标签报告输注相关反应和血清维生素 A 降低；减少正常 TTR 也有生理代价。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签明确 mRNA 降解、TTR 蛋白与组织沉积减少的机制。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签中的随机双盲试验显示，18 个月时 mNIS+7 与 Norfolk QoL-DN 变化均有利于 Patisiran。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "这些结果不证明遗传缺陷消失，也不建立所有器官症状均可逆转。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "TTR",
+        "expansion": "Transthyretin",
+        "explanation": "转甲状腺素蛋白；此处为淀粉样沉积相关蛋白。"
+      },
+      {
+        "term": "siRNA",
+        "expansion": "Small interfering RNA",
+        "explanation": "通过 RNA 干扰降低特定信使 RNA 的小 RNA。"
+      },
+      {
+        "term": "hATTR",
+        "expansion": "Hereditary transthyretin-mediated amyloidosis",
+        "explanation": "遗传性转甲状腺素蛋白淀粉样变性。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22ONPATTRO%22&limit=1",
+        "title": "ONPATTRO — FDA structured prescribing information (20250908)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": []
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "prot-mab-example-4",
+    "scope": "therapy",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "partially_understood",
+    "diseaseContext": {
+      "text": "此处限定有淀粉样病理证据的早期 Alzheimer’s disease，即轻度认知障碍或轻度痴呆。Aβ 聚集是疾病病理特征之一，不是全部病理。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "Aggregated Aβ",
+        "kind": "protein",
+        "role": "disease_marker",
+        "explanation": "Lecanemab 识别可溶性和不溶性的聚集 Aβ；病理标志及干预对象不能被等同为唯一病因。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "Lecanemab 是针对聚集 Aβ 的抗体，可降低脑内 Aβ 斑块。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "减少疾病相关聚集蛋白，有理由影响其相关病理过程；是否帮助认知与日常功能必须看患者结局，不能由斑块下降直接推定。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "早期 AD",
+          "detail": "轻度认知障碍或轻度痴呆，并有淀粉样病理证据。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "Aggregated Aβ",
+          "detail": "聚集的 amyloid beta 是抗体识别对象。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "Lecanemab",
+          "detail": "针对聚集 Aβ 的单克隆抗体。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "proximal_effect",
+          "label": "Aβ 斑块减少",
+          "detail": "PET 等读出反映病理标志变化。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "认知／功能下降减慢",
+          "detail": "Clarity AD 中相对安慰剂的下降较少；并非恢复正常认知。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "target",
+          "to": "disease",
+          "relation": "相关病理特征",
+          "logic": "association",
+          "detail": "Aβ 沉积是 AD 的病理特征，不能代表所有病因。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "target",
+          "relation": "识别结合",
+          "logic": "recognition",
+          "detail": "抗体针对可溶性和不溶性聚集 Aβ。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "effect",
+          "relation": "减少斑块",
+          "logic": "causal",
+          "detail": "人体研究观察到淀粉样负荷下降。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "outcome",
+          "relation": "随机试验观察",
+          "logic": "association",
+          "detail": "18 个月试验中认知和功能下降较少。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "试验与标签的起始人群为早期 AD，并确认淀粉样病理。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "斑块减少不等于神经元恢复，也没有证明中晚期 AD 可获得同样结果。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "ARIA 可表现为脑水肿或含铁血黄素沉积，严重病例可危及生命；ApoE ε4 纯合者风险更高。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签和人体研究支持聚集 Aβ 识别与斑块减少。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "Clarity AD 的随机试验在 18 个月观察到认知和功能下降较少，同时存在不良事件。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "unproven": {
+        "text": "该试验并未证明永久阻止 AD 进展，也不能把斑块减少视为所有长期获益的充分解释。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "Aβ",
+        "expansion": "Amyloid beta",
+        "explanation": "淀粉样 β 蛋白；这里关注聚集形态。"
+      },
+      {
+        "term": "ARIA",
+        "expansion": "Amyloid-related imaging abnormalities",
+        "explanation": "淀粉样相关影像异常，包含水肿和出血相关影像改变。"
+      },
+      {
+        "term": "AD",
+        "expansion": "Alzheimer’s disease",
+        "explanation": "阿尔茨海默病。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22LEQEMBI%22&limit=1",
+        "title": "LEQEMBI — FDA structured prescribing information (20260721)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1056/nejmoa2212948",
+        "title": "Lecanemab in Early Alzheimer's Disease.",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": []
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "prot-peptide-example-1",
+    "scope": "therapy",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "此图只解释 Semaglutide 的体重管理机制及 STEP 1：研究对象为无糖尿病的超重或肥胖成人，并结合生活方式干预。不同品牌的其他适应证不在此图中。",
+      "evidenceLevel": "clinical_outcome",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "targets": [
+      {
+        "name": "GLP-1R",
+        "kind": "protein",
+        "role": "physiological_regulator",
+        "explanation": "GLP-1 受体参与正常食欲与能量摄入调节；肥胖并不等于患者一定缺少 GLP-1。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "Semaglutide 作为 GLP-1 receptor agonist 结合并激活受体，影响食欲及热量摄入调节。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "通过改变食欲与能量摄入调节，可以干预体重维持过程。临床减重需要患者试验支持，而不能只凭受体激活推算幅度。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "context",
+          "kind": "disease_state",
+          "label": "超重／肥胖",
+          "detail": "此处为 STEP 1 的成人研究背景，不是完整品牌标签。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "GLP-1R",
+          "detail": "正常生理中的食欲调节受体。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "Semaglutide",
+          "detail": "GLP-1 受体激动剂。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "proximal_effect",
+          "label": "食欲／能量摄入调节",
+          "detail": "作用于相关调控过程。脑区神经元的具体分布与激活证据包含动物研究。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "体重下降",
+          "detail": "STEP 1 中药物加生活方式干预组的减重优于安慰剂加生活方式干预。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "drug",
+          "to": "target",
+          "relation": "激活",
+          "logic": "causal",
+          "detail": "选择性结合并激活 GLP-1 受体。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "effect",
+          "relation": "参与生理调节",
+          "logic": "causal",
+          "detail": "GLP-1 是食欲与热量摄入的生理调节因子。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "effect",
+          "to": "context",
+          "relation": "影响体重相关过程",
+          "logic": "conditional",
+          "detail": "调节摄入是体重管理的机制理由，不是所有肥胖病因的解释。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "outcome",
+          "relation": "随机试验观察",
+          "logic": "association",
+          "detail": "STEP 1 在无糖尿病的超重或肥胖成人中观察到减重。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "把 STEP 1 结果用于推理时，需保留无糖尿病成人和生活方式干预的研究背景。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "这条机制不解释肥胖的所有原因，也不表示停止干预后效果永久维持。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      {
+        "text": "所读 2024 年 Wegovy 标签明确：心血管风险降低的确切机制尚未确立。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "STEP 1 常见胃肠道不良反应，部分参与者因此停药；作用机制不能消除耐受性问题。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "FDA 标签支持 GLP-1R 激动与食欲／热量摄入调节；具体脑区神经元证据含动物研究。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "STEP 1 是随机对照人体减重研究，而不是仅报告受体活性。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "unproven": {
+        "text": "这里未比较 Ozempic、Wegovy、Rybelsus 的全部标签，也不声称三种产品的适用人群相同。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "GLP-1",
+        "expansion": "Glucagon-like peptide-1",
+        "explanation": "参与食欲和代谢调节的肠促胰素。"
+      },
+      {
+        "term": "GLP-1R",
+        "expansion": "Glucagon-like peptide-1 receptor",
+        "explanation": "GLP-1 的受体，属于正常生理调节对象。"
+      },
+      {
+        "term": "Agonist",
+        "expansion": "Receptor agonist",
+        "explanation": "结合并激活受体的作用方式。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22WEGOVY%22&limit=1",
+        "title": "WEGOVY — FDA structured prescribing information (20240423)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1056/nejmoa2032183",
+        "title": "Once-Weekly Semaglutide in Adults with Overweight or Obesity.",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "所读 Wegovy 标签为 2024-04-23 版本，仅用于机制解释，不作为 2026 年完整适应证清单。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "bio-cardiovascular-lipid",
+    "scope": "biological_mechanism",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "高 LDL-C 是动脉粥样硬化相关风险因素。此图用 PCSK9 抑制解释为什么减少 LDLR 降解可以提高 LDL 清除，并以 FOURIER 为具体临床例证。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "PCSK9",
+        "kind": "protein",
+        "role": "physiological_regulator",
+        "explanation": "PCSK9 调节 LDL receptor 的降解；并非每位患者都存在 PCSK9 致病突变。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "name": "LDLR",
+        "kind": "protein",
+        "role": "physiological_regulator",
+        "explanation": "肝细胞表面的 LDL receptor 参与从血液中清除 LDL。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "Evolocumab 结合 PCSK9，抑制其与 LDLR 结合，从而增加可清除 LDL 的受体数量。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "保留更多 LDL receptor 可以增加血液 LDL 清除、降低 LDL-C。降低这一风险因素能否减少事件，应由临床结局验证。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "pcsk9",
+          "kind": "target",
+          "label": "PCSK9",
+          "detail": "可促进肝脏 LDLR 降解的调节蛋白。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "Evolocumab",
+          "detail": "针对 PCSK9 的抗体。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "receptor",
+          "kind": "proximal_effect",
+          "label": "更多可用 LDLR",
+          "detail": "阻止 PCSK9 作用后，可用于清除 LDL 的受体增加。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "ldl",
+          "kind": "proximal_effect",
+          "label": "血液 LDL-C 下降",
+          "detail": "更多受体参与 LDL 清除。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "心血管事件风险",
+          "detail": "FOURIER 中部分复合心血管事件风险下降；不是风险归零。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "drug",
+          "to": "pcsk9",
+          "relation": "阻止 PCSK9–LDLR 结合",
+          "logic": "causal",
+          "detail": "抗体阻止 PCSK9 与 LDLR 结合。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "receptor",
+          "relation": "减少受体降解",
+          "logic": "causal",
+          "detail": "阻止该结合后，更多 LDLR 可参与清除。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "receptor",
+          "to": "ldl",
+          "relation": "增强 LDL 清除",
+          "logic": "causal",
+          "detail": "受体数量增加带来 LDL-C 降低。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "outcome",
+          "relation": "随机试验观察",
+          "logic": "association",
+          "detail": "FOURIER 在接受他汀的 ASCVD 患者中观察到事件风险下降。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "此处临床例证为已患 ASCVD、接受他汀治疗的 FOURIER 人群；并非所有地区的完整现行标签。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "降低 LDL-C 并不移除所有心血管危险因素；试验中仍发生心血管事件。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "不能把一次 LDL-C 检验下降直接换算成个人不会发生心血管事件。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签解释 PCSK9、LDLR 降解与 LDL 清除的分子关系。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "FOURIER 为随机双盲安慰剂对照研究，支持特定 ASCVD 人群的事件获益。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "unproven": {
+        "text": "这一机制与试验不支持所有 LDL 降低幅度均带来相同个体获益。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "PCSK9",
+        "expansion": "Proprotein convertase subtilisin/kexin type 9",
+        "explanation": "参与 LDL 受体降解调节的蛋白。"
+      },
+      {
+        "term": "LDLR",
+        "expansion": "Low-density lipoprotein receptor",
+        "explanation": "低密度脂蛋白受体，帮助清除血液 LDL。"
+      },
+      {
+        "term": "ASCVD",
+        "expansion": "Atherosclerotic cardiovascular disease",
+        "explanation": "动脉粥样硬化性心血管疾病。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22REPATHA%22&limit=1",
+        "title": "REPATHA — FDA structured prescribing information (20261012)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1056/nejmoa1615664",
+        "title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease.",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": []
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "bio-dna-damage-repair",
+    "scope": "biological_mechanism",
+    "sourceRecordCommit": "a7a9490cc394de35a8903f813857623767a8bac2",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "BRCA1/2 功能缺陷可削弱 homologous recombination DNA 修复。此图展示在该背景下利用其他修复依赖的合成致死理由。",
+      "evidenceLevel": "preclinical",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "targets": [
+      {
+        "name": "PARP",
+        "kind": "protein",
+        "role": "therapeutic_dependency",
+        "explanation": "PARP 参与正常 DNA 修复。它是某些修复缺陷背景下可利用的依赖，不是必然的肿瘤致病驱动。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "name": "BRCA1/2",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "这里关键是功能缺陷；不能把任何检测到的变异均视为相同的修复缺陷。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "PARP inhibition 抑制酶活性；olaparib 的体外机制还涉及 PARP–DNA 复合物增加，导致 DNA 损伤和癌细胞死亡。",
+      "evidenceLevel": "preclinical",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "当同源重组修复已经受损，再阻断或困住另一修复环节，可能使损伤超过细胞承受能力。选择性依赖的是疾病背景，而非声称所有癌细胞都有相同脆弱性。",
+      "evidenceLevel": "preclinical",
+      "sourceIds": [
+        "paper",
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "defect",
+          "kind": "disease_state",
+          "label": "BRCA1/2 功能缺陷",
+          "detail": "同源重组修复能力受损。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "PARP 修复依赖",
+          "detail": "PARP 参与正常 DNA 修复。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "drug",
+          "kind": "intervention",
+          "label": "PARP inhibitor",
+          "detail": "以 olaparib 标签和基础研究解释此作用。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "damage",
+          "kind": "proximal_effect",
+          "label": "DNA 损伤积累",
+          "detail": "PARP 抑制与复合物增加可加重细胞损伤。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "death",
+          "kind": "disease_effect",
+          "label": "易感细胞死亡",
+          "detail": "细胞及动物模型支持选择性的抗肿瘤作用；并非通用患者结局。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "defect",
+          "to": "damage",
+          "relation": "修复能力不足",
+          "logic": "conditional",
+          "detail": "BRCA 功能缺陷使部分 DNA 损伤难以通过同源重组修复。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "target",
+          "relation": "抑制／形成复合物",
+          "logic": "causal",
+          "detail": "Olaparib 的体外作用包括酶抑制和 PARP–DNA 复合物增加。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "drug",
+          "to": "damage",
+          "relation": "增加损伤负担",
+          "logic": "conditional",
+          "detail": "药物导致的损伤在修复缺陷背景中更可能产生细胞毒性。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "damage",
+          "to": "death",
+          "relation": "损伤超出耐受",
+          "logic": "conditional",
+          "detail": "基础研究中出现染色体不稳定、停滞与凋亡。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "需要匹配具体肿瘤的修复缺陷与药物适用背景；不能仅凭“DDR 相关变异”推断同等敏感。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper",
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "基础合成致死关系不提供各癌种的获益大小，也不证明对正常组织没有毒性。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "paper",
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若检测到的变异没有造成所假定的功能缺陷，本图的选择性理由可能不成立。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper",
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "2005 年 BRCA 缺陷细胞研究支持 PARP 抑制的选择性敏感；标签补充 olaparib 体外与动物机制。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "paper",
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "此图未纳入特定癌种随机试验，不能据此估计患者获益。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      },
+      "unproven": {
+        "text": "其他 HRR 基因变异是否带来相同效应，必须按变异、癌种与临床研究分别判断。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "PARP",
+        "expansion": "Poly(ADP-ribose) polymerase",
+        "explanation": "参与 DNA 修复等正常细胞功能的酶。"
+      },
+      {
+        "term": "HRR",
+        "expansion": "Homologous recombination repair",
+        "explanation": "利用同源模板修复 DNA 的过程。"
+      },
+      {
+        "term": "Synthetic lethality",
+        "expansion": "Synthetic lethality",
+        "explanation": "单一缺陷可存活，特定双重功能缺失共同造成细胞死亡的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "label",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22LYNPARZA%22&limit=1",
+        "title": "LYNPARZA — FDA structured prescribing information (20250710)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1038/nature03445",
+        "title": "Targeting the DNA repair defect in BRCA mutant cells as a therapeutic strategy.",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": []
+  }
+]

@@ -80,3 +80,12 @@ import runpy
 runpy.run_path(str(ROOT/'scripts/refresh-reading-lineage.py'),run_name='__main__')
 runpy.run_path(str(ROOT/'scripts/build-audit.py'),run_name='__main__')
 runpy.run_path(str(ROOT/'scripts/build-coverage-audit.py'),run_name='__main__')
+
+# Independent source-bounded mechanism rationale pilot.
+rationales=json.loads((ROOT/'src/data/mechanism-rationales.json').read_text())
+write('data/mechanism-rationales.json',rationales)
+mechanism_page=(ROOT/'src/mechanisms.html').read_text()
+for token,path in [('__CSS_VERSION__','assets/workbench.css'),('__RATIONALE_CSS__','assets/rationale.css'),('__RATIONALE_JS__','assets/rationale.js')]:
+ mechanism_page=mechanism_page.replace(token,hashlib.sha256((ROOT/path).read_bytes()).hexdigest()[:12])
+(ROOT/'mechanisms').mkdir(exist_ok=True)
+(ROOT/'mechanisms/index.html').write_text(mechanism_page)
