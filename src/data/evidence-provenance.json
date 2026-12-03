@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T00:29:23+00:00",
+  "syncedAt": "2026-12-03T01:23:05+00:00",
   "siteReportedResearchCutoff": "2026-12-02",
   "sourceFiles": {
     "cgt": {
@@ -9,18 +9,28 @@
     },
     "aibio": {
       "file": "ai-bio-atlas/data.json",
-      "sha256": "83339278376835999f311d16defade5756cdffbd4aba4dd19d16c867c9dd98c3",
-      "recordCount": 349
+      "sha256": "d38c14b858d5c2f3aec020a1fde033ffef49385bd043151d4de5044eb4607d6b",
+      "recordCount": 352
     }
   },
   "outputBeforeSHA256": "0b5c0c01302370b40feecb1d12bf4bb09279f833fc3cc1fe14ad08ba4b204cb0",
-  "outputSHA256": "0b5c0c01302370b40feecb1d12bf4bb09279f833fc3cc1fe14ad08ba4b204cb0",
-  "mirroredRecords": 770,
-  "changedRecords": [],
+  "outputSHA256": "45440fee7c0ac614cc5f57228241f3e49d14e8c11a296be6fb11af1665279c0d",
+  "mirroredRecords": 773,
+  "changedRecords": [
+    "ai:imaging-deepcell-kiosk",
+    "ai:protein-ml-directed-evolution-review2019",
+    "ai:protein-ml-assisted-evolution2019"
+  ],
+  "explicitlyMappedAdditions": [
+    "ai:imaging-deepcell-kiosk",
+    "ai:protein-ml-directed-evolution-review2019",
+    "ai:protein-ml-assisted-evolution2019"
+  ],
   "newPrimaryRecordsAwaitingMapping": {
     "cgt": [],
     "ai": []
   },
-  "mappingSHA256": "db7c119d3256baf3e157f7c7eb7e5130a45c432681972aa1ba99cbd4a74542e8",
+  "preservedMappingSHA256": "db7c119d3256baf3e157f7c7eb7e5130a45c432681972aa1ba99cbd4a74542e8",
+  "mappingSHA256": "65262950eeab8d2e4d159d9fdc76df711951d07f8e6594c1181d0c008eeb2030",
   "scope": "Mirrors factual fields from primary atlases. Preserves nodeIds, reviewed 97-node prose and 38 original depth-group editorial text. Does not represent independent medical review."
 }

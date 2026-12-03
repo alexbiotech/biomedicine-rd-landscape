@@ -1,0 +1,1649 @@
+[
+  {
+    "id": "bio-autoimmune-tolerance",
+    "title": "自身免疫：细胞、抗体与组织损伤",
+    "scene": "immune",
+    "nodes": [
+      {
+        "id": "self",
+        "label": "自身成分",
+        "shape": "tissue",
+        "x": 100,
+        "y": 180,
+        "mx": 95,
+        "my": 95,
+        "role": "被识别的对象",
+        "explanation": "自身免疫研究关注免疫反应如何指向自身成分；自身抗体与器官损伤仍需分别评价。"
+      },
+      {
+        "id": "bcell",
+        "label": "B细胞相关反应",
+        "shape": "cell",
+        "x": 330,
+        "y": 140,
+        "mx": 290,
+        "my": 110,
+        "role": "适应性免疫",
+        "explanation": "SLE例证观察B细胞、自身抗体和疾病活动。细胞数量变化不等于长期耐受已经建立。"
+      },
+      {
+        "id": "antibody",
+        "label": "自身抗体",
+        "shape": "antibody",
+        "x": 550,
+        "y": 125,
+        "mx": 285,
+        "my": 295,
+        "role": "可测量的免疫指标",
+        "explanation": "研究中的抗双链DNA抗体是观察指标之一，需与炎症、器官状态及随访共同解释。"
+      },
+      {
+        "id": "tissue",
+        "label": "器官炎症与损伤",
+        "shape": "organ",
+        "x": 670,
+        "y": 295,
+        "mx": 95,
+        "my": 305,
+        "role": "组织结果",
+        "explanation": "不能单凭一个细胞或抗体指标推断器官状态的长期变化。"
+      },
+      {
+        "id": "tolerance",
+        "label": "免疫耐受状态",
+        "shape": "shield",
+        "x": 310,
+        "y": 315,
+        "mx": 190,
+        "my": 470,
+        "role": "长期判断",
+        "explanation": "疾病缓解、免疫组成变化和长期耐受是不同问题。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "recognition",
+        "source": "self",
+        "target": "bcell",
+        "kind": "association",
+        "label": "自身反应",
+        "explanation": "表示自身成分与异常免疫识别之间的关系，具体背景因疾病而异。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "antibodies",
+        "source": "bcell",
+        "target": "antibody",
+        "kind": "promotes",
+        "label": "抗体相关反应",
+        "explanation": "B细胞相关反应与自身抗体形成有关；不同亚群不能视为同一种状态。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "injury",
+        "source": "antibody",
+        "target": "tissue",
+        "kind": "association",
+        "label": "与疾病表现关联",
+        "explanation": "早期单臂研究同时观察抗体与临床变化，不能独立量化此关系的因果贡献。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "restraint",
+        "source": "tolerance",
+        "target": "bcell",
+        "kind": "inhibits",
+        "label": "限制自身反应",
+        "explanation": "耐受在概念上限制针对自身成分的反应，不表示患者已获永久耐受。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "outcome",
+        "source": "tissue",
+        "target": "tolerance",
+        "kind": "association",
+        "label": "需长期随访",
+        "explanation": "短期炎症改善不能替代长期耐受证据。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2022年SLE研究为5名患者的早期观察；缓解信号不能推定长期永久耐受。",
+    "focus": "bcell",
+    "sourceUrls": [
+      "https://doi.org/10.1038/s41591-022-02017-5"
+    ],
+    "sourceTitle": "Anti-CD19 CAR T cell therapy for refractory systemic lupus erythematosus.",
+    "sourceYear": 2022,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-bbb-neurovascular",
+    "title": "血脑屏障：相邻细胞共同维持边界",
+    "scene": "barrier",
+    "nodes": [
+      {
+        "id": "blood",
+        "label": "血液侧分子",
+        "shape": "molecules",
+        "x": 120,
+        "y": 90,
+        "mx": 100,
+        "my": 80,
+        "role": "血液侧",
+        "explanation": "屏障限制血液与脑之间分子和离子的移动；可达性依赖具体分子与屏障状态。"
+      },
+      {
+        "id": "endothelium",
+        "label": "脑血管内皮",
+        "shape": "barrier",
+        "x": 390,
+        "y": 180,
+        "mx": 205,
+        "my": 235,
+        "role": "屏障细胞层",
+        "explanation": "细胞连接和运输行为共同影响通透性。"
+      },
+      {
+        "id": "pericyte",
+        "label": "周细胞",
+        "shape": "cell",
+        "x": 240,
+        "y": 320,
+        "mx": 85,
+        "my": 420,
+        "role": "内皮旁的细胞",
+        "explanation": "小鼠发育期研究显示周细胞参与屏障形成和功能，不能直接外推成人递送效果。"
+      },
+      {
+        "id": "brain",
+        "label": "脑组织环境",
+        "shape": "neuron",
+        "x": 650,
+        "y": 285,
+        "mx": 305,
+        "my": 420,
+        "role": "屏障另一侧",
+        "explanation": "脑组织暴露、局部作用和神经功能属于不同层级。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "boundary",
+        "source": "endothelium",
+        "target": "blood",
+        "kind": "inhibits",
+        "label": "限制通行",
+        "explanation": "屏障限制部分物质移动，而非所有分子均完全不能进入。",
+        "curve": -25,
+        "mcurve": -20
+      },
+      {
+        "id": "support",
+        "source": "pericyte",
+        "target": "endothelium",
+        "kind": "promotes",
+        "label": "支持屏障功能",
+        "explanation": "原始研究支持周细胞与内皮相互作用参与发育期屏障功能。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "exposure",
+        "source": "blood",
+        "target": "brain",
+        "kind": "association",
+        "label": "通透性与暴露",
+        "explanation": "这条虚线是组织暴露的问题，不表示已有临床递送方案。",
+        "curve": -80,
+        "mcurve": 90
+      },
+      {
+        "id": "neural",
+        "source": "endothelium",
+        "target": "brain",
+        "kind": "association",
+        "label": "神经环境",
+        "explanation": "改变通透性不能自动推成神经功能获益。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2010年小鼠发育期研究显示周细胞参与屏障形成；并非成人递送技术的临床验证。",
+    "focus": "endothelium",
+    "sourceUrls": [
+      "https://doi.org/10.1038/nature09513"
+    ],
+    "sourceTitle": "Pericytes are required for blood-brain barrier integrity during embryogenesis.",
+    "sourceYear": 2010,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-cancer-immunity-cycle",
+    "title": "肿瘤免疫：识别与抑制同时存在",
+    "scene": "tumour",
+    "nodes": [
+      {
+        "id": "tcell",
+        "label": "CD8 T细胞",
+        "shape": "cell",
+        "x": 150,
+        "y": 190,
+        "mx": 95,
+        "my": 175,
+        "role": "效应细胞",
+        "explanation": "既存CD8细胞与研究中的治疗反应相关。免疫浸润不等于每个细胞都具有有效杀伤功能。"
+      },
+      {
+        "id": "pd1",
+        "label": "PD-1 / PD-L1",
+        "shape": "receptor",
+        "x": 395,
+        "y": 170,
+        "mx": 285,
+        "my": 180,
+        "role": "局部抑制界面",
+        "explanation": "PD-1与PD-L1相互作用可限制T细胞反应，属于本例中的适应性免疫抵抗。"
+      },
+      {
+        "id": "tumour",
+        "label": "肿瘤组织",
+        "shape": "tumour",
+        "x": 645,
+        "y": 190,
+        "mx": 280,
+        "my": 385,
+        "role": "组织位置",
+        "explanation": "肿瘤内部和边缘的细胞状态影响对免疫反应的解释。"
+      },
+      {
+        "id": "blockade",
+        "label": "PD-1阻断",
+        "shape": "antibody",
+        "x": 390,
+        "y": 45,
+        "mx": 195,
+        "my": 55,
+        "role": "研究干预例证",
+        "explanation": "对抑制关系的干预不保证每位患者都有临床反应。"
+      },
+      {
+        "id": "response",
+        "label": "组织与影像变化",
+        "shape": "organ",
+        "x": 410,
+        "y": 340,
+        "mx": 90,
+        "my": 420,
+        "role": "独立测量的结果",
+        "explanation": "细胞变化和影像变化相关，不表示某个标志物能替代全部临床结局。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "brake",
+        "source": "pd1",
+        "target": "tcell",
+        "kind": "inhibits",
+        "label": "限制T细胞反应",
+        "explanation": "本例的抑制界面不能代表肿瘤微环境中所有抑制机制。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "kill",
+        "source": "tcell",
+        "target": "tumour",
+        "kind": "inhibits",
+        "label": "抗肿瘤作用",
+        "explanation": "有效效应细胞可参与抗肿瘤反应，仍受抗原与组织背景限制。",
+        "curve": -65,
+        "mcurve": 50
+      },
+      {
+        "id": "release",
+        "source": "blockade",
+        "target": "pd1",
+        "kind": "inhibits",
+        "label": "阻断抑制界面",
+        "explanation": "干预抑制关系和临床获益是不同层次。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "association",
+        "source": "tcell",
+        "target": "response",
+        "kind": "association",
+        "label": "研究中的关联",
+        "explanation": "研究中肿瘤内CD8变化与影像病灶变化相关。",
+        "curve": 35,
+        "mcurve": 0
+      },
+      {
+        "id": "measure",
+        "source": "tumour",
+        "target": "response",
+        "kind": "association",
+        "label": "组织读出",
+        "explanation": "病灶结果需由相应研究人群和测量支持。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2014年黑色素瘤患者样本研究连接既存CD8细胞与PD-1治疗反应；适用范围是该研究背景。",
+    "focus": "pd1",
+    "sourceUrls": [
+      "https://doi.org/10.1038/nature13954"
+    ],
+    "sourceTitle": "PD-1 blockade induces responses by inhibiting adaptive immune resistance.",
+    "sourceYear": 2014,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-cardiovascular-lipid",
+    "title": "脂质与血管：标志物和事件分层观察",
+    "scene": "vessel",
+    "nodes": [
+      {
+        "id": "metabolism",
+        "label": "脂蛋白代谢",
+        "shape": "liver",
+        "x": 110,
+        "y": 140,
+        "mx": 95,
+        "my": 100,
+        "role": "代谢层",
+        "explanation": "脂蛋白代谢影响血液中的脂质状态，具体干预的作用不能推广为所有降脂路线都相同。"
+      },
+      {
+        "id": "ldl",
+        "label": "血液LDL状态",
+        "shape": "molecules",
+        "x": 365,
+        "y": 135,
+        "mx": 285,
+        "my": 120,
+        "role": "血液标志物",
+        "explanation": "LDL-C是FOURIER观察的标志物；变化幅度与临床事件属于不同终点。"
+      },
+      {
+        "id": "vessel",
+        "label": "动脉粥样硬化背景",
+        "shape": "artery",
+        "x": 620,
+        "y": 190,
+        "mx": 285,
+        "my": 355,
+        "role": "血管疾病背景",
+        "explanation": "例证研究的人群已有动脉粥样硬化性心血管疾病，并接受背景治疗。"
+      },
+      {
+        "id": "pcsk9",
+        "label": "PCSK9抑制",
+        "shape": "antibody",
+        "x": 315,
+        "y": 325,
+        "mx": 90,
+        "my": 325,
+        "role": "特定机制例证",
+        "explanation": "FOURIER研究特定PCSK9抑制产品。"
+      },
+      {
+        "id": "events",
+        "label": "心血管临床事件",
+        "shape": "heart",
+        "x": 650,
+        "y": 345,
+        "mx": 195,
+        "my": 485,
+        "role": "患者结局",
+        "explanation": "心血管事件需由临床研究直接记录，不能只由一个标志物推定。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "lipids",
+        "source": "metabolism",
+        "target": "ldl",
+        "kind": "association",
+        "label": "代谢与血脂",
+        "explanation": "概念关系用于区分代谢层和测量层，不是每条代谢支路的定量模型。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "lower",
+        "source": "pcsk9",
+        "target": "ldl",
+        "kind": "inhibits",
+        "label": "特定产品降低LDL-C",
+        "explanation": "随机试验中该产品降低LDL-C；不表示所有患者或所有脂质干预有相同结果。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "risk",
+        "source": "ldl",
+        "target": "vessel",
+        "kind": "association",
+        "label": "血脂与疾病背景",
+        "explanation": "血脂状态与动脉粥样硬化相关，仍需结合既有疾病与其他风险。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "outcome",
+        "source": "vessel",
+        "target": "events",
+        "kind": "association",
+        "label": "独立观察临床事件",
+        "explanation": "临床事件是独立结局，不能用血脂变化完全替代。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "trial",
+        "source": "pcsk9",
+        "target": "events",
+        "kind": "association",
+        "label": "由随机试验评价",
+        "explanation": "例证通过随机试验评价事件，而不是凭机制箭头宣称获益。",
+        "curve": 30,
+        "mcurve": 40
+      }
+    ],
+    "scope": "FOURIER随机试验在既有心血管疾病人群观察PCSK9抑制和临床事件；不是所有降脂机制的通用结论。",
+    "focus": "ldl",
+    "sourceUrls": [
+      "https://doi.org/10.1056/nejmoa1615664"
+    ],
+    "sourceTitle": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease.",
+    "sourceYear": 2017,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-central-dogma-rna",
+    "title": "基因表达：核内信息与蛋白产出",
+    "scene": "expression",
+    "nodes": [
+      {
+        "id": "dna",
+        "label": "基因信息",
+        "shape": "dna",
+        "x": 110,
+        "y": 190,
+        "mx": 100,
+        "my": 100,
+        "role": "核内信息层",
+        "explanation": "基因信息经转录及后续过程形成蛋白产出；不同层级不能用同一个测量替代。"
+      },
+      {
+        "id": "rna",
+        "label": "RNA与加工状态",
+        "shape": "rna",
+        "x": 340,
+        "y": 180,
+        "mx": 290,
+        "my": 115,
+        "role": "转录本层",
+        "explanation": "RNA丰度和加工状态是中间层，未必等同最终蛋白功能。"
+      },
+      {
+        "id": "protein",
+        "label": "蛋白产出",
+        "shape": "protein",
+        "x": 610,
+        "y": 160,
+        "mx": 290,
+        "my": 345,
+        "role": "蛋白层",
+        "explanation": "蛋白数量、位置与功能仍需单独观察。"
+      },
+      {
+        "id": "interference",
+        "label": "RNA干扰",
+        "shape": "rna",
+        "x": 330,
+        "y": 340,
+        "mx": 90,
+        "my": 325,
+        "role": "机制例证",
+        "explanation": "1998年线虫研究建立RNA干扰的机制证据。"
+      },
+      {
+        "id": "function",
+        "label": "细胞功能",
+        "shape": "cell",
+        "x": 665,
+        "y": 335,
+        "mx": 195,
+        "my": 490,
+        "role": "功能层",
+        "explanation": "干预信息层之后，还需要验证相关细胞功能是否改变。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "transcribe",
+        "source": "dna",
+        "target": "rna",
+        "kind": "promotes",
+        "label": "转录与加工",
+        "explanation": "总览表示基因信息到转录本的过程；RNA加工会影响后续产出。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "translate",
+        "source": "rna",
+        "target": "protein",
+        "kind": "promotes",
+        "label": "翻译相关产出",
+        "explanation": "RNA参与蛋白产出，但两种分子的数量和功能不等价。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "silence",
+        "source": "interference",
+        "target": "rna",
+        "kind": "inhibits",
+        "label": "干扰基因表达",
+        "explanation": "表示原始线虫例证中的表达抑制机制，不代表人体产品已具组织可达性。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "readout",
+        "source": "protein",
+        "target": "function",
+        "kind": "association",
+        "label": "需验证功能",
+        "explanation": "蛋白变化之后需追踪功能，不能只看上游标志物。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "1998年线虫实验建立RNA干扰机制证据，不能直接证明人体产品的组织可达性。",
+    "focus": "rna",
+    "sourceUrls": [
+      "https://doi.org/10.1038/35888"
+    ],
+    "sourceTitle": "Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans.",
+    "sourceYear": 1998,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-dna-damage-repair",
+    "title": "DNA修复：并行支路与背景依赖",
+    "scene": "repair",
+    "nodes": [
+      {
+        "id": "damage",
+        "label": "DNA损伤",
+        "shape": "dna",
+        "x": 90,
+        "y": 200,
+        "mx": 100,
+        "my": 85,
+        "role": "起始状态",
+        "explanation": "损伤类型与遗传背景共同影响细胞所依赖的修复过程。"
+      },
+      {
+        "id": "brca",
+        "label": "BRCA相关修复",
+        "shape": "dna",
+        "x": 325,
+        "y": 85,
+        "mx": 290,
+        "my": 100,
+        "role": "修复支路",
+        "explanation": "2005年例证关注BRCA缺陷背景中的修复依赖；不是所有细胞共享同一种敏感性。"
+      },
+      {
+        "id": "parp",
+        "label": "PARP相关修复",
+        "shape": "protein",
+        "x": 325,
+        "y": 305,
+        "mx": 95,
+        "my": 300,
+        "role": "另一修复支路",
+        "explanation": "PARP相关修复与其他修复机制共同处理损伤，图示仅保留概念层关系。"
+      },
+      {
+        "id": "lesion",
+        "label": "未修复的损伤",
+        "shape": "dna",
+        "x": 565,
+        "y": 205,
+        "mx": 290,
+        "my": 310,
+        "role": "累积结果",
+        "explanation": "修复受限可使损伤持续，具体变化须由相应细胞或组织证据支持。"
+      },
+      {
+        "id": "survival",
+        "label": "细胞存活",
+        "shape": "cell",
+        "x": 715,
+        "y": 330,
+        "mx": 190,
+        "my": 490,
+        "role": "细胞表型",
+        "explanation": "原研究观察染色体不稳定、细胞周期与存活相关变化，临床效应是另一证据层。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "branch1",
+        "source": "damage",
+        "target": "brca",
+        "kind": "association",
+        "label": "背景影响依赖",
+        "explanation": "损伤与修复背景决定应如何解释这一支路。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "branch2",
+        "source": "damage",
+        "target": "parp",
+        "kind": "association",
+        "label": "并行修复过程",
+        "explanation": "不同修复过程可相互配合或补偿，并非简单相加。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "repair1",
+        "source": "brca",
+        "target": "lesion",
+        "kind": "inhibits",
+        "label": "限制损伤持续",
+        "explanation": "修复功能受损时，另一支路的变化可能产生不同影响。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "repair2",
+        "source": "parp",
+        "target": "lesion",
+        "kind": "inhibits",
+        "label": "限制损伤持续",
+        "explanation": "2005年例证支持在BRCA缺陷背景中研究PARP抑制后的敏感性。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "viability",
+        "source": "lesion",
+        "target": "survival",
+        "kind": "inhibits",
+        "label": "影响细胞存活",
+        "explanation": "细胞层损伤和存活关系不能直接当作临床治疗窗口。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2005年BRCA缺陷细胞研究提供PARP相关合成致死例证；临床作用还需特定产品证据。",
+    "focus": "brca",
+    "sourceUrls": [
+      "https://doi.org/10.1038/nature03445"
+    ],
+    "sourceTitle": "Targeting the DNA repair defect in BRCA mutant cells as a therapeutic strategy.",
+    "sourceYear": 2005,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-epigenetic-chromatin",
+    "title": "染色质：状态变化与功能验证分开",
+    "scene": "chromatin",
+    "nodes": [
+      {
+        "id": "chromatin",
+        "label": "染色质状态",
+        "shape": "chromatin",
+        "x": 125,
+        "y": 110,
+        "mx": 100,
+        "my": 95,
+        "role": "信息可用性背景",
+        "explanation": "染色质调控与细胞身份、表达程序相关；示意图不显示诱导方案或条件。"
+      },
+      {
+        "id": "expression",
+        "label": "基因表达程序",
+        "shape": "rna",
+        "x": 365,
+        "y": 130,
+        "mx": 295,
+        "my": 115,
+        "role": "表达层",
+        "explanation": "细胞状态变化应同时检查表达特征与功能，不能由单一标志物定义。"
+      },
+      {
+        "id": "state1",
+        "label": "已分化细胞状态",
+        "shape": "cell",
+        "x": 175,
+        "y": 320,
+        "mx": 95,
+        "my": 330,
+        "role": "起始状态例子",
+        "explanation": "2006年研究中的起始材料为小鼠细胞，不等同人体治疗产品。"
+      },
+      {
+        "id": "state2",
+        "label": "改变后的细胞状态",
+        "shape": "cell",
+        "x": 570,
+        "y": 315,
+        "mx": 295,
+        "my": 335,
+        "role": "研究中的状态变化",
+        "explanation": "原研究展示细胞状态可以改变，但并未建立安全人体细胞产品。"
+      },
+      {
+        "id": "function",
+        "label": "组织功能与稳定性",
+        "shape": "organ",
+        "x": 675,
+        "y": 105,
+        "mx": 190,
+        "my": 495,
+        "role": "需要另证的结果",
+        "explanation": "身份标志、稳定性、组织功能与安全性需要独立证据。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "program",
+        "source": "chromatin",
+        "target": "expression",
+        "kind": "association",
+        "label": "状态与表达",
+        "explanation": "总览中的状态和表达关系不是每条调控路径的完整因果图。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "identity",
+        "source": "expression",
+        "target": "state2",
+        "kind": "association",
+        "label": "与细胞身份相连",
+        "explanation": "表达程序可用于解释细胞状态，但不能替代功能评价。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "transition",
+        "source": "state1",
+        "target": "state2",
+        "kind": "association",
+        "label": "原始研究的状态变化",
+        "explanation": "仅表示小鼠研究观察到状态变化，不包含重编程步骤。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "uncertainty",
+        "source": "state2",
+        "target": "function",
+        "kind": "association",
+        "label": "仍需功能验证",
+        "explanation": "状态改变不自动等同于安全、稳定的组织功能。",
+        "curve": 35,
+        "mcurve": 35
+      }
+    ],
+    "scope": "2006年小鼠细胞研究证明细胞状态可以改变，不构成安全人体细胞产品的证据。",
+    "focus": "chromatin",
+    "sourceUrls": [
+      "https://doi.org/10.1016/j.cell.2006.07.024"
+    ],
+    "sourceTitle": "Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors.",
+    "sourceYear": 2006,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-fibrosis-senescence",
+    "title": "组织修复：基质、衰老细胞与功能",
+    "scene": "matrix",
+    "nodes": [
+      {
+        "id": "injury",
+        "label": "组织损伤",
+        "shape": "tissue",
+        "x": 100,
+        "y": 110,
+        "mx": 95,
+        "my": 85,
+        "role": "组织背景",
+        "explanation": "损伤、修复阶段与器官背景影响对细胞状态的解释。"
+      },
+      {
+        "id": "repair",
+        "label": "修复与基质变化",
+        "shape": "matrix",
+        "x": 350,
+        "y": 110,
+        "mx": 290,
+        "my": 110,
+        "role": "组织结构",
+        "explanation": "基质改变和组织功能不是同一指标；纤维化需要按器官与阶段讨论。"
+      },
+      {
+        "id": "senescent",
+        "label": "衰老细胞状态",
+        "shape": "cell",
+        "x": 260,
+        "y": 315,
+        "mx": 95,
+        "my": 320,
+        "role": "细胞状态",
+        "explanation": "细胞衰老包含增殖停止等特征，不能简单等同于所有组织的年龄。"
+      },
+      {
+        "id": "division",
+        "label": "细胞增殖",
+        "shape": "cells",
+        "x": 520,
+        "y": 315,
+        "mx": 290,
+        "my": 325,
+        "role": "细胞行为",
+        "explanation": "增殖停止是衰老状态的重要特征，但单一读出不能独立确定全部细胞状态。"
+      },
+      {
+        "id": "function",
+        "label": "组织功能",
+        "shape": "organ",
+        "x": 680,
+        "y": 160,
+        "mx": 195,
+        "my": 490,
+        "role": "功能结局",
+        "explanation": "2011年特定小鼠模型提供衰老细胞与组织功能的证据，不证明人体抗衰治疗已经成立。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "repairing",
+        "source": "injury",
+        "target": "repair",
+        "kind": "association",
+        "label": "损伤与修复",
+        "explanation": "这里是组织过程总览，不把每种损伤都视为必然发生纤维化。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "state",
+        "source": "injury",
+        "target": "senescent",
+        "kind": "association",
+        "label": "细胞状态关联",
+        "explanation": "损伤或功能异常与衰老状态可有关联，具体组织背景需另查。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "arrest",
+        "source": "senescent",
+        "target": "division",
+        "kind": "inhibits",
+        "label": "增殖停止",
+        "explanation": "表示细胞衰老概念中的增殖限制，不是治疗效果。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "matrixout",
+        "source": "repair",
+        "target": "function",
+        "kind": "association",
+        "label": "结构与功能",
+        "explanation": "结构变化要与实际组织功能分别观察。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "senout",
+        "source": "senescent",
+        "target": "function",
+        "kind": "association",
+        "label": "模型中的功能关系",
+        "explanation": "原研究的功能结论限于其小鼠背景；不是人体纤维化或抗衰治疗证明。",
+        "curve": 25,
+        "mcurve": 30
+      }
+    ],
+    "scope": "2011年小鼠研究提供衰老细胞与组织功能的因果例证；不能表述为人体抗衰老治疗已成立。",
+    "focus": "senescent",
+    "sourceUrls": [
+      "https://doi.org/10.1038/nature10600"
+    ],
+    "sourceTitle": "Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders.",
+    "sourceYear": 2011,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-host-microbiome",
+    "title": "菌群与宿主：跨组织关联需要因果证据",
+    "scene": "gut",
+    "nodes": [
+      {
+        "id": "community",
+        "label": "肠道菌群",
+        "shape": "microbes",
+        "x": 120,
+        "y": 100,
+        "mx": 100,
+        "my": 95,
+        "role": "群落层",
+        "explanation": "群落组成与宿主环境共同变化，相关性不等于治疗因果。"
+      },
+      {
+        "id": "mucosa",
+        "label": "肠黏膜环境",
+        "shape": "barrier",
+        "x": 330,
+        "y": 225,
+        "mx": 285,
+        "my": 180,
+        "role": "组织界面",
+        "explanation": "早期研究同时观察肠黏膜的免疫与表达变化，不代表已明确每种微生物的作用。"
+      },
+      {
+        "id": "immune",
+        "label": "免疫细胞浸润",
+        "shape": "cells",
+        "x": 540,
+        "y": 310,
+        "mx": 95,
+        "my": 340,
+        "role": "宿主反应",
+        "explanation": "浸润数量、细胞状态和临床反应属于不同层级。"
+      },
+      {
+        "id": "tumour",
+        "label": "肿瘤微环境",
+        "shape": "tumour",
+        "x": 680,
+        "y": 120,
+        "mx": 290,
+        "my": 370,
+        "role": "远端组织",
+        "explanation": "研究观察肿瘤微环境变化；图中跨组织虚线不预设单一介导通路。"
+      },
+      {
+        "id": "response",
+        "label": "临床反应信号",
+        "shape": "organ",
+        "x": 330,
+        "y": 350,
+        "mx": 190,
+        "my": 500,
+        "role": "初步人体结果",
+        "explanation": "10名黑色素瘤患者的一期研究只提供早期信号，不能推广到所有癌种。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "local",
+        "source": "community",
+        "target": "mucosa",
+        "kind": "association",
+        "label": "宿主与群落",
+        "explanation": "示意相互关联的局部环境，不代表每类菌群都有相同效应。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "infiltrate",
+        "source": "mucosa",
+        "target": "immune",
+        "kind": "association",
+        "label": "研究中的组织变化",
+        "explanation": "原研究报告免疫浸润和表达变化，未由此确证所有因果环节。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "remote",
+        "source": "immune",
+        "target": "tumour",
+        "kind": "association",
+        "label": "跨组织关联",
+        "explanation": "虚线强调从肠道到肿瘤的关联仍需独立机制与临床证据。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "clinical",
+        "source": "tumour",
+        "target": "response",
+        "kind": "association",
+        "label": "需直接观察结局",
+        "explanation": "不能以群落或组织标志物替代患者结局。",
+        "curve": 30,
+        "mcurve": 30
+      }
+    ],
+    "scope": "2021年黑色素瘤1期研究仅10名患者，提供早期可行性及反应信号；无依据推广到其他癌种。",
+    "focus": "community",
+    "sourceUrls": [
+      "https://doi.org/10.1126/science.abb5920"
+    ],
+    "sourceTitle": "Fecal microbiota transplant promotes response in immunotherapy-refractory melanoma patients.",
+    "sourceYear": 2021,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-innate-sensing",
+    "title": "先天感知：胞质信号到干扰素反应",
+    "scene": "innate",
+    "nodes": [
+      {
+        "id": "dna",
+        "label": "胞质DNA信号",
+        "shape": "dna",
+        "x": 90,
+        "y": 185,
+        "mx": 95,
+        "my": 100,
+        "role": "细胞内异常位置的信号",
+        "explanation": "DNA处于胞质可成为免疫感知信号；并不意味着所有背景下都应增强该通路。"
+      },
+      {
+        "id": "cgas",
+        "label": "cGAS",
+        "shape": "protein",
+        "x": 275,
+        "y": 105,
+        "mx": 285,
+        "my": 100,
+        "role": "感知角色",
+        "explanation": "原始研究支持cGAS识别胞质DNA并参与下游信号。"
+      },
+      {
+        "id": "cgamp",
+        "label": "cGAMP",
+        "shape": "molecules",
+        "x": 465,
+        "y": 105,
+        "mx": 285,
+        "my": 295,
+        "role": "信号传递分子",
+        "explanation": "cGAMP在此关系中连接cGAS和STING。"
+      },
+      {
+        "id": "sting",
+        "label": "STING",
+        "shape": "receptor",
+        "x": 610,
+        "y": 245,
+        "mx": 95,
+        "my": 310,
+        "role": "信号接续角色",
+        "explanation": "STING参与将细胞内感知信号传向干扰素相关反应。"
+      },
+      {
+        "id": "interferon",
+        "label": "I型干扰素相关反应",
+        "shape": "rna",
+        "x": 350,
+        "y": 345,
+        "mx": 195,
+        "my": 490,
+        "role": "下游免疫反应",
+        "explanation": "干扰素反应与保护或疾病的关系取决于情境，不能仅凭通路图决定干预方向。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "sense",
+        "source": "dna",
+        "target": "cgas",
+        "kind": "promotes",
+        "label": "感知信号",
+        "explanation": "原始基础研究支持此感知关系，不包含任何病原体改造情境。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "messenger",
+        "source": "cgas",
+        "target": "cgamp",
+        "kind": "promotes",
+        "label": "信号生成",
+        "explanation": "表示自然信号关系。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "activate",
+        "source": "cgamp",
+        "target": "sting",
+        "kind": "promotes",
+        "label": "接续信号",
+        "explanation": "原始研究将cGAMP与STING激活联系起来。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "response",
+        "source": "sting",
+        "target": "interferon",
+        "kind": "promotes",
+        "label": "干扰素通路",
+        "explanation": "基础机制不等同具体疾病中的临床获益。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2013年基础研究支持cGAS参与胞质DNA感知和干扰素信号；不能由此确定所有疾病中的治疗方向。",
+    "focus": "cgas",
+    "sourceUrls": [
+      "https://doi.org/10.1126/science.1232458"
+    ],
+    "sourceTitle": "Cyclic GMP-AMP synthase is a cytosolic DNA sensor that activates the type I interferon pathway.",
+    "sourceYear": 2013,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-metabolic-incretin",
+    "title": "代谢调节：生理信号与体重结局分层",
+    "scene": "metabolic",
+    "nodes": [
+      {
+        "id": "signal",
+        "label": "肠促胰岛素相关信号",
+        "shape": "gut",
+        "x": 110,
+        "y": 295,
+        "mx": 95,
+        "my": 315,
+        "role": "生理信号",
+        "explanation": "现有节点把受体信号、食欲与代谢调节作为相连但不同的层级。"
+      },
+      {
+        "id": "receptor",
+        "label": "受体相关反应",
+        "shape": "receptor",
+        "x": 355,
+        "y": 230,
+        "mx": 285,
+        "my": 310,
+        "role": "信号响应",
+        "explanation": "具体产品、组织与人群决定如何解释受体相关作用。"
+      },
+      {
+        "id": "appetite",
+        "label": "食欲相关行为",
+        "shape": "brain",
+        "x": 370,
+        "y": 65,
+        "mx": 195,
+        "my": 85,
+        "role": "行为与生理层",
+        "explanation": "食欲相关变化和实际体重或长期健康结局需要分别观察。"
+      },
+      {
+        "id": "metabolism",
+        "label": "代谢指标",
+        "shape": "molecules",
+        "x": 655,
+        "y": 110,
+        "mx": 300,
+        "my": 475,
+        "role": "可测指标",
+        "explanation": "不同代谢指标不能互相替代，也不能自动代表长期患者获益。"
+      },
+      {
+        "id": "weight",
+        "label": "体重与健康结局",
+        "shape": "scale",
+        "x": 650,
+        "y": 315,
+        "mx": 95,
+        "my": 485,
+        "role": "结果层",
+        "explanation": "STEP 1直接评价特定人群与产品的体重等结局，不验证所有代谢干预。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "response",
+        "source": "signal",
+        "target": "receptor",
+        "kind": "association",
+        "label": "生理联系",
+        "explanation": "总览关系并非STEP 1逐一验证的中介机制。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "appetite",
+        "source": "receptor",
+        "target": "appetite",
+        "kind": "association",
+        "label": "与食欲调节相连",
+        "explanation": "图中不把一个受体读出当作全部食欲行为的解释。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "metabolism",
+        "source": "receptor",
+        "target": "metabolism",
+        "kind": "association",
+        "label": "代谢相关变化",
+        "explanation": "受体相关变化与临床测量是不同层级。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "weight",
+        "source": "appetite",
+        "target": "weight",
+        "kind": "association",
+        "label": "体重需直接测量",
+        "explanation": "体重变化还需结合研究条件，不能只由食欲或机制推定。",
+        "curve": -45,
+        "mcurve": 60
+      },
+      {
+        "id": "health",
+        "source": "metabolism",
+        "target": "weight",
+        "kind": "association",
+        "label": "结局另行验证",
+        "explanation": "标志物、体重与长期健康结果需要不同证据。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "STEP 1随机试验评估特定成人肥胖/超重人群及具体产品；不能将结果推广到所有代谢干预。 图中生理联系是总览，不能视为该试验逐条证实的中介机制。",
+    "focus": "receptor",
+    "sourceUrls": [
+      "https://doi.org/10.1056/nejmoa2032183"
+    ],
+    "sourceTitle": "Once-Weekly Semaglutide in Adults with Overweight or Obesity.",
+    "sourceYear": 2021,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-neurodegeneration-proteopathy",
+    "title": "神经退行：蛋白病理与功能结局分轨观察",
+    "scene": "neural",
+    "nodes": [
+      {
+        "id": "protein",
+        "label": "异常蛋白 / Aβ例证",
+        "shape": "protein",
+        "x": 135,
+        "y": 110,
+        "mx": 95,
+        "my": 105,
+        "role": "病理分子层",
+        "explanation": "原始例证研究Aβ相关病理。不能把该结果推广到所有异常蛋白或神经退行疾病。"
+      },
+      {
+        "id": "marker",
+        "label": "病理标志物",
+        "shape": "molecules",
+        "x": 385,
+        "y": 90,
+        "mx": 290,
+        "my": 110,
+        "role": "检测层",
+        "explanation": "病理标志物的下降与恢复神经功能不是同一终点。"
+      },
+      {
+        "id": "neuron",
+        "label": "神经网络状态",
+        "shape": "neuron",
+        "x": 180,
+        "y": 315,
+        "mx": 95,
+        "my": 330,
+        "role": "细胞与网络层",
+        "explanation": "已经丧失的神经功能不能由某个病理标志物下降自动推定恢复。"
+      },
+      {
+        "id": "inflammation",
+        "label": "炎症相关背景",
+        "shape": "cell",
+        "x": 520,
+        "y": 300,
+        "mx": 290,
+        "my": 325,
+        "role": "组织情境",
+        "explanation": "异常蛋白、损伤与炎症可相互影响；具体方向和阶段需要单独研究。"
+      },
+      {
+        "id": "function",
+        "label": "认知与生活功能",
+        "shape": "brain",
+        "x": 690,
+        "y": 175,
+        "mx": 195,
+        "my": 490,
+        "role": "患者相关结果",
+        "explanation": "Clarity AD观察到较少恶化，不是恢复正常认知；安全性和长期结果另需判断。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "measure",
+        "source": "protein",
+        "target": "marker",
+        "kind": "association",
+        "label": "病理测量",
+        "explanation": "检测值用于观察病理层，不能替代全部神经功能。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "network",
+        "source": "protein",
+        "target": "neuron",
+        "kind": "association",
+        "label": "病理与网络",
+        "explanation": "示意相关研究问题，不把一条蛋白变化解释为全部病程。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "context",
+        "source": "inflammation",
+        "target": "neuron",
+        "kind": "association",
+        "label": "组织情境",
+        "explanation": "炎症和神经状态的联系需限定疾病与阶段。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "clinical",
+        "source": "neuron",
+        "target": "function",
+        "kind": "association",
+        "label": "独立功能测量",
+        "explanation": "神经与生活功能必须独立观察。",
+        "curve": 35,
+        "mcurve": 35
+      },
+      {
+        "id": "separate",
+        "source": "marker",
+        "target": "function",
+        "kind": "association",
+        "label": "指标不能替代结局",
+        "explanation": "随机试验分别记录病理与认知结果；图中不画成恢复功能的必然箭头。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "Clarity AD随机试验观察早期阿尔茨海默病18个月结局，报告减缓恶化及不良事件；没有证明恢复正常认知。",
+    "focus": "neuron",
+    "sourceUrls": [
+      "https://doi.org/10.1056/nejmoa2212948"
+    ],
+    "sourceTitle": "Lecanemab in Early Alzheimer's Disease.",
+    "sourceYear": 2023,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-proteostasis-ups",
+    "title": "蛋白清除：识别、标记与降解分工",
+    "scene": "proteasome",
+    "nodes": [
+      {
+        "id": "target",
+        "label": "目标蛋白",
+        "shape": "protein",
+        "x": 95,
+        "y": 205,
+        "mx": 95,
+        "my": 110,
+        "role": "被观察的蛋白",
+        "explanation": "蛋白的疾病角色、丰度和功能需要一起解释；减少某种蛋白不自动等于治疗获益。"
+      },
+      {
+        "id": "ligase",
+        "label": "泛素连接相关系统",
+        "shape": "protein",
+        "x": 325,
+        "y": 80,
+        "mx": 285,
+        "my": 100,
+        "role": "标记角色",
+        "explanation": "原始概念研究利用细胞已有的泛素相关清除系统。"
+      },
+      {
+        "id": "recruit",
+        "label": "研究性连接作用",
+        "shape": "molecules",
+        "x": 325,
+        "y": 295,
+        "mx": 95,
+        "my": 320,
+        "role": "概念例证",
+        "explanation": "2001年研究展示把目标与清除系统联系起来的概念，不意味着所有靶点均可安全成药。"
+      },
+      {
+        "id": "tagged",
+        "label": "带清除标记的蛋白",
+        "shape": "tagged",
+        "x": 540,
+        "y": 200,
+        "mx": 290,
+        "my": 320,
+        "role": "中间状态",
+        "explanation": "标记、降解和功能变化是不同层级，需要分别验证。"
+      },
+      {
+        "id": "clearance",
+        "label": "蛋白清除装置",
+        "shape": "proteasome",
+        "x": 715,
+        "y": 325,
+        "mx": 195,
+        "my": 490,
+        "role": "降解角色",
+        "explanation": "细胞清除过程参与调节蛋白水平，但临床安全性与有效性需具体产品证据。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "recognize",
+        "source": "target",
+        "target": "tagged",
+        "kind": "association",
+        "label": "被识别的目标",
+        "explanation": "同一目标在不同细胞背景中的意义可能不同。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "tag",
+        "source": "ligase",
+        "target": "tagged",
+        "kind": "promotes",
+        "label": "参与清除标记",
+        "explanation": "表示泛素相关系统在本概念中的标记角色。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "bring",
+        "source": "recruit",
+        "target": "ligase",
+        "kind": "association",
+        "label": "联系已有系统",
+        "explanation": "",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "position",
+        "source": "recruit",
+        "target": "target",
+        "kind": "association",
+        "label": "目标与系统联系",
+        "explanation": "原始研究的概念例证不能代表任意蛋白均能成功转化为药物。",
+        "curve": 20,
+        "mcurve": 20
+      },
+      {
+        "id": "remove",
+        "source": "clearance",
+        "target": "tagged",
+        "kind": "inhibits",
+        "label": "降低蛋白水平",
+        "explanation": "清除影响蛋白丰度；是否产生希望的细胞表型仍需验证。",
+        "curve": 0,
+        "mcurve": 0
+      }
+    ],
+    "scope": "2001年基础研究展示靶向蛋白降解概念；不等同所有目标均有有效且安全的人体治疗。",
+    "focus": "tagged",
+    "sourceUrls": [
+      "https://doi.org/10.1073/pnas.141230798"
+    ],
+    "sourceTitle": "Protacs: chimeric molecules that target proteins to the Skp1-Cullin-F box complex for ubiquitination and degradation.",
+    "sourceYear": 2001,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  },
+  {
+    "id": "bio-receptor-signaling",
+    "title": "信号网络：膜上与胞内作用分别理解",
+    "scene": "signaling",
+    "nodes": [
+      {
+        "id": "external",
+        "label": "外界信号",
+        "shape": "molecules",
+        "x": 100,
+        "y": 70,
+        "mx": 95,
+        "my": 75,
+        "role": "细胞外层",
+        "explanation": "受体把环境信息与细胞反应联系起来；不是所有异常信号都起于细胞膜。"
+      },
+      {
+        "id": "receptor",
+        "label": "膜受体",
+        "shape": "receptor",
+        "x": 285,
+        "y": 155,
+        "mx": 285,
+        "my": 155,
+        "role": "膜上角色",
+        "explanation": "此处是受体信号总览。BCR::ABL例证属于胞内激酶，不能把它误画成膜受体。"
+      },
+      {
+        "id": "kinase",
+        "label": "胞内激酶 / BCR::ABL",
+        "shape": "protein",
+        "x": 330,
+        "y": 325,
+        "mx": 95,
+        "my": 350,
+        "role": "胞内例证",
+        "explanation": "1996年研究在BCR::ABL相关细胞中观察选择性抑制，随后产品临床证据是另一层。"
+      },
+      {
+        "id": "network",
+        "label": "胞内信号网络",
+        "shape": "molecules",
+        "x": 555,
+        "y": 220,
+        "mx": 290,
+        "my": 350,
+        "role": "汇合与分支",
+        "explanation": "网络中不同分支可能改变结果；具体旁路需要在相应疾病背景验证。"
+      },
+      {
+        "id": "response",
+        "label": "细胞生长与反应",
+        "shape": "cell",
+        "x": 710,
+        "y": 340,
+        "mx": 195,
+        "my": 505,
+        "role": "细胞表型",
+        "explanation": "细胞生长抑制不是对所有患者临床获益的保证。"
+      }
+    ],
+    "edges": [
+      {
+        "id": "sense",
+        "source": "external",
+        "target": "receptor",
+        "kind": "association",
+        "label": "环境与受体",
+        "explanation": "总览性的信号联系，非原始BCR::ABL研究逐条验证的受体路线。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "relay",
+        "source": "receptor",
+        "target": "network",
+        "kind": "association",
+        "label": "信号接续",
+        "explanation": "膜受体与胞内网络是不同作用层。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "driver",
+        "source": "kinase",
+        "target": "network",
+        "kind": "promotes",
+        "label": "胞内信号作用",
+        "explanation": "此例说明异常驱动可位于胞内。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "phenotype",
+        "source": "network",
+        "target": "response",
+        "kind": "association",
+        "label": "表型需测量",
+        "explanation": "改变一个节点之后，需要直接观察细胞表型。",
+        "curve": 0,
+        "mcurve": 0
+      },
+      {
+        "id": "context",
+        "source": "kinase",
+        "target": "response",
+        "kind": "association",
+        "label": "原始细胞研究",
+        "explanation": "选择性抑制与生长变化来自特定细胞背景，不等同广泛临床效果。",
+        "curve": 25,
+        "mcurve": 25
+      }
+    ],
+    "scope": "1996年细胞研究观察BCR-ABL相关选择性作用；后续产品临床证据是另一证据层。 膜受体部分为总览；BCR::ABL是胞内例证。",
+    "focus": "kinase",
+    "sourceUrls": [
+      "https://doi.org/10.1038/nm0596-561"
+    ],
+    "sourceTitle": "Effects of a selective inhibitor of the Abl tyrosine kinase on the growth of Bcr-Abl positive cells.",
+    "sourceYear": 1996,
+    "caption": "生物关系示意，不按比例。机制、关联与临床有效性分别判断。"
+  }
+]

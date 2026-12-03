@@ -1,0 +1,11 @@
+{
+  "ai:imaging-deepcell-kiosk": [
+    "tech-ai-imaging"
+  ],
+  "ai:protein-ml-directed-evolution-review2019": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-ml-assisted-evolution2019": [
+    "tech-ai-structure-design"
+  ]
+}

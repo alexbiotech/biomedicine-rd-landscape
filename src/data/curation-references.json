@@ -1,0 +1,54 @@
+{
+  "sm-covalent": [
+    {
+      "id": "editor-round1-sm-covalent-1",
+      "title": "Pharmacodynamic Analysis of BTK Inhibition in Patients with Chronic Lymphocytic Leukemia Treated with Acalabrutinib.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32054731/",
+      "year": 2020,
+      "type": "原始研究",
+      "scope": "已核对原始摘要：人体药效及靶蛋白再生；不推广到所有共价药物。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    }
+  ],
+  "prot-bispecific-tce": [
+    {
+      "id": "editor-round1-prot-bispecific-tce-0",
+      "title": "FDA ZIIHERA prescribing information, §12.1",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761416s003lbl.pdf",
+      "year": 2026,
+      "type": "监管说明书",
+      "scope": "已核对机制部分：zanidatamab结合HER2的两个不同胞外结构域，说明不必是两种抗原。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    }
+  ],
+  "na-mrna-circrna": [
+    {
+      "id": "editor-round1-na-mrna-circrna-0",
+      "title": "RNA Circularization Diminishes Immunogenicity and Can Extend Translation Duration In Vivo.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6724735/",
+      "year": 2019,
+      "type": "原始研究",
+      "scope": "已核对原始摘要：体外与小鼠表达时程；不证明人体临床作用或风险可逆。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    }
+  ],
+  "cell-unmodified-effector": [
+    {
+      "id": "curation-ebvallo-product-information",
+      "title": "EMA Ebvallo product information",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/ebvallo-epar-product-information_en.pdf",
+      "year": 2026,
+      "type": "监管说明书",
+      "scope": "已读取作用机制，确认产品为HLA限制性抗原特异性T细胞；不能代表全部NK或T细胞产品。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    }
+  ]
+}

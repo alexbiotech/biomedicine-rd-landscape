@@ -49,6 +49,7 @@ OVERRIDES={
 'Obinutuzumab (Gazyva)':('CD20','B 细胞相关血液肿瘤与狼疮肾炎研究'),
 'Depemokimab (Exdensur)':('IL-5','重症嗜酸性粒细胞哮喘'),
 }
+curation=json.loads((P/'src/data/depth-curation.json').read_text()) if (P/'src/data/depth-curation.json').exists() else {}
 layers=[];units=[];counter=0
 roles={'cmc':'制造与质量评价','delivery':'组织可达性与分布','synbio':'细胞功能与控制的研究','discovery':'发现与机制研究','model_dx':'模型与诊断评价','design':'候选研究与表征'}
 for o in old['modalities']:
@@ -79,6 +80,8 @@ for o in old['modalities']:
  for r in o.get('related_modalities',[]):
   if r['modality_id'] in nd:relationships.append({'id':r['modality_id'],'relation':'相邻治疗路线','role':'比较研究问题，不预设竞争或联合疗效','summary':nd[r['modality_id']]['summary']})
  layer={'id':nid,'products':products,'relationships':relationships,'sourceSnapshot':o.get('last_verified','2026-11-28'),'editorialNote':'保留原始项目名称与对应引用，删除未核验的效应数值、历史阶段断言、商业判断和工程细节。来源年份是文献年份，不是产品批准日期。'};layers.append(layer)
+ if curation:
+  layer['products']=[child for product in products for child in curation.get('replacements',{}).get(product['id'],[product])];products=layer['products'];layer['editorialNote']=curation.get('editorialNote',layer['editorialNote'])
  content={'products':[{k:v for k,v in p.items() if k not in ['id','source','cgtLinks','primarySources']} for p in products],'relationships':relationships,'editorialNote':layer['editorialNote']}
  urls=list(dict.fromkeys([p['source']['url'] for p in products]+[r['url'] for p in products for r in p['primarySources']]))
  units.append({'unit_id':'biomed-depth:'+nid,'site_id':'biomed','kind':'product-examples-and-topic-links','title':n['title']+'：具体例子与关联说明','content':content,'source_urls':urls,'public':True,'as_of':'2026-12-02','provenance':{'path':str(P/'src/data/depth.json'),'record_id':nid,'content_sha256':hr.digest(content),'source_mapping':[{'product_index':i,'name':p['name'],'url':p['source']['url'],'title':p['source']['title'],'source_year':p['sourceYear'],'scope':p['source']['scope'],'additional_primary_sources':p['primarySources']} for i,p in enumerate(products)]}})

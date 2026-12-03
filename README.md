@@ -4,7 +4,7 @@
 
 - 97 个节点：43 条治疗路线、24 个技术平台、14 个机制、16 个疾病视角。
 - 461 条具体产品/研究线索及 621 条类型化主题关联，按节点展开后加载。线索可能重复，不等于独立研究数。
-- 跨站链接到 421 条 CGT 项目/适应证记录与 349 条 AI × Bio 研究。
+- 跨站链接到 CGT 项目/适应证记录与 AI × Bio 研究，当前数量由同步后的数据构建生成。
 - 路径探索、输入输出比较、研究问题画布、来源检索、手机布局。
 
 ## 构建
@@ -47,4 +47,20 @@ python scripts/sync-evidence.py --cgt /workspace/alexbiotech-pages/cgt-atlas/the
 python scripts/build.py
 ```
 
-`src/data/evidence-provenance.json` 和构建后的 `data/evidence-provenance.json` 记录输入文件 SHA-256、同步时间、变更记录和映射校验值。新增主库记录会列为等待映射，不会凭空套用分类。深层阅读中的 CGT 标题、阶段、阶段说明也在构建时使用同步后的事实；旧稿中的名称和来源定位保留作溯源。
+`src/data/evidence-provenance.json` 和构建后的 `data/evidence-provenance.json` 记录输入文件 SHA-256、同步时间、变更记录和映射校验值。新增主库记录只采用 `src/data/evidence-new-mappings.json` 中明确审核的映射；其余列为等待映射，不会凭空套用分类。深层阅读中的 CGT 标题、阶段、阶段说明也在构建时使用同步后的事实；旧稿中的名称和来源定位保留作溯源。
+
+## 可复查的结构与文献身份
+
+`data/structural-audit.json` 包含计数口径、唯一键、筛选正反例、画布状态规则、14 个机制例证及构建输入哈希。`data/migration-audit.json` 保留全部 84 个旧节点、13 个新增节点、原站 461 条例子及拆分后的逐条引用映射。`data/bibliography-audit.json` 公开 2,741 个不同 PMID 的逐条检索状态和原查询地址。
+
+这些是数据与实现的检查记录，不是医疗认证，也不能代替论断与研究结果的核验。例子数量与 621 条关联均按路线页出现次数，允许跨页重复。文献元数据未返回也不等于文献无效。普通构建会重新生成当前结构哈希与筛选例证；迁移与文献身份资料来自存档快照。
+
+节点文案同时维护在 `src/data/*-notes.tsv`。独立核对后新增的一手引用保存在 `src/data/curation-references.json`，迁移脚本会保留这些引用，避免重新整理时丢失；正常 `build.py` 仍直接读取当前 JSON，不重新解释科学内容。
+
+## 生物关系示意图
+
+14 个机制节点各有不同的细胞、分子或组织关系图，保留促进、抑制、关联三类连线和单独的证据边界。结构与连线可点击，也支持 Tab、Enter 和空格。手机采用独立的纵向布局；图示不按比例，不能从机制推断临床有效性。
+
+`src/data/mechanism-diagrams.json` 是可维护的图示数据，构建时仅写入对应机制节点的按需 JSON；`assets/mechanism-ui.js` 是单独加载的 SVG 渲染与交互模块。事实文案变动需要同步轻量审查记录；纯坐标和样式不改变科学论断。图示没有实验步骤、参数或构建设计。
+
+源核对后的深层修订保存在 `src/data/depth-curation.json`，按原例子 ID 覆盖并允许拆分；`originalExampleId` 保留一对多的溯源，来源日期注明其类型。

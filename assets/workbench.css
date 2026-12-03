@@ -4,3 +4,40 @@
 @media(max-width:760px){.only-mobile.detail-jump{display:inline-flex;margin-top:15px;font-size:.78rem}}
 .decision-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:10px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.decision-path button{display:flex;align-items:center;gap:12px;min-height:84px;border:0;border-radius:0;text-align:left;padding:16px}.decision-path button+button{border-left:1px solid var(--line)}.step-number{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#e7f1f2;color:#31746d;font-size:.75rem;flex-shrink:0}.step-state{display:block;font-size:.68rem;font-weight:400}.step-arrow{margin-left:auto;color:#8a9da9}.decision-path button:last-child .step-arrow{display:none}@media(max-width:760px){.decision-path{grid-template-columns:1fr 1fr}.decision-path button{font-size:.81rem;gap:8px;padding:12px;min-height:72px}.decision-path button:nth-child(3){border-left:0;border-top:1px solid var(--line)}.decision-path button:nth-child(4){border-top:1px solid var(--line)}}
 .product-row .classification-note{font-size:.76rem;background:#f4f2eb;border-left:2px solid #9d8853;padding:9px 10px;line-height:1.75}.classification-note a{display:block}
+
+/* Biology mechanisms load separately and recompose vertically on narrow screens. */
+.mechanism-card{background:#fff;border:1px solid #dce3eb;border-radius:15px;margin:0 0 22px;overflow:hidden;box-shadow:0 5px 20px #1c395305}
+.mechanism-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding:24px 26px 15px}
+.mechanism-heading .eyebrow{font-size:11px;letter-spacing:.12em;color:#5e6e83;font-weight:700}
+.mechanism-heading h2{font-size:23px;line-height:1.4;margin:7px 0 0;color:#243d55}
+.mechanism-hint{font-size:12px;color:#677689;white-space:nowrap;padding-top:7px}
+.mechanism-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0;padding:0 20px 20px}
+.mechanism-visual{min-width:0}.mechanism-svg{min-width:0;width:100%;border-radius:11px;overflow:hidden;background:#fcfdfd}
+.mechanism-diagram{width:100%;height:auto;display:block;touch-action:manipulation;font-family:inherit}
+.mechanism-scene{opacity:.48;pointer-events:none}
+.mechanism-node,.mechanism-edge{cursor:pointer;outline:none}
+.node-halo{fill:#ffffffd9;stroke:transparent;stroke-width:2.5;transition:stroke .15s,fill .15s;pointer-events:all}
+.node-label-bg{fill:#ffffffee;pointer-events:all}
+.node-label{fill:#304a59;font-size:17px;font-weight:600;pointer-events:none}
+.mechanism-node:hover .node-halo{stroke:#a1b6c0;fill:#fff}
+.mechanism-node.is-selected .node-halo{stroke:#267d75;fill:#f7fffc}
+.mechanism-node:focus-visible .node-halo{stroke:#185e9a;stroke-width:4;stroke-dasharray:4 3}
+.edge-hit{fill:none;stroke:transparent;stroke-width:23;pointer-events:stroke}
+.edge-line{pointer-events:none}.edge-badge{transition:stroke-width .15s;pointer-events:all}.edge-symbol{font-size:17px;font-weight:700;pointer-events:none}
+.mechanism-edge:hover .edge-badge,.mechanism-edge.is-selected .edge-badge{stroke-width:3}
+.mechanism-edge-path.is-selected .edge-line{stroke-width:3.5}
+.mechanism-edge:focus-visible .edge-badge{stroke:#185e9a;stroke-width:4;stroke-dasharray:3 2}
+.mechanism-explanation{align-self:stretch;margin-left:18px;padding:21px 18px;background:#f3f7f8;border:1px solid #e0e8e9;border-radius:10px;min-width:0}
+.mechanism-role{font-size:11px;font-weight:700;letter-spacing:.08em;color:#46736f}
+.mechanism-explanation h3{font-size:19px;line-height:1.5;margin:10px 0;color:#254a51}
+.mechanism-explanation p{font-size:14px;line-height:1.85;margin:12px 0;color:#3f5361;overflow-wrap:anywhere}
+.mechanism-explanation .mechanism-role-detail{font-size:12px;color:#6c7b85;margin:0 0 18px}
+.mechanism-explanation .mechanism-panel-foot{font-size:11px;border-top:1px solid #dbe5e5;padding-top:14px;margin-top:24px;color:#697f84}
+.mechanism-legend{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;font-size:11px;color:#607180;margin:14px 0 7px}
+.mechanism-legend span{display:flex;gap:5px;align-items:center}.mechanism-legend svg{flex-shrink:0}
+.mechanism-caption{font-size:10px;line-height:1.7;text-align:center;margin:8px 0 0;color:#798792}.mechanism-caption span{display:block}
+.mechanism-scope{border-top:1px solid #e5eaee;background:#fbfcfd;padding:17px 26px 20px;font-size:12px;line-height:1.8;color:#617080}
+.mechanism-scope strong{font-size:12px;color:#3d5267}.mechanism-scope p{margin:6px 0 8px}.mechanism-scope>a{font-size:12px;font-weight:600}.mechanism-scope>span{display:block;font-size:10px;color:#788590;line-height:1.6;margin-top:5px;overflow-wrap:anywhere}
+@media(max-width:1250px){.mechanism-layout{grid-template-columns:minmax(0,1fr)}.mechanism-explanation{margin:18px 0 0;padding:19px 22px}.mechanism-explanation .mechanism-panel-foot{margin-top:13px;padding-top:10px}.mechanism-heading{flex-wrap:wrap;gap:6px}.mechanism-hint{padding-top:0}}
+@media(max-width:600px){.mechanism-heading{padding:19px 16px 12px}.mechanism-heading h2{font-size:20px}.mechanism-layout{padding:0 9px 14px}.mechanism-explanation{margin:13px 5px 0;padding:17px}.mechanism-legend{gap:10px;font-size:10px}.mechanism-legend svg{width:24px}.mechanism-caption{font-size:10px;padding:0 7px}.mechanism-scope{padding:15px 17px 17px}.mechanism-hint{font-size:11px}.mechanism-card{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.node-halo,.edge-badge{transition:none}}

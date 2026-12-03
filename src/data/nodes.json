@@ -34940,24 +34940,35 @@
     "title": "非基因修饰免疫细胞",
     "subtitle": "",
     "group": "cell-regenerative",
-    "summary": "利用具有天然免疫效应的细胞研究疾病控制。此类别与CAR等基因修饰产品分开评价。",
+    "summary": "研究未经基因修饰的免疫效应细胞，按NK细胞、抗原特异性T细胞等分别评价。此类别与CAR等基因修饰产品区分。",
     "input": "疾病背景、细胞来源和产品特征",
-    "output": "免疫功能、疾病控制及安全性",
+    "output": "免疫功能指标、预先定义的临床终点及不良事件",
     "pros": [
-      "可研究天然免疫识别和效应功能",
+      "可以分别研究先天与适应性免疫效应",
       "避免把所有细胞免疫治疗混为同一种机制"
     ],
     "cons": [
       "识别范围和持续性依产品而异",
       "早期研究不能推导普遍抗肿瘤效果"
     ],
-    "question": "天然免疫作用能否在明确定义的人群中产生对照可见的获益？",
+    "question": "在预先定义的人群中，某一非基因修饰免疫细胞产品与明确对照相比，能否改善指定临床终点？",
     "relations": [
       "bio-cancer-immunity-cycle",
       "tech-cell-manufacturing",
       "dis-oncology-heme"
     ],
     "references": [
+      {
+        "id": "curation-ebvallo-product-information",
+        "title": "EMA Ebvallo product information",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/ebvallo-epar-product-information_en.pdf",
+        "year": 2026,
+        "type": "监管说明书",
+        "scope": "已读取作用机制，确认产品为HLA限制性抗原特异性T细胞；不能代表全部NK或T细胞产品。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
       {
         "id": "linked-oncology-ebvallo",
         "title": "EMA Ebvallo EPAR",

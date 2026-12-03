@@ -10,6 +10,9 @@ evidence=json.loads((ROOT/'src/data/evidence.json').read_text())
 byid={n['id']:n for n in nodes}
 depth=json.loads((ROOT/'src/data/depth.json').read_text())
 depth_by={d['id']:d for d in depth}
+mechanisms={d['id']:d for d in json.loads((ROOT/'src/data/mechanism-diagrams.json').read_text())}
+assert len(mechanisms)==len([n for n in nodes if n['kind']=='biology'])
+collection_counts={kind:sum(e['collection']==kind for e in evidence) for kind in ['cgt','ai']}
 for n in nodes:
  if n['id'].startswith('cell-'):n['group']='cell-regenerative'
  if n['id']=='tech-ai-genomics':n['group']='discovery'
@@ -18,7 +21,7 @@ for n in nodes:
  assert all(x in byid for x in n['relations'])
 def write(path,value):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n')
-index=[{k:v for k,v in n.items() if k not in ['references','cgIds','studyIds']}|{'referenceCount':len(n['references']),'cgCount':len(n['cgIds']),'studyCount':len(n['studyIds']),'depthCount':len(depth_by.get(n['id'],{}).get('products',[]))} for n in nodes]
+index=[{k:v for k,v in n.items() if k not in ['references','cgIds','studyIds']}|{'referenceCount':len(n['references']),'cgCount':sum(e['collection']=='cgt' and n['id'] in e['nodeIds'] for e in evidence),'studyCount':sum(e['collection']=='ai' and n['id'] in e['nodeIds'] for e in evidence),'depthCount':len(depth_by.get(n['id'],{}).get('products',[]))} for n in nodes]
 compact=[{k:v for k,v in e.items() if k in ['id','collection','title','summary','stage','stageNote','nodeIds','url']} for e in evidence]
 write('data/index.json',index)
 if (ROOT/'src/data/evidence-provenance.json').exists():write('data/evidence-provenance.json',json.loads((ROOT/'src/data/evidence-provenance.json').read_text()))
@@ -29,7 +32,7 @@ for d in depth:
   for link in product['cgtLinks']:
    if link['id'] in cgt_by:
     current=cgt_by[link['id']];link.update(title=current['title'],stage=current['stage'],stageNote=current['stageNote'],url=current['url'])
-  product['primarySources']=[r for link in product['cgtLinks'] if link['id'] in cgt_by for r in cgt_by[link['id']]['sources'][:2]]
+  product['primarySources']=list({r['url']:r for r in product.get('reviewedSources',[])+[r for link in product['cgtLinks'] if link['id'] in cgt_by for r in cgt_by[link['id']]['sources'][:2]]}.values())
   targets=list(dict.fromkeys(x for c in product['cgtLinks'] if c['id'] in cgt_by for x in cgt_by[c['id']]['nodeIds'] if byid[x]['kind']=='modality'))
   targets=[x for x in targets if x and x!=d['id']]
   product['classificationLinks']=[{'id':x,'title':byid[x]['title']} for x in targets]
@@ -56,8 +59,9 @@ for n in nodes:
   examples.extend([e for e in associated if e['collection']==typ][:3])
  for e in associated:
   if e not in examples and len(examples)<6:examples.append(e)
- write('data/nodes/'+n['id']+'.json',{'references':n['references'],'relatedEvidence':examples,'relatedEvidenceCount':len(associated),'evidenceRelation':'direct' if direct else 'neighbor','evidenceNodeIds':[n['id']] if direct else neighbors,'evidenceModalityIds':sorted(modality_neighbors) if n['kind']=='biology' else [],'evidenceCollection':'ai' if n['kind']=='modality' and not direct else ''})
+ write('data/nodes/'+n['id']+'.json',{'references':n['references'],'relatedEvidence':examples,'relatedEvidenceCount':len(associated),'evidenceRelation':'direct' if direct else 'neighbor','evidenceNodeIds':[n['id']] if direct else neighbors,'evidenceModalityIds':sorted(modality_neighbors) if n['kind']=='biology' else [],'evidenceCollection':'ai' if n['kind']=='modality' and not direct else '',**({'mechanism':mechanisms[n['id']]} if n['id'] in mechanisms else {})})
 template=(ROOT/'src/page.html').read_text().replace('__CSS_VERSION__',hashlib.sha256((ROOT/'assets/workbench.css').read_bytes()).hexdigest()[:12]).replace('__JS_VERSION__',hashlib.sha256((ROOT/'assets/workbench.js').read_bytes()).hexdigest()[:12])
+template=template.replace('__MECHANISM_VERSION__',hashlib.sha256((ROOT/'assets/mechanism-ui.js').read_bytes()).hexdigest()[:12]).replace('__CGT_COUNT__',str(collection_counts['cgt'])).replace('__AI_COUNT__',str(collection_counts['ai'])).replace('__DEPTH_COUNT__',str(sum(len(d['products']) for d in depth)))
 def page(path,node='',view='atlas'):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True)
  title=(byid[node]['title']+' · ') if node else ''
@@ -71,3 +75,6 @@ for path in prefix.values():page(path+'/index.html')
 write('graph-data.json',{'schema':'biomed-evidence-graph-v2','asOf':'2026-12-02','nodes':index,'relations':[{'source':n['id'],'target':r,'type':'topic-association'} for n in nodes for r in n['relations'] if n['id']<r],'scope':'Topic links are not causal or clinical-equivalence claims.'})
 write('search-index.json',[{'id':n['id'],'type':n['kind'],'title':n['title'],'summary':n['summary'],'url':BASE+prefix[n['kind']]+'/'+n['id']+'/'} for n in nodes])
 print(f'Built {len(nodes)} nodes, {len(evidence)} cross-site evidence entries. Initial data: {(ROOT/"data/index.json").stat().st_size:,} bytes.')
+# Keep implementation/count provenance distinct from clinical evidence.
+import runpy
+runpy.run_path(str(ROOT/'scripts/build-audit.py'),run_name='__main__')

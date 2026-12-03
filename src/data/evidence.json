@@ -29833,5 +29833,122 @@
       "评估提醒：它是分析基础设施而非端到端基础模型",
       "评估提醒：批次变化需要质量控制"
     ]
+  },
+  {
+    "id": "imaging-deepcell-kiosk",
+    "collection": "ai",
+    "nodeIds": [
+      "tech-ai-imaging"
+    ],
+    "url": "https://alexbiotech.github.io/ai-bio-atlas/#study=imaging-deepcell-kiosk",
+    "title": "DeepCell Kiosk",
+    "fullTitle": "DeepCell Kiosk: scaling deep learning-enabled cellular image analysis with Kubernetes.",
+    "summary": "把已有细胞图像分析模型部署到可弹性扩展的云端集群，研究重点是大规模处理的速度与成本。论文展示了细胞核识别，以及分割与追踪模型的组合。",
+    "input": "显微图像或活细胞影像序列，以及已有图像分析模型",
+    "output": "分割标签图；组合追踪流程还可输出追踪推断的细胞轨迹与谱系关系",
+    "stage": "journal",
+    "stageNote": "Nature Methods 2021",
+    "diseases": [
+      "大规模细胞图像分析",
+      "模型部署与扩展"
+    ],
+    "sources": [
+      {
+        "title": "DeepCell Kiosk: scaling deep learning-enabled cellular image analysis with Kubernetes.",
+        "url": "https://doi.org/10.1038/s41592-020-01023-0",
+        "kind": "paper"
+      },
+      {
+        "title": "Metadata / primary source",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01023-0&format=json&resultType=core&pageSize=5",
+        "kind": "metadata"
+      }
+    ],
+    "pros": [
+      "按分析需求分配计算资源，适合图像量增长时扩展处理",
+      "可组合分割与追踪模型，连接静态图像分析和时间序列分析"
+    ],
+    "cons": [
+      "吞吐受数据传输与集群条件限制，文中成本不能当作今日报价",
+      "评估提醒：部署提速不等于模型准确性提高，仍需检查模型对目标图像是否适用"
+    ]
+  },
+  {
+    "id": "protein-ml-directed-evolution-review2019",
+    "collection": "ai",
+    "nodeIds": [
+      "tech-ai-structure-design"
+    ],
+    "url": "https://alexbiotech.github.io/ai-bio-atlas/#study=protein-ml-directed-evolution-review2019",
+    "title": "ML 引导定向进化综述（2019）",
+    "fullTitle": "Machine-learning-guided directed evolution for protein engineering.",
+    "summary": "这篇综述梳理机器学习如何描述蛋白质特征与功能的关系，并讨论相关研究及两个案例。它提供概念和文献框架，不是一个新模型的独立实验验证。",
+    "input": "文献中的蛋白变体特征、已测功能及相关建模问题",
+    "output": "对序列—功能预测思路、应用案例与研究机会的综述",
+    "stage": "journal",
+    "stageNote": "Nature Methods 2019",
+    "diseases": [
+      "蛋白机器学习概念梳理",
+      "技术路线比较"
+    ],
+    "sources": [
+      {
+        "title": "Machine-learning-guided directed evolution for protein engineering.",
+        "url": "https://doi.org/10.1038/s41592-019-0496-6",
+        "kind": "paper"
+      },
+      {
+        "title": "Metadata / primary source",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0496-6&format=json&resultType=core&pageSize=5",
+        "kind": "metadata"
+      }
+    ],
+    "pros": [
+      "把蛋白工程问题与监督学习概念连接，便于跨学科阅读",
+      "结合案例讨论预测与实测功能的关系，便于比较论文证据"
+    ],
+    "cons": [
+      "属于综述，不能把所引案例视为本篇新做的统一对照实验",
+      "评估提醒：覆盖截至2019年的研究，不能代表后来蛋白基础模型的能力与局限"
+    ]
+  },
+  {
+    "id": "protein-ml-assisted-evolution2019",
+    "collection": "ai",
+    "nodeIds": [
+      "tech-ai-structure-design"
+    ],
+    "url": "https://alexbiotech.github.io/ai-bio-atlas/#study=protein-ml-assisted-evolution2019",
+    "title": "ML 辅助蛋白进化（2019）",
+    "fullTitle": "Machine learning-assisted directed protein evolution with combinatorial libraries.",
+    "summary": "研究机器学习能否从已有实测蛋白变体中学习功能差异，帮助识别值得进一步验证的候选。证据包括既有结合功能数据的回顾性比较，以及酶催化选择性的实验案例。",
+    "input": "已有蛋白变体的特征与对应实测功能",
+    "output": "功能预测及候选比较，并与实测结果对照",
+    "stage": "journal",
+    "stageNote": "PNAS 2019",
+    "diseases": [
+      "蛋白功能预测",
+      "预测与实验结果比较"
+    ],
+    "sources": [
+      {
+        "title": "Machine learning-assisted directed protein evolution with combinatorial libraries.",
+        "url": "https://doi.org/10.1073/pnas.1901979116",
+        "kind": "paper"
+      },
+      {
+        "title": "Metadata / primary source",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5",
+        "kind": "metadata"
+      }
+    ],
+    "pros": [
+      "同时提供既有数据评估与实验案例，能区分两类证据",
+      "关注多个变化共同影响功能的情形，补充逐个变化的比较视角"
+    ],
+    "cons": [
+      "评估提醒：结论受特定蛋白、数据与任务范围限制，不能推定适用于任意蛋白",
+      "图4、表2和补充表S4有后续更正；结果比较应采用更正版"
+    ]
   }
 ]

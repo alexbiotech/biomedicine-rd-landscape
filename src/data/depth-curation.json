@@ -1,0 +1,1053 @@
+{
+  "asOf": "2026-12-03",
+  "replacements": {
+    "cell-car-t-example-4": [
+      {
+        "id": "cell-car-t-example-4",
+        "name": "Carvykti (ciltacabtagene autoleucel)",
+        "target": "BCMA",
+        "researchContext": "来那度胺难治的复发或难治多发性骨髓瘤；原CARTITUDE-4论文为既往1–3线治疗人群",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37272512",
+          "title": "Cilta-cel or Standard Care in Lenalidomide-Refractory Multiple Myeloma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37272512/",
+          "year": 2023,
+          "date": "2023-06-05",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "37272512",
+          "doi": "10.1056/nejmoa2303379",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "FDA CARVYKTI product information",
+            "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/carvykti",
+            "kind": "regulator",
+            "date": "",
+            "note": "当前适应证、制造商及许可资料；日期留空表示未把网页更新时间当作首次批准日。"
+          },
+          {
+            "title": "EMA Carvykti EPAR",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carvykti",
+            "kind": "regulator",
+            "date": "",
+            "note": "2026-12-02下载的EMA目录中核对当前状态和现行适应证；欧盟批准不等于欧洲所有地区可及。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-carvykti",
+            "title": "Carvykti（cilta-cel）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-carvykti",
+            "stage": "approved",
+            "stageNote": "截至2026-12-02核对FDA现行产品页面；本卡只陈述列出的监管地域及标签范围。部分病种可能另有加速批准条件，详见适应证。"
+          }
+        ],
+        "scope": "此处概括2023年随机研究人群；现行地区标签中的完整既往用药资格与安全警示见所链CGT记录。",
+        "originalExampleId": "cell-car-t-example-4",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2023-06-05",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "cell-car-t-example-7": [
+      {
+        "id": "cell-car-t-example-7",
+        "name": "Stanford GD2-CAR T（NCT04196413）",
+        "target": "GD2",
+        "researchContext": "H3K27M 突变弥漫性中线胶质瘤",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-39537919",
+          "title": "Intravenous and intracranial GD2-CAR T cells for H3K27M+ diffuse midline gliomas.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39537919/",
+          "year": 2025,
+          "date": "2024-11-13",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "39537919",
+          "doi": "10.1038/s41586-024-08171-9",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "StanfordⅠ期试验。论文2024年在线、2025年卷期；后续颅内给药只涉及部分受试者。其他GD2试验和动物模型不能并作本项目证据。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-nct04196413",
+            "title": "GD2 CAR T Cells in Diffuse Intrinsic Pontine Gliomas (DIPG) & Spinal Diffuse Midline Glioma(DMG)",
+            "url": "https://clinicaltrials.gov/study/NCT04196413",
+            "year": 2026,
+            "date": "2026-01-26",
+            "type": "临床登记",
+            "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+            "identifier": "NCT04196413",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "cell-car-t-example-7",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2024-11-13",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "cell-car-t-example-11": [
+      {
+        "id": "cell-car-t-example-11",
+        "name": "CTX110",
+        "target": "CD19",
+        "researchContext": "R/R B 细胞恶性肿瘤",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct04035434",
+          "title": "A Safety and Efficacy Study Evaluating CTX110 in Subjects With Relapsed or Refractory B-Cell Malignancies (CARBON)",
+          "url": "https://clinicaltrials.gov/study/NCT04035434",
+          "year": 2025,
+          "date": "2025-10-24",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT04035434",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "A Safety and Efficacy Study Evaluating CTX110 in Subjects With Relapsed or Refractory B-Cell Malignancies (CARBON)",
+            "url": "https://clinicaltrials.gov/study/NCT04035434",
+            "kind": "registry",
+            "date": "2025-10-24",
+            "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+          },
+          {
+            "title": "Safety and efficacy of allogeneic CD19-directed CAR-T therapy CTX110 in relapsed/refractory B-cell non-Hodgkin lymphoma.",
+            "url": "https://doi.org/10.1182/bloodadvances.2026020123",
+            "kind": "paper",
+            "date": "2026-09-01",
+            "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-nct04035434",
+            "title": "CTX110（CARBON）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-nct04035434",
+            "stage": "discontinued",
+            "stageNote": "截至本条核验，所列试验登记为提前终止（登记更新：2025-10-24）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。 本卡“终止”指所列研究，并非已经证实该产品全部全球项目终止。"
+          }
+        ],
+        "scope": "CARBON首次登记2019-07-29，所核登记版本更新2025-10-24并列为提前终止；另有2026年结果论文。终止状态不说明所有全球开发均因安全或无效停止。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-pmid-42085626",
+            "title": "Safety and efficacy of allogeneic CD19-directed CAR-T therapy CTX110 in relapsed/refractory B-cell non-Hodgkin lymphoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42085626/",
+            "year": 2026,
+            "date": "2026-09-01",
+            "type": "原始论文",
+            "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+            "identifier": "42085626",
+            "doi": "10.1182/bloodadvances.2026020123",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "cell-car-t-example-11",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2025-10-24",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-car-t-example-12": [
+      {
+        "id": "cell-car-t-example-12",
+        "name": "CT-0508",
+        "target": "HER2；CAR巨噬细胞",
+        "researchContext": "HER2 过表达实体瘤",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-39920391",
+          "title": "CAR-macrophage therapy for HER2-overexpressing advanced solid tumors: a phase 1 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39920391/",
+          "year": 2025,
+          "date": "2025-02-07",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "39920391",
+          "doi": "10.1038/s41591-025-03495-z",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "2025年Ⅰ期论文研究CT-0508巨噬细胞；不能把结果转用于CT-0525单核细胞。属于CAR髓系细胞，不是CAR-T。",
+        "originalName": "CT-0508 / CT-0525",
+        "originalExampleId": "cell-car-t-example-12",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2025-02-07",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "cell-car-t-example-12-part-2",
+        "name": "CT-0525",
+        "target": "HER2；CAR单核细胞",
+        "researchContext": "标准治疗后进展、HER2过表达的局部晚期或转移性实体瘤",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct06254807",
+          "title": "CAR-monocytes for the Treatment of HER2 Overexpressing Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06254807",
+          "year": 2024,
+          "date": "2024-12-19",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06254807",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "登记中的Ⅰ期CAR单核细胞项目；不同于CT-0508巨噬细胞。当前登记总体状态为未知，不能据链接认定仍在招募或已有临床获益。",
+        "originalName": "CT-0508 / CT-0525",
+        "originalExampleId": "cell-car-t-example-12",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2024-12-19",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-in-vivo-car-example-8": [
+      {
+        "id": "cell-in-vivo-car-example-8",
+        "name": "ORN-252",
+        "target": "CD19",
+        "researchContext": "健康成人Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07439796",
+          "title": "A Study of ORN252 in Healthy Participants",
+          "url": "https://clinicaltrials.gov/study/NCT07439796",
+          "year": 2026,
+          "date": "2026-04-16",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT07439796",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所列登记纳入健康志愿者；自身免疫病方向是开发背景，不能写成此试验已研究的患者人群。",
+        "originalExampleId": "cell-in-vivo-car-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-04-16",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-in-vivo-car-example-10": [
+      {
+        "id": "cell-in-vivo-car-example-10",
+        "name": "MT-302",
+        "target": "TROP2",
+        "researchContext": "特定晚期或转移性上皮肿瘤的成人Ⅰ期研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct05969041",
+          "title": "Study of MT-302 in Adults With Advanced or Metastatic Epithelial Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT05969041",
+          "year": 2024,
+          "date": "2024-01-18",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT05969041",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "TROP2是治疗作用对象；所核纳入条件不要求所有队列预先证明TROP2阳性，不能据靶点扩展为所有阳性肿瘤适用。",
+        "originalExampleId": "cell-in-vivo-car-example-10",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2024-01-18",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-in-vivo-car-example-12": [
+      {
+        "id": "cell-in-vivo-car-example-12",
+        "name": "抗FAP CAR免疫细胞：心脏模型",
+        "target": "FAP",
+        "researchContext": "2022年小鼠心脏损伤与纤维化模型",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-pmid-34990237",
+          "title": "CAR T cells produced in vivo to treat cardiac injury.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34990237/",
+          "year": 2022,
+          "date": "2022-01-06",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "34990237",
+          "doi": "10.1126/science.abm0594",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "临床前小鼠研究，不是人体适应证；与2026年肝脏模型分开解读。",
+        "originalName": "CD5-tLNP FAP CAR-T",
+        "originalExampleId": "cell-in-vivo-car-example-12",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2022-01-06",
+        "sourceDateKind": "论文发表"
+      },
+      {
+        "id": "cell-in-vivo-car-example-12-part-2",
+        "name": "抗FAP CAR免疫细胞：MASH模型",
+        "target": "FAP",
+        "researchContext": "2026年小鼠MASH肝纤维化模型",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-41564158",
+          "title": "Anti-FAP CAR T cells produced in vivo reduce fibrosis and restore liver homeostasis in metabolic dysfunction-associated steatohepatitis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41564158/",
+          "year": 2026,
+          "date": "2026-01-21",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "41564158",
+          "doi": "10.1126/scitranslmed.adx0368",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "临床前小鼠研究；论文的人组织表达观察不等同人体治疗有效性。",
+        "originalName": "CD5-tLNP FAP CAR-T",
+        "originalExampleId": "cell-in-vivo-car-example-12",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-01-21",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "cell-stem-ipsc-example-7": [
+      {
+        "id": "cell-stem-ipsc-example-7",
+        "name": "UP421",
+        "target": "经修饰的同种异体原代供者胰岛",
+        "researchContext": "1型糖尿病；未使用免疫抑制药的早期人体单例概念验证",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-40757665",
+          "title": "Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40757665/",
+          "year": 2025,
+          "date": "2025-08-04",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "40757665",
+          "doi": "10.1056/nejmoa2503822",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "ClinicalTrials.gov: NCT06239636",
+            "url": "https://clinicaltrials.gov/study/NCT06239636",
+            "kind": "registry",
+            "date": "2024-12-11",
+            "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+          },
+          {
+            "title": "Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression.",
+            "url": "https://doi.org/10.1056/nejmoa2503822",
+            "kind": "paper",
+            "date": "2025-08-04",
+            "note": "原始研究元数据与摘要"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "systemic-up421",
+            "title": "UP421",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-up421",
+            "stage": "clinical",
+            "stageNote": "仅按NCT06239636登记：Early Phase 1，状态为招募中（记录更新2024-12-11）；不代表整个项目全球最高阶段。"
+          }
+        ],
+        "scope": "2025年论文为单例早期观察，另有2026年随访通信；原代供者胰岛不能写成iPSC来源，也不能由单例推断普遍安全或长期治愈。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-pmid-42430558",
+            "title": "Long-Term Survival of Hypoimmune Allogeneic Islets without Immunosuppression.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42430558/",
+            "year": 2026,
+            "date": "2026-07-10",
+            "type": "原始论文",
+            "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+            "identifier": "42430558",
+            "doi": "10.1056/nejmc2604408",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "cell-stem-ipsc-example-7",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2025-08-04",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "cell-stem-ipsc-example-12": [
+      {
+        "id": "cell-stem-ipsc-example-12",
+        "name": "HS-001",
+        "target": "同种异体iPSC衍生心肌细胞球；探索心肌功能补充",
+        "researchContext": "缺血性心力衰竭",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct04945018",
+          "title": "A Study of iPS Cell-derived Cardiomyocyte Spheroids (HS-001) in Patients With Heart Failure (LAPiS Study)",
+          "url": "https://clinicaltrials.gov/study/NCT04945018",
+          "year": 2026,
+          "date": "2026-10-22",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT04945018",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "ClinicalTrials.gov: NCT04945018",
+            "url": "https://clinicaltrials.gov/study/NCT04945018",
+            "kind": "registry",
+            "date": "2026-10-22",
+            "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "systemic-hs001",
+            "title": "HS-001（LAPiS）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-hs001",
+            "stage": "clinical",
+            "stageNote": "仅按NCT04945018登记：Phase 1/Phase 2，状态为已完成（记录更新2026-10-22）；不代表整个项目全球最高阶段。"
+          }
+        ],
+        "scope": "已读取LAPiS正式登记：缺血性心脏病相关心衰，Ⅰ/Ⅱ期，2026-10-22版本列为已完成；完成登记不等于疗效已确立。",
+        "originalExampleId": "cell-stem-ipsc-example-12",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-10-22",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-tcr-star-til-example-1": [
+      {
+        "id": "cell-tcr-star-til-example-1",
+        "name": "Lifileucel (Amtagvi)",
+        "target": "患者自体肿瘤浸润淋巴细胞；无单一指定分子靶点",
+        "researchContext": "成人不可切除或转移性黑色素瘤，既往PD-1治疗；BRAF V600阳性者还需相应BRAF靶向治疗史",
+        "sourceYear": 2025,
+        "source": {
+          "id": "ref-medina-2025",
+          "title": "Long-Term Efficacy and Safety of Lifileucel Tumor-Infiltrating Lymphocyte Cell Therapy in Patients With Advanced Melanoma: A 5-Year Analysis of the C-144-01 Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40454684/",
+          "year": 2025,
+          "type": "论文元数据",
+          "scope": "元数据已核验，未逐句核对全部论断",
+          "identifier": "40454684",
+          "doi": "10.1200/jco-25-00765",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "FDA AMTAGVI product information",
+            "url": "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi",
+            "kind": "regulator",
+            "date": "",
+            "note": "当前适应证、制造商及许可资料；日期留空表示未把网页更新时间当作首次批准日。"
+          },
+          {
+            "title": "Package Insert - AMTAGVI",
+            "url": "https://www.fda.gov/media/176417/download?attachment",
+            "kind": "regulator",
+            "date": "",
+            "note": "已读取现行说明书适应证、批准条件及主要警示；不在本网站重现用法和制备信息。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-amtagvi",
+            "title": "Amtagvi（lifileucel）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-amtagvi",
+            "stage": "approved",
+            "stageNote": "截至2026-12-02核对FDA现行产品页面；本卡只陈述列出的监管地域及标签范围。美国为加速批准，需后续验证临床获益。"
+          }
+        ],
+        "scope": "按FDA标签核对人群，为美国加速批准；黑框警告包括治疗相关死亡、持久重度血细胞减少、严重感染、心肺及肾损害。细胞组成不能当作已验证的患者特异性新抗原靶谱。",
+        "reviewedSources": [
+          {
+            "title": "FDA AMTAGVI prescribing information",
+            "url": "https://www.fda.gov/media/176417/download?attachment=",
+            "type": "监管说明书",
+            "scope": "核对适应证与黑框警告，未重现操作或剂量。"
+          }
+        ],
+        "originalExampleId": "cell-tcr-star-til-example-1",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        }
+      }
+    ],
+    "cell-tcr-star-til-example-8": [
+      {
+        "id": "cell-tcr-star-til-example-8",
+        "name": "NT-112",
+        "target": "KRAS G12D；HLA-C*08:02背景的TCR-T",
+        "researchContext": "不可切除、晚期或转移性KRAS G12D实体瘤；按主方案相应队列",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06218914",
+          "title": "Phase 1 Study to Investigate TCRTs KRAS Mutation in Unresectable, Advanced, and/or Metastatic Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06218914",
+          "year": 2026,
+          "date": "2026-11-13",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06218914",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与AZD0240共用Ⅰ期主方案但分属不同干预队列；HLA限制及结果不可互换。",
+        "originalName": "NT-112 / AZD0240 & AFNT-211",
+        "originalExampleId": "cell-tcr-star-til-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-11-13",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-tcr-star-til-example-8-part-2",
+        "name": "AZD0240",
+        "target": "KRAS G12D；HLA-A*11:01或HLA-A*11:02背景的TCR-T",
+        "researchContext": "不可切除、晚期或转移性KRAS G12D实体瘤；按主方案相应队列",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06218914",
+          "title": "Phase 1 Study to Investigate TCRTs KRAS Mutation in Unresectable, Advanced, and/or Metastatic Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06218914",
+          "year": 2026,
+          "date": "2026-11-13",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06218914",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "Ⅰ期主方案中的独立干预队列，不是NT-112或AFNT-211的别名。",
+        "originalName": "NT-112 / AZD0240 & AFNT-211",
+        "originalExampleId": "cell-tcr-star-til-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-11-13",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-tcr-star-til-example-8-part-3",
+        "name": "AFNT-211",
+        "target": "KRAS G12V；HLA-A*11:01背景的TCR-T",
+        "researchContext": "既往治疗后进展或无适合治疗的晚期/转移性KRAS G12V实体瘤",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct06105021",
+          "title": "Phase I Study of Autologous CD8+ and CD4+ Engineered T Cell Receptor T Cells in Subjects With Advanced or Metastatic Solid Tumor",
+          "url": "https://clinicaltrials.gov/study/NCT06105021",
+          "year": 2025,
+          "date": "2025-07-30",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06105021",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "已核对所列临床登记；研究对象不是完整获批标签，登记阶段或状态不证明有效性。",
+        "originalName": "NT-112 / AZD0240 & AFNT-211",
+        "originalExampleId": "cell-tcr-star-til-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2025-07-30",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-tcr-star-til-example-9": [
+      {
+        "id": "cell-tcr-star-til-example-9",
+        "name": "IOV-4001",
+        "target": "研究性自体TIL免疫细胞",
+        "researchContext": "不可切除或转移性黑色素瘤、Ⅲ或Ⅳ期非小细胞肺癌",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05361174",
+          "title": "A Study to Investigate the Efficacy and Safety of an Infusion of IOV-4001 in Adult Participants With Unresectable or Metastatic Melanoma or Stage III or IV Non-small-cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT05361174",
+          "year": 2026,
+          "date": "2026-06-11",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT05361174",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "Ⅰ/Ⅱ期登记；该引用不包括KSQ-001EX的头颈肿瘤队列。",
+        "originalName": "IOV-4001 & KSQ-001EX",
+        "originalExampleId": "cell-tcr-star-til-example-9",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-06-11",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-tcr-star-til-example-9-part-2",
+        "name": "KSQ-001EX",
+        "target": "研究性自体TIL免疫细胞",
+        "researchContext": "特定晚期实体瘤；登记包括黑色素瘤、肺癌与头颈肿瘤",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06237881",
+          "title": "A Phase 1/2 Study of KSQ-001EX, Autologous Tumor Infiltrating Lymphocytes Engineered to Inactivate the SOCS1 Gene, in Patients With Select Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06237881",
+          "year": 2026,
+          "date": "2026-08-10",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06237881",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "Ⅰ/Ⅱ期研究；产品与纳入范围不同于IOV-4001，不能合并结果。",
+        "originalName": "IOV-4001 & KSQ-001EX",
+        "originalExampleId": "cell-tcr-star-til-example-9",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-08-10",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-tcr-star-til-example-11": [
+      {
+        "id": "cell-tcr-star-til-example-11",
+        "name": "CD70 HIT-T：临床前研究",
+        "target": "CD70",
+        "researchContext": "CD70抗原表达异质性的实体瘤临床前模型",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-41747043",
+          "title": "Sensitive CAR T cells redefine targetable CD70 expression in solid tumors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41747043/",
+          "year": 2026,
+          "date": "2026-02-26",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "41747043",
+          "doi": "10.1126/science.adv7378",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原论文为临床前证据；常规检测阴性或低表达的模型现象不能写成人体适用条件。",
+        "originalExampleId": "cell-tcr-star-til-example-11",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-02-26",
+        "sourceDateKind": "论文发表"
+      }
+    ],
+    "cell-tcr-star-til-example-13": [
+      {
+        "id": "cell-tcr-star-til-example-13",
+        "name": "ITIL-168：DELTA-1",
+        "target": "患者自体多克隆肿瘤浸润淋巴细胞",
+        "researchContext": "晚期皮肤黑色素瘤",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct05050006",
+          "title": "ITIL-168 in Advanced Melanoma",
+          "url": "https://clinicaltrials.gov/study/NCT05050006",
+          "year": 2024,
+          "date": "2024-04-16",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT05050006",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "Ⅱ期登记，2024-04-16版本列为提前终止；与DELTA-2不同试验。",
+        "originalName": "ITIL-168 (DELTA-1 / DELTA-2)",
+        "originalExampleId": "cell-tcr-star-til-example-13",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2024-04-16",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-tcr-star-til-example-13-part-2",
+        "name": "ITIL-168：DELTA-2",
+        "target": "患者自体多克隆肿瘤浸润淋巴细胞",
+        "researchContext": "晚期宫颈癌、头颈鳞癌及非小细胞肺癌",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-nct05393635",
+          "title": "ITIL-168 in Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT05393635",
+          "year": 2022,
+          "date": "2022-12-20",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT05393635",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "Ⅰ期登记，2022-12-20版本列为入组前撤回；不能写成已开展的黑色素瘤疗效研究。",
+        "originalName": "ITIL-168 (DELTA-1 / DELTA-2)",
+        "originalExampleId": "cell-tcr-star-til-example-13",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2022-12-20",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-treg-tolerogenic-example-5": [
+      {
+        "id": "cell-treg-tolerogenic-example-5",
+        "name": "SBT777101：类风湿关节炎",
+        "target": "炎症组织富集的瓜氨酸化蛋白",
+        "researchContext": "类风湿关节炎Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06201416",
+          "title": "Study of Single Doses of SBT777101 in Subjects With Rheumatoid Arthritis",
+          "url": "https://clinicaltrials.gov/study/NCT06201416",
+          "year": 2026,
+          "date": "2026-11-24",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06201416",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "A Phase 1 Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Activity of Single Ascending Doses of SBT777101 in Subjects With Rheumatoid Arthritis",
+            "url": "https://clinicaltrials.gov/study/NCT06201416",
+            "kind": "registry",
+            "date": "2026-11-24",
+            "note": "核验产品、适应证、分期、登记状态及研究目标"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "immune-nct06201416",
+            "title": "SBT777101：类风湿关节炎",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=immune-nct06201416",
+            "stage": "clinical",
+            "stageNote": "ClinicalTrials.gov登记：Phase 1，进行中但未招募；记录更新日期2026-11-24。该状态仅适用于所列适应证；未据此认定上市批准。"
+          }
+        ],
+        "scope": "已核对所列临床登记；研究对象不是完整获批标签，登记阶段或状态不证明有效性。",
+        "originalName": "SBT-77-7101",
+        "originalExampleId": "cell-treg-tolerogenic-example-5",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-11-24",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-treg-tolerogenic-example-5-part-2",
+        "name": "SBT777101：化脓性汗腺炎",
+        "target": "炎症组织富集的瓜氨酸化蛋白",
+        "researchContext": "化脓性汗腺炎Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06361836",
+          "title": "Study of Single Doses of SBT777101 in Subjects With Hidradenitis Suppurativa",
+          "url": "https://clinicaltrials.gov/study/NCT06361836",
+          "year": 2026,
+          "date": "2026-02-20",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06361836",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立的化脓性汗腺炎登记，不能借用类风湿关节炎试验的结果。",
+        "originalName": "SBT-77-7101",
+        "originalExampleId": "cell-treg-tolerogenic-example-5",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-02-20",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-treg-tolerogenic-example-7": [
+      {
+        "id": "cell-treg-tolerogenic-example-7",
+        "name": "ABA-101",
+        "target": "研究性自体调节性T细胞；具体抗原作用按产品证据区分",
+        "researchContext": "进展型多发性硬化",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct06566261",
+          "title": "ABA-101 in Participants With Progressive Multiple Sclerosis",
+          "url": "https://clinicaltrials.gov/study/NCT06566261",
+          "year": 2025,
+          "date": "2025-07-03",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06566261",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "已读取正式登记：进展型多发性硬化Ⅰ期研究，2025-07-03版本为进行中但未招募；登记不证明临床获益或特定抗原疗效。",
+        "originalExampleId": "cell-treg-tolerogenic-example-7",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2025-07-03",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-treg-tolerogenic-example-8": [
+      {
+        "id": "cell-treg-tolerogenic-example-8",
+        "name": "Rezpegaldesleukin：特应性皮炎",
+        "target": "Treg 偏向性聚乙二醇化重组人 IL-2 偶联物",
+        "researchContext": "≥12岁中重度特应性皮炎；ZENITH AD-1Ⅲ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07690371",
+          "title": "A Phase 3 Study of Rezpegaldesleukin (NKTR-358) for Patients ≥ 12 Years of Age With Moderate-to-Severe Atopic Dermatitis",
+          "url": "https://clinicaltrials.gov/study/NCT07690371",
+          "year": 2026,
+          "date": "2026-10-21",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT07690371",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "蛋白药物的免疫耐受研究例子，不是细胞产品；登记不证明疗效，不与其他病种作直接对照。",
+        "originalName": "Rezpegaldesleukin (NKTR-358 / LY3471851)",
+        "originalExampleId": "cell-treg-tolerogenic-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-10-21",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-treg-tolerogenic-example-8-part-2",
+        "name": "Rezpegaldesleukin：斑秃",
+        "target": "Treg 偏向性聚乙二醇化重组人 IL-2 偶联物",
+        "researchContext": "成人重度至极重度斑秃；REZOLVE AAⅡ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06340360",
+          "title": "A Phase 2b Study to Evaluate Rezpegaldesleukin (Rezpeg) in the Treatment of Severe to Very Severe Alopecia Areata in Adult Patients (Rezolve AA)",
+          "url": "https://clinicaltrials.gov/study/NCT06340360",
+          "year": 2026,
+          "date": "2026-11-30",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT06340360",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立病种与试验，不能借用特应性皮炎的结果；这里不复述申办方疗效判断。",
+        "originalName": "Rezpegaldesleukin (NKTR-358 / LY3471851)",
+        "originalExampleId": "cell-treg-tolerogenic-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2026-11-30",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "cell-treg-tolerogenic-example-8-part-3",
+        "name": "Rezpegaldesleukin：系统性红斑狼疮",
+        "target": "Treg 偏向性聚乙二醇化重组人 IL-2 偶联物",
+        "researchContext": "成人系统性红斑狼疮Ⅱ期登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct04433585",
+          "title": "A Study of LY3471851 in Adults With Systemic Lupus Erythematosus (SLE)",
+          "url": "https://clinicaltrials.gov/study/NCT04433585",
+          "year": 2024,
+          "date": "2024-04-23",
+          "type": "临床登记",
+          "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+          "identifier": "NCT04433585",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立SLE试验，不能把Treg药效学变化当作跨疾病临床获益。",
+        "originalName": "Rezpegaldesleukin (NKTR-358 / LY3471851)",
+        "originalExampleId": "cell-treg-tolerogenic-example-8",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2024-04-23",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-treg-tolerogenic-example-11": [
+      {
+        "id": "cell-treg-tolerogenic-example-11",
+        "name": "KAN-101",
+        "target": "肝靶向、含脱酰胺麦醇溶蛋白肽的研究性耐受疗法",
+        "researchContext": "乳糜泻",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37329900",
+          "title": "Safety and tolerability of KAN-101, a liver-targeted immune tolerance therapy, in patients with coeliac disease (ACeD): a phase 1 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37329900/",
+          "year": 2023,
+          "date": "2023-06-14",
+          "type": "原始论文",
+          "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
+          "identifier": "37329900",
+          "doi": "10.1016/s2468-1253(23)00107-3",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原始Ⅰ期论文主要评价安全性与耐受性；不确认未核实的特定聚合物或受体材料描述，也不证明可以替代无麸质饮食。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-nct06001177",
+            "title": "A Study of Efficacy, Safety, and Tolerability of KAN-101 in People With Celiac Disease",
+            "url": "https://clinicaltrials.gov/study/NCT06001177",
+            "year": 2025,
+            "date": "2025-12-18",
+            "type": "临床登记",
+            "scope": "已读取登记原文，核对产品、研究对象与阶段；登记不能证明疗效。",
+            "identifier": "NCT06001177",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "cell-treg-tolerogenic-example-11",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
+        },
+        "sourceDate": "2023-06-14",
+        "sourceDateKind": "论文发表"
+      }
+    ]
+  },
+  "editorialNote": "保留原站具体例子的溯源，按产品、研究对象与来源分别阅读。日期可能是论文发表、登记版本、批准或申办方披露；未注明类型时不作互换。研究阶段、适应证与结果以对应来源为准。"
+}
