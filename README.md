@@ -2,8 +2,8 @@
 
 连接机制、技术平台、治疗路线、疾病与具体证据的中文研究工作台。
 
-- 97 个节点：43 条治疗路线、24 个技术平台、14 个机制、16 个疾病视角。
-- 461 条具体产品/研究线索及 621 条类型化主题关联，按节点展开后加载。线索可能重复，不等于独立研究数。
+- 节点覆盖治疗路线、技术平台、生物机制和疾病视角；当前数量由构建生成。
+- 保留原站 461 条例子的一对多溯源及 621 条类型化主题关联，按节点展开后加载。拆分后的当前条目数见公开审计；条目可能重复，不等于独立研究数。
 - 跨站链接到 CGT 项目/适应证记录与 AI × Bio 研究，当前数量由同步后的数据构建生成。
 - 路径探索、输入输出比较、研究问题画布、来源检索、手机布局。
 
@@ -40,10 +40,11 @@ GitHub Pages 基路径为 `/biomedicine-rd-landscape/`。本地预览时，在�
 
 ## 同步另外两个图谱
 
-发布前从主站工作树同步事实字段，再构建。此操作保留本图谱的 `nodeIds` 主题映射，不改写 97 个节点正文或 38 组深层资料的编辑文本：
+发布前从已公开版本的只读快照同步事实字段，再构建。不要把未发布工作树当成公开来源。此操作保留既有 `nodeIds` 主题映射与科学正文；精确研究 ID 对应的引用元数据随公开主库更新：
 
 ```sh
-python scripts/sync-evidence.py --cgt /workspace/alexbiotech-pages/cgt-atlas/therapies.json --aibio /workspace/alexbiotech-pages/ai-bio-atlas/data.json
+python scripts/sync-evidence.py --cgt "$PUBLISHED_SNAPSHOT/cgt-atlas/therapies.json" --aibio "$PUBLISHED_SNAPSHOT/ai-bio-atlas/data.json" --source-commit "$PUBLISHED_COMMIT"
+python scripts/sync-linked-evidence.py --cgt "$PUBLISHED_SNAPSHOT/cgt-atlas/therapies.json" --source-commit "$PUBLISHED_COMMIT"
 python scripts/build.py
 ```
 
@@ -51,7 +52,7 @@ python scripts/build.py
 
 ## 可复查的结构与文献身份
 
-`data/structural-audit.json` 包含计数口径、唯一键、筛选正反例、画布状态规则、14 个机制例证及构建输入哈希。`data/migration-audit.json` 保留全部 84 个旧节点、13 个新增节点、原站 461 条例子及拆分后的逐条引用映射。`data/bibliography-audit.json` 公开 2,741 个不同 PMID 的逐条检索状态和原查询地址。
+`data/structural-audit.json` 包含计数口径、唯一键、筛选正反例、画布状态规则、14 个机制例证及构建输入哈希。`data/migration-audit.json` 保留全部 84 个旧节点、后续新增节点、原站 461 条例子及拆分后的逐条引用映射。`data/bibliography-audit.json` 公开 2,741 个不同 PMID 的逐条检索状态和原查询地址。
 
 这些是数据与实现的检查记录，不是医疗认证，也不能代替论断与研究结果的核验。例子数量与 621 条关联均按路线页出现次数，允许跨页重复。文献元数据未返回也不等于文献无效。普通构建会重新生成当前结构哈希与筛选例证；迁移与文献身份资料来自存档快照。
 
@@ -70,3 +71,7 @@ python scripts/build.py
 `data/coverage-audit.json` 区分题录返回、摘要可用、登记可访问、已做的产品/人群纠正及待查候选；方法页只按实际计数显示。它不声称全球穷尽，也不把访问成功当成逐句医学核验。`src/data/coverage-source-snapshot.json` 保存来源身份和返回内容哈希，构建按当前引用计算覆盖。
 
 `refresh-reading-lineage.py` 在构建时从原例子标识刷新一对多映射，防止新拆分后审计计数过期。
+
+`PUBLISHED_SNAPSHOT` 与 `PUBLISHED_COMMIT` 指向已经公开验证的快照目录和提交。深层新关联只使用 `src/data/depth-evidence-mappings.json` 中审核过的精确记录 ID，不凭名称相似自动连接。临床 AI、科研智能体两类技术节点与治疗路线分开展示。
+
+论文日期默认保留核实过的发表年；题录系统可能补齐的月首日期不当作精确出版日。登记公开更新日、标签版本、监管决定或更正函分别标记，不能互换。

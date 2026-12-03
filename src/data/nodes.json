@@ -17947,7 +17947,9 @@
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage-nct06467344"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -18848,7 +18850,12 @@
       "neuro-preclin-rett-rna-0",
       "neuro-preclin-als-edit-0",
       "neuro-preclin-huntington-edit-0",
-      "neuro-preclin-base-retina-1"
+      "neuro-preclin-base-retina-1",
+      "coverage-nct07748403",
+      "coverage-paper-10-1056-nejmoa2509807",
+      "coverage-paper-10-1056-nejmoa2309915",
+      "coverage-paper-10-1056-nejmoa2600931",
+      "coverage2-nct04819841"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -19641,7 +19648,17 @@
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage-nct06671093",
+      "coverage-nct06907875",
+      "coverage-nct07200193",
+      "coverage-nct06980948",
+      "coverage-nct05497453",
+      "coverage-paper-10-1038-s41591-025-03508-x",
+      "coverage-paper-10-1126-scitranslmed-aay9056",
+      "coverage2-10-1126-science-ado7082",
+      "coverage2-10-1038-s41587-025-02838-y"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -20902,7 +20919,11 @@
       "systemic-4d710",
       "systemic-lenticlair",
       "systemic-kb407",
-      "systemic-kb408"
+      "systemic-kb408",
+      "coverage-collategene",
+      "coverage-paper-10-1056-nejmoa2412392",
+      "coverage2-nct06900049",
+      "coverage2-nct06695026"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -21605,7 +21626,12 @@
       "oncology-inati",
       "oncology-model-08",
       "oncology-zevor",
-      "oncology-model-07"
+      "oncology-model-07",
+      "coverage-nct06500273",
+      "coverage-paper-10-1056-nejmoa2408771",
+      "coverage-paper-10-1038-s41591-025-03495-z",
+      "coverage2-nct06917742",
+      "coverage2-nct06539338"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -22388,7 +22414,14 @@
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage-nct06528301",
+      "coverage-nct06478693",
+      "coverage-nct07439796",
+      "coverage-paper-10-1126-science-abm0594",
+      "coverage2-nct06917742",
+      "coverage2-nct06539338"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -23358,9 +23391,20 @@
       "oncology-nct04752358",
       "oncology-nct05601752",
       "oncology-nct01621724",
-      "oncology-breast-til"
+      "oncology-breast-til",
+      "coverage-nct03967223",
+      "coverage-nct06237881",
+      "coverage-nct05050006",
+      "coverage-nct05573035",
+      "coverage-paper-10-1038-s41591-025-03899-x",
+      "coverage2-nct06218914",
+      "coverage2-10-1126-science-adv7378",
+      "coverage2-10-1182-blood-2013-03-490565",
+      "coverage2-nct03907852"
     ],
-    "studyIds": [],
+    "studyIds": [
+      "protein-tcr-esm"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -24222,7 +24266,8 @@
       "neuro-clin-opregen-1",
       "neuro-approved-vyznova",
       "neuro-preclin-auditory-cells-0",
-      "systemic-reactpaper"
+      "systemic-reactpaper",
+      "coverage-paper-10-1038-s41591-026-04525-0"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -25134,7 +25179,10 @@
       "immune-nct05993611",
       "immune-paper-10-3389-fimmu-2017-01125",
       "immune-nct02991898",
-      "immune-nct02088931"
+      "immune-nct02088931",
+      "coverage-nct06566261",
+      "coverage-nct06919354",
+      "coverage-nct07473154"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -25957,7 +26005,11 @@
       "neuro-approved-sakracy",
       "neuro-clin-rpe-ipsc-1",
       "additional-gintuit",
-      "systemic-pre-kidney-organoid-vascularization"
+      "systemic-pre-kidney-organoid-vascularization",
+      "coverage-jelrix",
+      "coverage-chondrocelect",
+      "coverage-nct03513939",
+      "coverage-nct04399239"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -28920,7 +28972,10 @@
       "oncology-nct01387555",
       "oncology-nct06581406",
       "oncology-nct05673811",
-      "oncology-h101"
+      "oncology-h101",
+      "coverage-telomelysin",
+      "coverage2-nct04806464",
+      "coverage2-nct07446322"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -33508,7 +33563,8 @@
       "prot-recombinant-cytokine",
       "prot-peptide",
       "phys-neuromod-bci",
-      "sm-targeted-inhibitor"
+      "sm-targeted-inhibitor",
+      "tech-clinical-ai"
     ],
     "references": [
       {
@@ -34615,7 +34671,9 @@
       "systemic-avr-rd-02",
       "systemic-otl-201",
       "systemic-otl-203",
-      "systemic-fabryhsc"
+      "systemic-fabryhsc",
+      "coverage-paper-10-1056-nejmoa2509807",
+      "coverage2-nct04819841"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -36129,7 +36187,8 @@
       "na-sirna",
       "na-mrna-circrna",
       "na-rna-editing",
-      "na-aptamer-ncrna"
+      "na-aptamer-ncrna",
+      "tech-research-agents"
     ],
     "references": [
       {
@@ -36678,7 +36737,27 @@
       "drug-501b0db826",
       "drug-cedc21713f",
       "drug-2f7300c098",
-      "drug-3ac634d3bb"
+      "drug-3ac634d3bb",
+      "drug-txgnn",
+      "drug-rentosertib-phase2a",
+      "drug-posebench",
+      "drug-runs-n-poses",
+      "drug-tdc2",
+      "drug-unimol-plus",
+      "drug-nexttopdocker",
+      "drug-drugplayground",
+      "drug-benchmarking-platforms",
+      "drug-gem",
+      "drug-molformer",
+      "drug-grover",
+      "drug-unimol2",
+      "drug-unimol-original",
+      "drug-diffdock-l",
+      "drug-unimol-docking2",
+      "drug-plinder",
+      "drug-interformer",
+      "drug-surfdock",
+      "drug-drugclip-science"
     ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -37227,7 +37306,28 @@
       "protein-deepsequence",
       "protein-deepgo",
       "protein-iupred2a",
-      "protein-deeploc"
+      "protein-deeploc",
+      "protein-ml-directed-evolution-review2019",
+      "protein-ml-assisted-evolution2019",
+      "protein-proteingym",
+      "protein-esm3",
+      "protein-esmc",
+      "protein-boltz2",
+      "protein-chai1",
+      "protein-neuralplexer",
+      "protein-protenix-v2",
+      "protein-saprot-original",
+      "protein-prosst",
+      "protein-xtrimopglm",
+      "protein-proteinmpnn",
+      "protein-rfdiffusion",
+      "protein-instanovop",
+      "protein-flip2",
+      "protein-protrek",
+      "protein-foldseek",
+      "protein-foldmason",
+      "protein-phase-grammar-2026",
+      "protein-tcr-esm"
     ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -37260,7 +37360,8 @@
       "cell-treg-tolerogenic",
       "mic-lbp-microbiome",
       "phys-neuromod-bci",
-      "phys-digital-hybrid"
+      "phys-digital-hybrid",
+      "tech-research-agents"
     ],
     "references": [
       {
@@ -37843,7 +37944,40 @@
       "sc-saver",
       "sc-slingshot",
       "sc-spatialde",
-      "sc-scmap"
+      "sc-scmap",
+      "sc-cellgemma",
+      "sc-c2s",
+      "sc-c2s-scale",
+      "sc-transcriptformer",
+      "sc-nicheformer",
+      "sc-scprint",
+      "sc-cellfm",
+      "sc-genecompass",
+      "sc-scimilarity",
+      "sc-genept",
+      "sc-langcell",
+      "sc-sccello",
+      "sc-cellama",
+      "sc-cellwhisperer",
+      "sc-tahoe-x1",
+      "sc-tahoe100m",
+      "sc-scprint2",
+      "sc-geneformer2",
+      "sc-maxtoki",
+      "sc-txpert",
+      "sc-celllm",
+      "sc-scfoundry",
+      "sc-linear-benchmark",
+      "sc-zero-shot-benchmark",
+      "sc-calibrated-benchmark",
+      "sc-foundation-benchmark",
+      "sc-cinema-ot",
+      "sc-chemcpa",
+      "sc-tgpt",
+      "sc-x-cell",
+      "sc-perturbgen",
+      "sc-rhaister",
+      "sc-scdiffusion"
     ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -38976,7 +39110,9 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "sc-tahoe100m"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -40208,7 +40344,10 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "protein-foldseek",
+      "protein-foldmason"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -44293,7 +44432,8 @@
       "phys-neuromod-bci",
       "phys-digital-hybrid",
       "na-aptamer-ncrna",
-      "tech-ai-imaging"
+      "tech-ai-imaging",
+      "tech-clinical-ai"
     ],
     "references": [
       {
@@ -50444,7 +50584,9 @@
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage-nct06623279"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -51226,7 +51368,9 @@
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage-zalmoxis"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -54592,7 +54736,8 @@
       "phys-pdt-sdt-ttfields",
       "phys-fus-bbb",
       "phys-neuromod-bci",
-      "phys-digital-hybrid"
+      "phys-digital-hybrid",
+      "tech-research-agents"
     ],
     "references": [
       {
@@ -55280,7 +55425,10 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "tools-coscientist-cmu",
+      "tools-labos"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -55317,9 +55465,9 @@
         "year": 2026,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "gen-alphagenome",
+        "doi": "10.1038/s41586-025-10014-0",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-gen-alphagenome2",
@@ -55328,9 +55476,9 @@
         "year": 2026,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "gen-alphagenome2",
+        "doi": "10.64898/2026.11.11.765857",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-gen-extra-5",
@@ -55339,9 +55487,9 @@
         "year": 2026,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
+        "identifier": "gen-extra-5",
         "doi": "",
-        "verifiedMetadata": false
+        "verifiedMetadata": true
       },
       {
         "id": "linked-gen-evo-2",
@@ -55350,31 +55498,31 @@
         "year": 2026,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "gen-evo-2",
+        "doi": "10.1038/s41586-026-10176-5",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-gen-nucleotide-transformer",
         "title": "Nucleotide Transformer: building and evaluating robust foundation models for human genomics",
         "url": "https://doi.org/10.1038/s41592-024-02523-z",
-        "year": 2026,
+        "year": 2025,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "gen-nucleotide-transformer",
+        "doi": "10.1038/s41592-024-02523-z",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-gen-borzoi",
         "title": "Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation",
         "url": "https://doi.org/10.1038/s41588-024-02053-6",
-        "year": 2026,
+        "year": 2025,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "gen-borzoi",
+        "doi": "10.1038/s41588-024-02053-6",
+        "verifiedMetadata": true
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
@@ -55460,7 +55608,21 @@
       "gen-revel",
       "gen-deepbind",
       "gen-cadd",
-      "gen-rnafold-learning"
+      "gen-rnafold-learning",
+      "gen-bend",
+      "gen-bend2",
+      "gen-dart-eval",
+      "gen-segmentnt",
+      "gen-ntv3",
+      "gen-gpn-msa",
+      "gen-gpn-star",
+      "gen-get",
+      "gen-puffin",
+      "gen-splicetransformer",
+      "gen-deepsomatic",
+      "gen-princeton-methylation",
+      "gen-seal",
+      "gen-dnaberts"
     ],
     "sourceSnapshot": "2026-12-02",
     "reviewedAt": "2026-12-02"
@@ -55488,74 +55650,75 @@
       "tech-organoids-pdx",
       "tech-biomarker-companion-dx",
       "dis-oncology-solid",
-      "dis-ophthalmology"
+      "dis-ophthalmology",
+      "tech-clinical-ai"
     ],
     "references": [
       {
         "id": "linked-imaging-conch",
         "title": "A visual-language foundation model for computational pathology",
         "url": "https://doi.org/10.1038/s41591-024-02856-4",
-        "year": 2026,
+        "year": 2024,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-conch",
+        "doi": "10.1038/s41591-024-02856-4",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-imaging-gigapath",
         "title": "A whole-slide foundation model for digital pathology from real-world data",
         "url": "https://doi.org/10.1038/s41586-024-07441-w",
-        "year": 2026,
+        "year": 2024,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-gigapath",
+        "doi": "10.1038/s41586-024-07441-w",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-imaging-uni",
         "title": "Towards a general-purpose foundation model for computational pathology",
         "url": "https://doi.org/10.1038/s41591-024-02857-3",
-        "year": 2026,
+        "year": 2024,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-uni",
+        "doi": "10.1038/s41591-024-02857-3",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-imaging-cebra",
         "title": "Learnable latent embeddings for joint behavioural and neural analysis",
         "url": "https://doi.org/10.1038/s41586-023-06031-6",
-        "year": 2026,
+        "year": 2023,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-cebra",
+        "doi": "10.1038/s41586-023-06031-6",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-imaging-mesmer",
         "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
         "url": "https://doi.org/10.1038/s41587-021-01094-0",
-        "year": 2026,
+        "year": 2022,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-mesmer",
+        "doi": "10.1038/s41587-021-01094-0",
+        "verifiedMetadata": true
       },
       {
         "id": "linked-imaging-cellpose",
         "title": "Cellpose: a generalist algorithm for cellular segmentation",
         "url": "https://doi.org/10.1038/s41592-020-01018-x",
-        "year": 2026,
+        "year": 2021,
         "type": "关联产品/研究来源",
         "scope": "来源支持其具体产品或研究；主题归类不代表整条路线有效。",
-        "identifier": "",
-        "doi": "",
-        "verifiedMetadata": false
+        "identifier": "imaging-cellpose",
+        "doi": "10.1038/s41592-020-01018-x",
+        "verifiedMetadata": true
       }
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
@@ -55626,7 +55789,43 @@
       "imaging-deeppicker",
       "imaging-suite2p",
       "imaging-moseq",
-      "imaging-cellprofiler"
+      "imaging-cellprofiler",
+      "imaging-deepcell-kiosk",
+      "clinical-amie-multimodal",
+      "clinical-medgemma",
+      "clinical-medgemma15",
+      "imaging-medsiglip",
+      "clinical-huatuogpt-vision",
+      "imaging-cellsam",
+      "imaging-cell-dino",
+      "imaging-gpfm",
+      "imaging-prism2",
+      "imaging-pathbench",
+      "imaging-pathology-robustness",
+      "imaging-clinical-pathology-benchmark",
+      "imaging-intraoperative-fm",
+      "imaging-jump-genetic",
+      "imaging-jump-three-million",
+      "imaging-jump-chemical",
+      "imaging-morphology-ssl-benchmark",
+      "imaging-dl4miceverywhere",
+      "imaging-bioimage-chatbot",
+      "imaging-cytoself",
+      "imaging-threads",
+      "imaging-musk-exact",
+      "imaging-pathchat",
+      "imaging-virchow2",
+      "imaging-phikon2",
+      "imaging-hoptimus1",
+      "imaging-hest",
+      "imaging-kronos",
+      "imaging-vortex",
+      "imaging-stardist",
+      "imaging-noise2void",
+      "imaging-unet",
+      "imaging-hipt",
+      "imaging-sish",
+      "imaging-madeleine"
     ],
     "sourceSnapshot": "2026-12-02",
     "reviewedAt": "2026-12-02"
@@ -55693,7 +55892,9 @@
       }
     ],
     "evidenceNote": "2022年SLE研究为5名患者的早期观察；缓解信号不能推定长期永久耐受。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage2-nct06917742"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -55883,7 +56084,9 @@
       }
     ],
     "evidenceNote": "FOURIER随机试验在既有心血管疾病人群观察PCSK9抑制和临床事件；不是所有降脂机制的通用结论。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage2-10-1038-s41587-025-02838-y"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -55947,7 +56150,10 @@
       }
     ],
     "evidenceNote": "1998年线虫实验建立RNA干扰机制证据，不能直接证明人体产品的组织可达性。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage2-nct06900049",
+      "coverage2-nct06695026"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -56064,7 +56270,10 @@
       }
     ],
     "evidenceNote": "2006年小鼠细胞研究证明细胞状态可以改变，不构成安全人体细胞产品的证据。",
-    "cgIds": [],
+    "cgIds": [
+      "coverage2-10-1126-science-ado7082",
+      "coverage2-10-1038-s41587-025-02838-y"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -56675,7 +56884,22 @@
       "oncology-model-05",
       "oncology-breast-til",
       "oncology-model-08",
-      "oncology-model-07"
+      "oncology-model-07",
+      "coverage-telomelysin",
+      "coverage-nct03967223",
+      "coverage-nct06237881",
+      "coverage-nct05497453",
+      "coverage-nct05050006",
+      "coverage-nct05573035",
+      "coverage-nct06478693",
+      "coverage-paper-10-1038-s41591-025-03495-z",
+      "coverage2-nct06218914",
+      "coverage2-10-1126-science-adv7378",
+      "coverage2-10-1182-blood-2013-03-490565",
+      "coverage2-nct03907852",
+      "coverage2-nct04806464",
+      "coverage2-nct07446322",
+      "coverage2-nct06695026"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -56839,7 +57063,13 @@
       "oncology-relma",
       "oncology-leni",
       "oncology-inati",
-      "oncology-zevor"
+      "oncology-zevor",
+      "coverage-zalmoxis",
+      "coverage-nct06500273",
+      "coverage-nct06528301",
+      "coverage-paper-10-1056-nejmoa2408771",
+      "coverage2-nct06539338",
+      "coverage2-10-1182-blood-2013-03-490565"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57045,7 +57275,12 @@
       "immune-nct03337165",
       "immune-paper-10-3341-kjo-2025-0095",
       "immune-paper-10-1186-s13287-022-02763-w",
-      "immune-nct06920433"
+      "immune-nct06920433",
+      "coverage-nct06566261",
+      "coverage-nct06919354",
+      "coverage-nct07473154",
+      "coverage-paper-10-1038-s41591-025-03899-x",
+      "coverage2-nct06917742"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57191,7 +57426,10 @@
       "systemic-eisletchina",
       "systemic-cipscislet",
       "systemic-pre-stemcell-beta-2014",
-      "systemic-fabryhsc"
+      "systemic-fabryhsc",
+      "coverage-nct06919354",
+      "coverage-nct07748403",
+      "coverage-nct03513939"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57377,7 +57615,12 @@
       "neuro-clin-vy-aadc01-0",
       "neuro-preclin-huntington-edit-0",
       "neuro-preclin-printed-spinal-0",
-      "neuro-clin-schwann-cells-spinal-cord-0"
+      "neuro-clin-schwann-cells-spinal-cord-0",
+      "coverage-nct06566261",
+      "coverage-nct06980948",
+      "coverage-paper-10-1038-s41591-026-04525-0",
+      "coverage-paper-10-1126-scitranslmed-aay9056",
+      "coverage2-10-1126-science-ado7082"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57516,7 +57759,12 @@
       "systemic-verve-101",
       "systemic-ntla-2001",
       "systemic-dreamhf",
-      "systemic-ac6"
+      "systemic-ac6",
+      "coverage-collategene",
+      "coverage-paper-10-1056-nejmoa2412392",
+      "coverage-paper-10-1126-science-abm0594",
+      "coverage-paper-10-1038-s41591-025-03508-x",
+      "coverage2-10-1038-s41587-025-02838-y"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57727,7 +57975,16 @@
       "systemic-giroctocogene",
       "systemic-edit-301",
       "systemic-bbm-h901",
-      "additional-hpc-cord-blood-family"
+      "additional-hpc-cord-blood-family",
+      "coverage-nct06907875",
+      "coverage-nct07748403",
+      "coverage-nct06467344",
+      "coverage-paper-10-1056-nejmoa2509807",
+      "coverage-paper-10-1056-nejmoa2309915",
+      "coverage-paper-10-1056-nejmoa2600931",
+      "coverage-paper-10-1056-nejmoa2412392",
+      "coverage2-nct04819841",
+      "coverage2-nct06900049"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57868,7 +58125,10 @@
       "neuro-approved-sakracy",
       "neuro-clin-biib111-1",
       "neuro-approved-vyznova",
-      "neuro-clin-rpe-ipsc-1"
+      "neuro-clin-rpe-ipsc-1",
+      "coverage-nct06467344",
+      "coverage-nct06623279",
+      "coverage-paper-10-1056-nejmoa2309915"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -58036,7 +58296,8 @@
       "neuro-preclin-hearing-edit-0",
       "neuro-clin-ak-otof-0",
       "neuro-clin-sens-501-0",
-      "neuro-preclin-auditory-cells-0"
+      "neuro-preclin-auditory-cells-0",
+      "coverage-nct04399239"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -58252,7 +58513,11 @@
       "neuro-approved-seiviscus-injection",
       "neuro-approved-spherox",
       "neuro-preclin-bone-cells-1",
-      "neuro-preclin-printed-spinal-1"
+      "neuro-preclin-printed-spinal-1",
+      "coverage-jelrix",
+      "coverage-chondrocelect",
+      "coverage-nct06907875",
+      "coverage2-nct06900049"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -58544,10 +58809,170 @@
       "systemic-hepastem",
       "systemic-ux701",
       "systemic-vtx-801",
-      "systemic-pre-hepatocyte-organoid"
+      "systemic-pre-hepatocyte-organoid",
+      "coverage-nct06671093",
+      "coverage-nct07200193",
+      "coverage2-nct04806464",
+      "coverage2-nct06695026"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
     "reviewedAt": "2026-12-02"
+  },
+  {
+    "id": "tech-clinical-ai",
+    "kind": "technology",
+    "title": "临床AI与医学语言模型",
+    "subtitle": "",
+    "group": "discovery",
+    "summary": "从医学文本、病历或影像研究问答、信息整理和任务特定预测。知识基准、模拟对话与真实临床结局是不同证据。",
+    "input": "医学问题、病历或影像，以及明确的人群和使用场景",
+    "output": "回答、病历表示、事件预测或对话评价",
+    "pros": [
+      "可连接不同形式的医学信息",
+      "能在明确任务中比较模型与基线"
+    ],
+    "cons": [
+      "错误回答和人群漂移会影响可靠性",
+      "回顾性或模拟评测不能证明患者获益"
+    ],
+    "question": "在独立人群和实际工作流程中，模型表现是否保持，错误对结局有何影响？",
+    "relations": [
+      "tech-ai-imaging",
+      "tech-biomarker-companion-dx",
+      "phys-digital-hybrid"
+    ],
+    "references": [
+      {
+        "id": "linked-clinical-medpalm",
+        "title": "Large language models encode clinical knowledge.",
+        "url": "https://doi.org/10.1038/s41586-023-06291-2",
+        "year": 2023,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "clinical-medpalm",
+        "doi": "10.1038/s41586-023-06291-2",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-clinical-amie-diagnostic",
+        "title": "Towards conversational diagnostic artificial intelligence.",
+        "url": "https://doi.org/10.1038/s41586-025-08866-7",
+        "year": 2025,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "clinical-amie-diagnostic",
+        "doi": "10.1038/s41586-025-08866-7",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-clinical-foresight",
+        "title": "Foresight-a generative pretrained transformer for modelling of patient timelines using electronic health records: a retrospective modelling study.",
+        "url": "https://doi.org/10.1016/s2589-7500(24)00025-6",
+        "year": 2024,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "clinical-foresight",
+        "doi": "10.1016/s2589-7500(24)00025-6",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。",
+    "cgIds": [],
+    "studyIds": [
+      "clinical-medpalm",
+      "clinical-medpalm2",
+      "clinical-amie-diagnostic",
+      "clinical-amie-multimodal",
+      "clinical-amie-management",
+      "clinical-medgemma",
+      "clinical-survivehr",
+      "clinical-medgemma15",
+      "clinical-foresight",
+      "clinical-motor",
+      "clinical-huatuogpt",
+      "clinical-huatuogpt-o1",
+      "clinical-huatuogpt-vision",
+      "clinical-medasr",
+      "clinical-raven",
+      "clinical-gmai-perspective",
+      "clinical-medhelm",
+      "clinical-ehr-foundations-review",
+      "clinical-healthbench",
+      "clinical-healthbench-professional"
+    ],
+    "sourceSnapshot": "2026-12-03",
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "tech-research-agents",
+    "kind": "technology",
+    "title": "科研智能体与证据整理",
+    "subtitle": "",
+    "group": "discovery",
+    "summary": "将语言模型与文献、代码或计算工具连接，用于整理证据、提出假设和评价候选分析。自动生成的结果仍需来源与独立证据检验。",
+    "input": "研究问题、文献、数据或代码环境，以及评价目标",
+    "output": "证据摘要、候选假设、分析代码及评价记录",
+    "pros": [
+      "便于把多源信息组织成可检查的记录",
+      "可比较不同分析方案与明确基线"
+    ],
+    "cons": [
+      "工具错误和错误引用可能沿流程传播",
+      "代理评分与真正的研究发现不是同一结论"
+    ],
+    "question": "在同样资源和外部评价下，工具辅助是否改善可复现的研究结果？",
+    "relations": [
+      "tech-lab-automation-closedloop",
+      "tech-ai-smallmol-rna",
+      "tech-virtual-cell-foundation"
+    ],
+    "references": [
+      {
+        "id": "linked-tools-era",
+        "title": "An AI system to help scientists write expert-level empirical software.",
+        "url": "https://doi.org/10.1038/s41586-026-10658-6",
+        "year": 2026,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "tools-era",
+        "doi": "10.1038/s41586-026-10658-6",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-tools-google-coscientist",
+        "title": "Accelerating scientific discovery with Co-Scientist.",
+        "url": "https://doi.org/10.1038/s41586-026-10644-y",
+        "year": 2026,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "tools-google-coscientist",
+        "doi": "10.1038/s41586-026-10644-y",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-tools-coscientist-cmu",
+        "title": "Autonomous chemical research with large language models.",
+        "url": "https://doi.org/10.1038/s41586-023-06792-0",
+        "year": 2023,
+        "type": "一手论文·主题例证",
+        "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
+        "identifier": "tools-coscientist-cmu",
+        "doi": "10.1038/s41586-023-06792-0",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。",
+    "cgIds": [],
+    "studyIds": [
+      "tools-era",
+      "tools-google-coscientist",
+      "tools-openscientist",
+      "tools-coscientist-cmu",
+      "tools-chemcrow",
+      "tools-labos"
+    ],
+    "sourceSnapshot": "2026-12-03",
+    "reviewedAt": "2026-12-03"
   }
 ]

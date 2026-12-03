@@ -4,5 +4,23 @@
   },
   "dis-aging-fibrosis": {
     "evidenceNote": "人体肺纤维化例证来自2014年以肺功能下降为主要终点的随机试验；衰老细胞例证来自2011年小鼠研究。两者不能合并为人体抗衰老或跨器官疗效证明。"
+  },
+  "tech-clinical-ai": {
+    "group": "discovery",
+    "relations": [
+      "tech-ai-imaging",
+      "tech-biomarker-companion-dx",
+      "phys-digital-hybrid"
+    ],
+    "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。"
+  },
+  "tech-research-agents": {
+    "group": "discovery",
+    "relations": [
+      "tech-lab-automation-closedloop",
+      "tech-ai-smallmol-rna",
+      "tech-virtual-cell-foundation"
+    ],
+    "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。"
   }
 }

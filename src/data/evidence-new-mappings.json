@@ -7,5 +7,664 @@
   ],
   "ai:protein-ml-assisted-evolution2019": [
     "tech-ai-structure-design"
+  ],
+  "ai:sc-cellgemma": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-c2s": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-c2s-scale": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-transcriptformer": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-nicheformer": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-scprint": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-cellfm": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-genecompass": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-scimilarity": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-genept": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-langcell": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-sccello": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-cellama": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-cellwhisperer": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-tahoe-x1": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-tahoe100m": [
+    "tech-virtual-cell-foundation",
+    "tech-omics-singlecell"
+  ],
+  "ai:sc-scprint2": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-geneformer2": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-maxtoki": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-txpert": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-celllm": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-scfoundry": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-linear-benchmark": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-zero-shot-benchmark": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-calibrated-benchmark": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-foundation-benchmark": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-cinema-ot": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-chemcpa": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-tgpt": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-x-cell": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-perturbgen": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-rhaister": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-scdiffusion": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:protein-proteingym": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-esm3": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-esmc": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-boltz2": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-chai1": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-neuralplexer": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-protenix-v2": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-saprot-original": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-prosst": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-xtrimopglm": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-proteinmpnn": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-rfdiffusion": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-instanovop": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-flip2": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-protrek": [
+    "tech-ai-structure-design"
+  ],
+  "ai:gen-bend": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-bend2": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-dart-eval": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-segmentnt": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-ntv3": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-gpn-msa": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-gpn-star": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-get": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-puffin": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-splicetransformer": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-deepsomatic": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-princeton-methylation": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-seal": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-dnaberts": [
+    "tech-ai-genomics"
+  ],
+  "ai:clinical-medpalm": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-medpalm2": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-amie-diagnostic": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-amie-multimodal": [
+    "tech-clinical-ai",
+    "tech-ai-imaging"
+  ],
+  "ai:clinical-amie-management": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-medgemma": [
+    "tech-clinical-ai",
+    "tech-ai-imaging"
+  ],
+  "ai:clinical-survivehr": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-medgemma15": [
+    "tech-clinical-ai",
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-medsiglip": [
+    "tech-ai-imaging"
+  ],
+  "ai:clinical-foresight": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-motor": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-huatuogpt": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-huatuogpt-o1": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-huatuogpt-vision": [
+    "tech-clinical-ai",
+    "tech-ai-imaging"
+  ],
+  "ai:clinical-medasr": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-raven": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-gmai-perspective": [
+    "tech-clinical-ai"
+  ],
+  "ai:tools-era": [
+    "tech-research-agents"
+  ],
+  "ai:tools-google-coscientist": [
+    "tech-research-agents"
+  ],
+  "ai:tools-openscientist": [
+    "tech-research-agents"
+  ],
+  "ai:tools-coscientist-cmu": [
+    "tech-research-agents",
+    "tech-lab-automation-closedloop"
+  ],
+  "ai:tools-chemcrow": [
+    "tech-research-agents"
+  ],
+  "ai:tools-labos": [
+    "tech-research-agents",
+    "tech-lab-automation-closedloop"
+  ],
+  "ai:clinical-medhelm": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-ehr-foundations-review": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-healthbench": [
+    "tech-clinical-ai"
+  ],
+  "ai:clinical-healthbench-professional": [
+    "tech-clinical-ai"
+  ],
+  "ai:imaging-cellsam": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-cell-dino": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-gpfm": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-prism2": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-pathbench": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-pathology-robustness": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-clinical-pathology-benchmark": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-intraoperative-fm": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-jump-genetic": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-jump-three-million": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-jump-chemical": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-morphology-ssl-benchmark": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-dl4miceverywhere": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-bioimage-chatbot": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-cytoself": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-threads": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-musk-exact": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-pathchat": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-virchow2": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-phikon2": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-hoptimus1": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-hest": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-kronos": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-vortex": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-stardist": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-noise2void": [
+    "tech-ai-imaging"
+  ],
+  "ai:drug-txgnn": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-rentosertib-phase2a": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-posebench": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-runs-n-poses": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-tdc2": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-unimol-plus": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-nexttopdocker": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-drugplayground": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-benchmarking-platforms": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-gem": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-molformer": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-grover": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-unimol2": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-unimol-original": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-diffdock-l": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-unimol-docking2": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-plinder": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-interformer": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-surfdock": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-drugclip-science": [
+    "tech-ai-smallmol-rna"
+  ],
+  "cgt:coverage-jelrix": [
+    "cell-tissue-engineering",
+    "dis-musculoskeletal"
+  ],
+  "cgt:coverage-zalmoxis": [
+    "tech-cell-manufacturing",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage-chondrocelect": [
+    "cell-tissue-engineering",
+    "dis-musculoskeletal"
+  ],
+  "cgt:coverage-collategene": [
+    "na-viral-gene-therapy",
+    "dis-cardiovascular"
+  ],
+  "cgt:coverage-telomelysin": [
+    "mic-oncolytic-virus",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct06500273": [
+    "cell-car-t",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage-nct03967223": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct06237881": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct06566261": [
+    "cell-treg-tolerogenic",
+    "dis-cns",
+    "dis-autoimmune"
+  ],
+  "cgt:coverage-nct06919354": [
+    "cell-treg-tolerogenic",
+    "dis-metabolic",
+    "dis-autoimmune"
+  ],
+  "cgt:coverage-nct07473154": [
+    "cell-treg-tolerogenic",
+    "dis-autoimmune"
+  ],
+  "cgt:coverage-nct06671093": [
+    "na-epigenetic-editing",
+    "dis-hepatic"
+  ],
+  "cgt:coverage-nct06907875": [
+    "na-epigenetic-editing",
+    "dis-musculoskeletal",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-nct07200193": [
+    "na-epigenetic-editing",
+    "dis-hepatic"
+  ],
+  "cgt:coverage-nct07748403": [
+    "na-gene-editing",
+    "dis-metabolic",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-nct03513939": [
+    "cell-tissue-engineering",
+    "dis-metabolic"
+  ],
+  "cgt:coverage-nct06980948": [
+    "na-epigenetic-editing",
+    "dis-cns"
+  ],
+  "cgt:coverage-nct05497453": [
+    "na-epigenetic-editing",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct05050006": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct05573035": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct04399239": [
+    "cell-tissue-engineering",
+    "dis-otology"
+  ],
+  "cgt:coverage-nct06528301": [
+    "cell-in-vivo-car",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage-nct06478693": [
+    "cell-in-vivo-car",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-nct07439796": [
+    "cell-in-vivo-car"
+  ],
+  "cgt:coverage-nct06467344": [
+    "na-rna-editing",
+    "dis-ophthalmology",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-nct06623279": [
+    "tech-viral-vector-eng",
+    "dis-ophthalmology"
+  ],
+  "cgt:coverage-paper-10-1056-nejmoa2408771": [
+    "cell-car-t",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage-paper-10-1038-s41591-025-03495-z": [
+    "cell-car-t",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage-paper-10-1038-s41591-026-04525-0": [
+    "cell-stem-ipsc",
+    "dis-cns"
+  ],
+  "cgt:coverage-paper-10-1038-s41591-025-03899-x": [
+    "cell-tcr-star-til",
+    "dis-autoimmune"
+  ],
+  "cgt:coverage-paper-10-1056-nejmoa2509807": [
+    "cell-hsc-gene",
+    "na-gene-editing",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-paper-10-1056-nejmoa2309915": [
+    "na-gene-editing",
+    "dis-ophthalmology",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-paper-10-1056-nejmoa2600931": [
+    "na-gene-editing",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-paper-10-1056-nejmoa2412392": [
+    "na-viral-gene-therapy",
+    "dis-cardiovascular",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage-paper-10-1126-science-abm0594": [
+    "cell-in-vivo-car",
+    "dis-cardiovascular"
+  ],
+  "cgt:coverage-paper-10-1038-s41591-025-03508-x": [
+    "na-epigenetic-editing",
+    "dis-cardiovascular"
+  ],
+  "cgt:coverage-paper-10-1126-scitranslmed-aay9056": [
+    "na-epigenetic-editing",
+    "dis-cns"
+  ],
+  "ai:protein-foldseek": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-foldmason": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-phase-grammar-2026": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-tcr-esm": [
+    "tech-ai-structure-design",
+    "cell-tcr-star-til"
+  ],
+  "ai:imaging-unet": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-hipt": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-sish": [
+    "tech-ai-imaging"
+  ],
+  "ai:imaging-madeleine": [
+    "tech-ai-imaging"
+  ],
+  "cgt:coverage2-nct06917742": [
+    "cell-in-vivo-car",
+    "cell-car-t",
+    "dis-autoimmune",
+    "bio-autoimmune-tolerance"
+  ],
+  "cgt:coverage2-nct06539338": [
+    "cell-in-vivo-car",
+    "cell-car-t",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage2-nct06218914": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage2-10-1126-science-adv7378": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage2-10-1182-blood-2013-03-490565": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid",
+    "dis-oncology-heme"
+  ],
+  "cgt:coverage2-nct03907852": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage2-nct04806464": [
+    "mic-oncolytic-virus",
+    "dis-oncology-solid",
+    "dis-hepatic"
+  ],
+  "cgt:coverage2-nct07446322": [
+    "mic-oncolytic-virus",
+    "dis-oncology-solid"
+  ],
+  "cgt:coverage2-10-1126-science-ado7082": [
+    "na-epigenetic-editing",
+    "bio-epigenetic-chromatin",
+    "dis-cns"
+  ],
+  "cgt:coverage2-10-1038-s41587-025-02838-y": [
+    "na-epigenetic-editing",
+    "bio-epigenetic-chromatin",
+    "dis-cardiovascular",
+    "bio-cardiovascular-lipid"
+  ],
+  "cgt:coverage2-nct04819841": [
+    "na-gene-editing",
+    "cell-hsc-gene",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage2-nct06900049": [
+    "na-viral-gene-therapy",
+    "bio-central-dogma-rna",
+    "dis-musculoskeletal",
+    "dis-rare-genetic"
+  ],
+  "cgt:coverage2-nct06695026": [
+    "na-viral-gene-therapy",
+    "bio-central-dogma-rna",
+    "dis-oncology-solid",
+    "dis-hepatic"
   ]
 }

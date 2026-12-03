@@ -7,7 +7,8 @@ P=Path(__file__).resolve().parents[1]
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def canonical(v):return json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
 def main():
- parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--cgt',required=True,type=Path);parser.add_argument('--aibio',required=True,type=Path);args=parser.parse_args()
+ parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--cgt',required=True,type=Path);parser.add_argument('--aibio',required=True,type=Path);parser.add_argument('--source-commit',default='');args=parser.parse_args()
+ previous_provenance_path=P/'src/data/evidence-provenance.json';previous_provenance=json.loads(previous_provenance_path.read_text()) if previous_provenance_path.exists() else {}
  master={'cgt':json.loads(args.cgt.read_text()),'ai':json.loads(args.aibio.read_text())};lookup={k:{r['id']:r for r in rows} for k,rows in master.items()}
  path=P/'src/data/evidence.json';records=json.loads(path.read_text());before=digest(path);changed=[];mapping_before={r['collection']+':'+r['id']:r['nodeIds'] for r in records}
  additions=[];new_mappings=json.loads((P/'src/data/evidence-new-mappings.json').read_text()) if (P/'src/data/evidence-new-mappings.json').exists() else {};valid_nodes={n['id'] for n in json.loads((P/'src/data/nodes.json').read_text())}
@@ -22,13 +23,31 @@ def main():
   if key=='cgt':
    r.update(title=src['name'],summary=src['summary'],input=src['input'],output=src['output'],stage=src['stage'],stageNote=src['stageNote'],diseases=src['diseases'],modality=src['modality'],sources=src['sources'],pros=src['pros'],cons=src['cons'])
   else:
-   r.update(title=src['shortTitle'],fullTitle=src['title'],summary=src['summary'],input=src['input'],output=src['output'],stage=src['evidence'],stageNote=src['venue']+' '+str(src['year']),diseases=src.get('tasks',[]),sources=[{'title':src['title'],'url':src['url'],'kind':'preprint' if src['evidence']=='preprint' else 'paper'}],pros=src['pros'],cons=src['cons'])
+   r.update(title=src['shortTitle'],fullTitle=src['title'],summary=src['summary'],input=src['input'],output=src['output'],stage=src['evidence'],stageNote=src['venue']+' '+str(src['year']),diseases=src.get('tasks',[]),sources=[{'title':src['title'],'url':src['url'],'kind':{'preprint':'preprint','resource':'resource','conference':'conference'}.get(src['evidence'],'paper')}],pros=src['pros'],cons=src['cons'])
    if src.get('sourceUrl') and src['sourceUrl']!=src['url']:r['sources'].append({'title':'Metadata / primary source','url':src['sourceUrl'],'kind':'metadata'})
   if prior!=canonical(r):changed.append(key+':'+id)
  assert mapping_before=={r['collection']+':'+r['id']:r['nodeIds'] for r in records if r['collection']+':'+r['id'] in mapping_before},'Curated mappings must not change during sync'
  path.write_text(json.dumps(records,ensure_ascii=False,indent=2))
  existing={key:{r['id'] for r in records if r['collection']==key} for key in master};new={key:sorted(set(lookup[key])-existing[key]) for key in master}
- provenance={'syncedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'siteReportedResearchCutoff':'2026-12-02','sourceFiles':{'cgt':{'file':'cgt-atlas/therapies.json','sha256':digest(args.cgt),'recordCount':len(master['cgt'])},'aibio':{'file':'ai-bio-atlas/data.json','sha256':digest(args.aibio),'recordCount':len(master['ai'])}},'outputBeforeSHA256':before,'outputSHA256':digest(path),'mirroredRecords':len(records),'changedRecords':changed,'explicitlyMappedAdditions':additions,'newPrimaryRecordsAwaitingMapping':new,'preservedMappingSHA256':hashlib.sha256(canonical(mapping_before)).hexdigest(),'mappingSHA256':hashlib.sha256(canonical({r['collection']+':'+r['id']:r['nodeIds'] for r in records})).hexdigest(),'scope':'Mirrors factual fields from primary atlases. Preserves nodeIds, reviewed 97-node prose and 38 original depth-group editorial text. Does not represent independent medical review.'}
+ provenance={'sourceCommit':args.source_commit,'syncedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'siteReportedResearchCutoff':'2026-12-02','sourceFiles':{'cgt':{'file':'cgt-atlas/therapies.json','sha256':digest(args.cgt),'recordCount':len(master['cgt'])},'aibio':{'file':'ai-bio-atlas/data.json','sha256':digest(args.aibio),'recordCount':len(master['ai'])}},'outputBeforeSHA256':before,'outputSHA256':digest(path),'mirroredRecords':len(records),'changedRecords':changed,'explicitlyMappedAdditions':additions,'newPrimaryRecordsAwaitingMapping':new,'preservedMappingSHA256':hashlib.sha256(canonical(mapping_before)).hexdigest(),'mappingSHA256':hashlib.sha256(canonical({r['collection']+':'+r['id']:r['nodeIds'] for r in records})).hexdigest(),'scope':'Mirrors factual fields from primary atlases. Preserves nodeIds, existing reviewed node prose and original depth-group editorial text. Does not represent independent medical review.'}
+ history=list(previous_provenance.get('priorPublishedInputSyncs',[]))
+ if previous_provenance.get('sourceCommit') and previous_provenance.get('sourceCommit')!=args.source_commit:
+  history.append({k:previous_provenance[k] for k in ['sourceCommit','syncedAt','sourceFiles','outputSHA256','mirroredRecords','preservedMappingSHA256','mappingSHA256'] if k in previous_provenance})
+ if history:provenance['priorPublishedInputSyncs']=history
+ # Refresh only exact-ID linked study citation metadata; leave scientific node prose untouched.
+ nodes_path=P/'src/data/nodes.json';nodes=json.loads(nodes_path.read_text());citation_changes=[]
+ for node in nodes:
+  for ref in node['references']:
+   sid=ref.get('id','').removeprefix('linked-')
+   if not ref.get('id','').startswith('linked-') or sid not in lookup['ai']:continue
+   src=lookup['ai'][sid];prior=dict(ref)
+   ref.update(title=src['title'],url=src['url'],year=src['year'],doi=src.get('doi',''),identifier=sid,verifiedMetadata=True)
+   if ref!=prior:citation_changes.append({'nodeId':node['id'],'referenceId':ref['id'],'changedFields':[k for k in ref if ref[k]!=prior.get(k)]})
+ nodes_path.write_text(json.dumps(nodes,ensure_ascii=False,indent=2))
+ curated=P/'src/data/curation-references.json';refs=json.loads(curated.read_text())
+ for node in nodes:
+  if node['id'] in refs:refs[node['id']]=node['references']
+ curated.write_text(json.dumps(refs,ensure_ascii=False,indent=2));provenance['linkedCitationMetadataUpdates']=citation_changes
  (P/'src/data/evidence-provenance.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2))
  print(json.dumps({'mirrored':len(records),'changed':len(changed),'added':len(additions),'newUnmapped':{k:len(v) for k,v in new.items()},'sourceSHA256':{k:v['sha256'] for k,v in provenance['sourceFiles'].items()},'mappingPreserved':True},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

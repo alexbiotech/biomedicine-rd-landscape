@@ -13,7 +13,7 @@
           "title": "Cilta-cel or Standard Care in Lenalidomide-Refractory Multiple Myeloma.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37272512/",
           "year": 2023,
-          "date": "2023-06-05",
+          "date": "2023",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "37272512",
@@ -52,8 +52,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2023-06-05",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "cell-car-t-example-7": [
@@ -68,7 +68,7 @@
           "title": "Intravenous and intracranial GD2-CAR T cells for H3K27M+ diffuse midline gliomas.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39537919/",
           "year": 2025,
-          "date": "2024-11-13",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "39537919",
@@ -98,8 +98,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2024-11-13",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "cell-car-t-example-11": [
@@ -153,7 +153,7 @@
             "title": "Safety and efficacy of allogeneic CD19-directed CAR-T therapy CTX110 in relapsed/refractory B-cell non-Hodgkin lymphoma.",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42085626/",
             "year": 2026,
-            "date": "2026-09-01",
+            "date": "2026",
             "type": "原始论文",
             "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
             "identifier": "42085626",
@@ -183,7 +183,7 @@
           "title": "CAR-macrophage therapy for HER2-overexpressing advanced solid tumors: a phase 1 trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39920391/",
           "year": 2025,
-          "date": "2025-02-07",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "39920391",
@@ -191,7 +191,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-paper-10-1038-s41591-025-03495-z",
+            "title": "CT-0508：HER2阳性实体瘤CAR巨噬细胞研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-paper-10-1038-s41591-025-03495-z",
+            "stage": "clinical",
+            "stageNote": "2025-02-07原始论文中的已发表人体研究；未据此推定2026年全部后续试验状态或上市许可。"
+          }
+        ],
         "scope": "2025年Ⅰ期论文研究CT-0508巨噬细胞；不能把结果转用于CT-0525单核细胞。属于CAR髓系细胞，不是CAR-T。",
         "originalName": "CT-0508 / CT-0525",
         "originalExampleId": "cell-car-t-example-12",
@@ -200,8 +208,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2025-02-07",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "cell-car-t-example-12-part-2",
@@ -255,7 +263,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct07439796",
+            "title": "ORN252：健康参与者一期研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct07439796",
+            "stage": "clinical",
+            "stageNote": "仅按NCT07439796：Phase 1，招募中（登记更新2026-04-16）。这不是项目全球最高阶段或全部地区状态。"
+          }
+        ],
         "scope": "所列登记纳入健康志愿者；自身免疫病方向是开发背景，不能写成此试验已研究的患者人群。",
         "originalExampleId": "cell-in-vivo-car-example-8",
         "curation": {
@@ -311,7 +327,7 @@
           "title": "CAR T cells produced in vivo to treat cardiac injury.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34990237/",
           "year": 2022,
-          "date": "2022-01-06",
+          "date": "2022",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "34990237",
@@ -319,7 +335,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-paper-10-1126-science-abm0594",
+            "title": "体内暂时性CAR-T：小鼠心脏纤维化研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-paper-10-1126-science-abm0594",
+            "stage": "preclinical",
+            "stageNote": "2022-01-06原始论文中的临床前模型证据；未据此判定后续产品当前全球阶段。"
+          }
+        ],
         "scope": "临床前小鼠研究，不是人体适应证；与2026年肝脏模型分开解读。",
         "originalName": "CD5-tLNP FAP CAR-T",
         "originalExampleId": "cell-in-vivo-car-example-12",
@@ -328,8 +352,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2022-01-06",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2022",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "cell-in-vivo-car-example-12-part-2",
@@ -342,7 +366,7 @@
           "title": "Anti-FAP CAR T cells produced in vivo reduce fibrosis and restore liver homeostasis in metabolic dysfunction-associated steatohepatitis.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41564158/",
           "year": 2026,
-          "date": "2026-01-21",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "41564158",
@@ -359,8 +383,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2026-01-21",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "cell-stem-ipsc-example-7": [
@@ -375,7 +399,7 @@
           "title": "Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40757665/",
           "year": 2025,
-          "date": "2025-08-04",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "40757665",
@@ -414,7 +438,7 @@
             "title": "Long-Term Survival of Hypoimmune Allogeneic Islets without Immunosuppression.",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42430558/",
             "year": 2026,
-            "date": "2026-07-10",
+            "date": "2026",
             "type": "原始论文",
             "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
             "identifier": "42430558",
@@ -428,8 +452,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2025-08-04",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "cell-stem-ipsc-example-12": [
@@ -686,7 +710,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct06237881",
+            "title": "KSQ-001EX：实体瘤TIL研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct06237881",
+            "stage": "clinical",
+            "stageNote": "仅按NCT06237881：Phase 1/Phase 2，进行中但不招募（登记更新2026-08-10）。这不是项目全球最高阶段或全部地区状态。"
+          }
+        ],
         "scope": "Ⅰ/Ⅱ期研究；产品与纳入范围不同于IOV-4001，不能合并结果。",
         "originalName": "IOV-4001 & KSQ-001EX",
         "originalExampleId": "cell-tcr-star-til-example-9",
@@ -711,7 +743,7 @@
           "title": "Sensitive CAR T cells redefine targetable CD70 expression in solid tumors.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41747043/",
           "year": 2026,
-          "date": "2026-02-26",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "41747043",
@@ -727,8 +759,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2026-02-26",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "cell-tcr-star-til-example-13": [
@@ -751,7 +783,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct05050006",
+            "title": "ITIL-168：已停止的黑色素瘤研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct05050006",
+            "stage": "historical",
+            "stageNote": "仅按NCT05050006：Phase 2，已终止（登记更新2024-04-16）。这不是项目全球最高阶段或全部地区状态。 登记停止/暂停原因：Business Decision。"
+          }
+        ],
         "scope": "Ⅱ期登记，2024-04-16版本列为提前终止；与DELTA-2不同试验。",
         "originalName": "ITIL-168 (DELTA-1 / DELTA-2)",
         "originalExampleId": "cell-tcr-star-til-example-13",
@@ -895,7 +935,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct06566261",
+            "title": "ABA-101：进展型多发性硬化Treg研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct06566261",
+            "stage": "clinical",
+            "stageNote": "最后直接核对的NCT06566261登记：I期，进行中但不招募，更新2025-07-03。旧登记不证明截至2026-12-02仍实际运行；当前随访或正式终止状态未另确认。"
+          }
+        ],
         "scope": "已读取正式登记：进展型多发性硬化Ⅰ期研究，2025-07-03版本为进行中但未招募；登记不证明临床获益或特定抗原疗效。",
         "originalExampleId": "cell-treg-tolerogenic-example-7",
         "curation": {
@@ -1014,7 +1062,7 @@
           "title": "Safety and tolerability of KAN-101, a liver-targeted immune tolerance therapy, in patients with coeliac disease (ACeD): a phase 1 trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37329900/",
           "year": 2023,
-          "date": "2023-06-14",
+          "date": "2023",
           "type": "原始论文",
           "scope": "已核对原始题录和摘要；解释限于所列研究对象与结果范围。",
           "identifier": "37329900",
@@ -1044,8 +1092,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "核对本条治疗类型、研究对象和来源对应关系；不等于完整医学审查。"
         },
-        "sourceDate": "2023-06-14",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "na-aso-example-7": [
@@ -1261,7 +1309,7 @@
           "title": "Safety and efficacy of delpacibart zotadirsen in Duchenne muscular dystrophy mutations amenable to exon 44 skipping in the USA (EXPLORE44): a randomised, placebo-controlled, double-blind, phase 1/2 trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
           "year": 2026,
-          "date": "2026-11-01",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "42874619",
@@ -1278,8 +1326,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2026-11-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "na-aso-example-11-part-2",
@@ -1325,7 +1373,7 @@
           "title": "Inotersen Treatment for Patients with Hereditary Transthyretin Amyloidosis.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29972757/",
           "year": 2018,
-          "date": "2018-07-01",
+          "date": "2018",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "29972757",
@@ -1342,8 +1390,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2018-07-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2018",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "na-aso-example-14-part-2",
@@ -1356,7 +1404,7 @@
           "title": "Volanesorsen and Triglyceride Levels in Familial Chylomicronemia Syndrome.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31390500/",
           "year": 2019,
-          "date": "2019-08-01",
+          "date": "2019",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "31390500",
@@ -1373,8 +1421,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2019-08-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2019",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "na-aso-example-15": [
@@ -1389,7 +1437,7 @@
           "title": "Molecular impact of antisense oligonucleotide therapy in C9orf72-associated ALS.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40865525/",
           "year": 2025,
-          "date": "2025-08-26",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "40865525",
@@ -1406,8 +1454,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2025-08-26",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "na-aso-example-15-part-2",
@@ -1453,7 +1501,7 @@
           "title": "Personalized RNA neoantigen vaccines stimulate T cells in pancreatic cancer.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37165196/",
           "year": 2023,
-          "date": "2023-05-10",
+          "date": "2023",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "37165196",
@@ -1470,8 +1518,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2023-05-10",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "na-mrna-circrna-example-7-part-2",
@@ -1589,7 +1637,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct06623279",
+            "title": "HG202：新生血管性黄斑变性研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct06623279",
+            "stage": "clinical",
+            "stageNote": "仅按NCT06623279：Phase 1，尚未招募（登记更新2024-10-02）。这不是项目全球最高阶段或全部地区状态。"
+          }
+        ],
         "scope": "仅概括所列研究的人群与目标；登记或早期信号不等于临床获益，也不代表完整现行标签。",
         "originalExampleId": "na-rna-editing-example-10",
         "originalName": "HG202 / HG204",
@@ -1645,7 +1701,7 @@
           "title": "RNA editing with CRISPR-Cas13.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29070703/",
           "year": 2017,
-          "date": "2017-10-25",
+          "date": "2017",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "29070703",
@@ -1662,8 +1718,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2017-10-25",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2017",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "na-rna-editing-example-11-part-2",
@@ -1676,7 +1732,7 @@
           "title": "A cytosine deaminase for programmable single-base RNA editing.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31296651/",
           "year": 2019,
-          "date": "2019-07-11",
+          "date": "2019",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "31296651",
@@ -1693,8 +1749,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2019-07-11",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2019",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "na-sirna-example-11": [
@@ -1740,7 +1796,7 @@
           "title": "Lepodisiran - A Long-Duration Small Interfering RNA Targeting Lipoprotein(a).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40162643/",
           "year": 2025,
-          "date": "2025-03-30",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "40162643",
@@ -1757,8 +1813,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2025-03-30",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-mab-example-7": [
@@ -1773,7 +1829,7 @@
           "title": "Clesrovimab for Prevention of RSV Disease in Healthy Infants.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40961446/",
           "year": 2025,
-          "date": "2025-09-17",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "40961446",
@@ -1790,8 +1846,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2025-09-17",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-mab-example-7-part-2",
@@ -1804,7 +1860,7 @@
           "title": "Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/35235726/",
           "year": 2022,
-          "date": "2022-03-01",
+          "date": "2022",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "35235726",
@@ -1821,8 +1877,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2022-03-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2022",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-mab-example-10": [
@@ -1837,7 +1893,7 @@
           "title": "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3): a phase 3, randomised, double-blind, placebo-controlled study.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39862879/",
           "year": 2025,
-          "date": "2025-02-01",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "39862879",
@@ -1854,8 +1910,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2025-02-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-mab-example-10-part-2",
@@ -1868,7 +1924,7 @@
           "title": "Safety, tolerability, and efficacy of subcutaneous efgartigimod in patients with chronic inflammatory demyelinating polyradiculoneuropathy (ADHERE): a multicentre, randomised-withdrawal, double-blind, placebo-controlled, phase 2 trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39304241/",
           "year": 2024,
-          "date": "2024-10-01",
+          "date": "2024",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "39304241",
@@ -1885,8 +1941,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2024-10-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-mab-example-11": [
@@ -1901,7 +1957,7 @@
           "title": "Phase 2 Trial of Anti-TL1A Monoclonal Antibody Tulisokibart for Ulcerative Colitis.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39321363/",
           "year": 2024,
-          "date": "2024-09-01",
+          "date": "2024",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "39321363",
@@ -1918,8 +1974,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2024-09-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-mab-example-11-part-2",
@@ -1932,7 +1988,7 @@
           "title": "Efficacy and safety of duvakitug in patients with ulcerative colitis (RELIEVE UCCD): a phase 2b, randomised, placebo-controlled trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42462750/",
           "year": 2026,
-          "date": "2026-07-16",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "42462750",
@@ -1949,8 +2005,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2026-07-16",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-mab-example-11-part-3",
@@ -1963,7 +2019,7 @@
           "title": "Efficacy and safety of duvakitug in patients with Crohn's disease (RELIEVE UCCD): a phase 2b, randomised, placebo-controlled trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42462749/",
           "year": 2026,
-          "date": "2026-07-16",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "42462749",
@@ -1980,8 +2036,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2026-07-16",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-bispecific-tce-example-15": [
@@ -1996,7 +2052,7 @@
           "title": "A multicenter phase 1 study of solitomab (MT110, AMG 110), a bispecific EpCAM/CD3 T-cell engager (BiTE®) antibody construct, in patients with refractory solid tumors.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30221040/",
           "year": 2018,
-          "date": "2018-04-18",
+          "date": "2018",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "30221040",
@@ -2013,8 +2069,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2018-04-18",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2018",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-bispecific-tce-example-15-part-2",
@@ -2027,7 +2083,7 @@
           "title": "CEA-CD3 bispecific antibody cibisatamab with or without atezolizumab in patients with CEA-positive solid tumours: results of two multi-institutional Phase 1 trials.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38750034/",
           "year": 2024,
-          "date": "2024-05-15",
+          "date": "2024",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "38750034",
@@ -2044,8 +2100,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2024-05-15",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-radiopharmaceutical-example-1": [
@@ -2060,7 +2116,7 @@
           "title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34161051/",
           "year": 2021,
-          "date": "2021-06-23",
+          "date": "2021",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "34161051",
@@ -2077,8 +2133,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2021-06-23",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2021",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-radiopharmaceutical-example-12": [
@@ -2157,7 +2213,7 @@
           "title": "Rezpegaldesleukin treatment of moderate-to-severe atopic dermatitis (REZOLVE-AD): final results from the 16-week induction period of an international, double-blind, placebo-controlled, randomised phase 2b study.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42628554/",
           "year": 2026,
-          "date": "2026-08-22",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "42628554",
@@ -2174,8 +2230,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2026-08-22",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "prot-recombinant-cytokine-example-8-part-2",
@@ -2252,7 +2308,7 @@
           "title": "Safety and efficacy of delpacibart zotadirsen in Duchenne muscular dystrophy mutations amenable to exon 44 skipping in the USA (EXPLORE44): a randomised, placebo-controlled, double-blind, phase 1/2 trial.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42874619/",
           "year": 2026,
-          "date": "2026-11-01",
+          "date": "2026",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "42874619",
@@ -2269,8 +2325,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2026-11-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "prot-xdc-adc-example-14": [
@@ -2349,7 +2405,7 @@
           "title": "Phase IIb multicenter trial of vorinostat in patients with persistent, progressive, or treatment refractory cutaneous T-cell lymphoma.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/17577020/",
           "year": 2007,
-          "date": "2007-06-18",
+          "date": "2007",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "17577020",
@@ -2366,8 +2422,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2007-06-18",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2007",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "sm-epigenetic-example-3-part-2",
@@ -2380,7 +2436,7 @@
           "title": "Belinostat in Patients With Relapsed or Refractory Peripheral T-Cell Lymphoma: Results of the Pivotal Phase II BELIEF (CLN-19) Study.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/26101246/",
           "year": 2015,
-          "date": "2015-06-22",
+          "date": "2015",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "26101246",
@@ -2397,8 +2453,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2015-06-22",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2015",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "sm-epigenetic-example-8": [
@@ -2413,7 +2469,7 @@
           "title": "Ivosidenib and Azacitidine in IDH1-Mutated Acute Myeloid Leukemia.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/35443108/",
           "year": 2022,
-          "date": "2022-04-01",
+          "date": "2022",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "35443108",
@@ -2430,8 +2486,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2022-04-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2022",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "sm-epigenetic-example-8-part-2",
@@ -2444,7 +2500,7 @@
           "title": "Olutasidenib (FT-2102) induces durable complete remissions in patients with relapsed or refractory IDH1-mutated AML.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36724515/",
           "year": 2023,
-          "date": "2023-07-01",
+          "date": "2023",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "36724515",
@@ -2461,8 +2517,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2023-07-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "sm-epigenetic-example-13": [
@@ -2477,7 +2533,7 @@
           "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39293516/",
           "year": 2024,
-          "date": "2024-09-16",
+          "date": "2024",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "39293516",
@@ -2494,8 +2550,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2024-09-16",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "sm-epigenetic-example-13-part-2",
@@ -2572,7 +2628,7 @@
           "title": "A Phase I Study of FHD-286, a Dual BRG1/BRM (SMARCA4/SMARCA2) Inhibitor, in Patients with Advanced Myeloid Malignancies.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40238563/",
           "year": 2025,
-          "date": "2025-06-01",
+          "date": "2025",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "40238563",
@@ -2589,8 +2645,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2025-06-01",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
       }
     ],
     "sm-targeted-inhibitor-example-14": [
@@ -2605,7 +2661,7 @@
           "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39293516/",
           "year": 2024,
-          "date": "2024-09-16",
+          "date": "2024",
           "type": "原始论文",
           "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
           "identifier": "39293516",
@@ -2622,8 +2678,8 @@
           "verifiedAt": "2026-12-03",
           "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
         },
-        "sourceDate": "2024-09-16",
-        "sourceDateKind": "论文发表"
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
       },
       {
         "id": "sm-targeted-inhibitor-example-14-part-2",
@@ -2655,6 +2711,2076 @@
         },
         "sourceDate": "2026-06-03",
         "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-epigenetic-editing-example-4": [
+      {
+        "id": "na-epigenetic-editing-example-4",
+        "name": "PCSK9表观调控：Tremblay等（2025）",
+        "target": "PCSK9表达的表观调控",
+        "researchContext": "小鼠和非人灵长类动物的脂质代谢研究",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-pmid-39930141",
+          "title": "A potent epigenetic editor targeting human PCSK9 for durable reduction of low-density lipoprotein cholesterol levels.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39930141/",
+          "year": 2025,
+          "date": "2025",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "39930141",
+          "doi": "10.1038/s41591-025-03508-x",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-paper-10-1038-s41591-025-03508-x",
+            "title": "PCSK9表观遗传沉默：动物降脂研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-paper-10-1038-s41591-025-03508-x",
+            "stage": "preclinical",
+            "stageNote": "2025-02-10原始论文中的临床前模型证据；未据此判定后续产品当前全球阶段。"
+          }
+        ],
+        "scope": "所引结果来自动物研究；不能直接视为高胆固醇血症患者的临床获益。",
+        "originalExampleId": "na-epigenetic-editing-example-4",
+        "originalName": "nChroma PCSK9 表观沉默剂 / EvoETR",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "na-epigenetic-editing-example-4-part-2",
+        "name": "EvoETR：Cappelluti等（2024）",
+        "target": "Pcsk9表达的表观调控",
+        "researchContext": "小鼠中的持续基因表达调控研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-38418872",
+          "title": "Durable and efficient gene silencing in vivo by hit-and-run epigenome editing.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38418872/",
+          "year": 2024,
+          "date": "2024",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "38418872",
+          "doi": "10.1038/s41586-024-07087-8",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立研究方法与论文；持续分子效应不等于永久治愈或人体疗效。",
+        "originalExampleId": "na-epigenetic-editing-example-4",
+        "originalName": "nChroma PCSK9 表观沉默剂 / EvoETR",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "phys-neuromod-bci-example-3": [
+      {
+        "id": "phys-neuromod-bci-example-3",
+        "name": "Evoke闭环脊髓刺激系统",
+        "target": "疼痛相关脊髓神经活动",
+        "researchContext": "慢性顽固性躯干或肢体疼痛，包括所列背部手术失败相关疼痛及顽固性腰腿痛",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-fda-p190002",
+          "title": "FDA PMA: Saluda Medical Evoke SCS System",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190002",
+          "year": 2022,
+          "date": "2022-02-28",
+          "type": "监管来源",
+          "scope": "实际读取对应监管记录；仅限所列产品和决定范围。",
+          "identifier": "P190002",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所列为原始PMA的用途范围，后续标签变更需另核；不据此支持Inceptiv。",
+        "originalExampleId": "phys-neuromod-bci-example-3",
+        "originalName": "Evoke & Inceptiv Closed-Loop SCS (闭环脊髓电刺激系统)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022-02-28",
+        "sourceDateKind": "监管决定"
+      },
+      {
+        "id": "phys-neuromod-bci-example-3-part-2",
+        "name": "Inceptiv脊髓刺激系统",
+        "target": "脊髓电刺激与神经反应反馈",
+        "researchContext": "疼痛管理器械；FDA 2024年PMA补充批准中的新刺激器与闭环功能",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-fda-p840001s512",
+          "title": "FDA PMA supplement: Pain Rechargeable Spinal Cord Stimulation System",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P840001S512",
+          "year": 2024,
+          "date": "2024-04-24",
+          "type": "监管来源",
+          "scope": "实际读取对应监管记录；仅限所列产品和决定范围。",
+          "identifier": "P840001S512",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "补充批准与Evoke的原始PMA分别引证；本记录不是两产品疗效优劣的比较。",
+        "originalExampleId": "phys-neuromod-bci-example-3",
+        "originalName": "Evoke & Inceptiv Closed-Loop SCS (闭环脊髓电刺激系统)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-04-24",
+        "sourceDateKind": "监管决定"
+      }
+    ],
+    "phys-neuromod-bci-example-5": [
+      {
+        "id": "phys-neuromod-bci-example-5",
+        "name": "ONWARD ARC-EX",
+        "target": "脊髓相关运动与感觉回路",
+        "researchContext": "18–75岁、C2–C8不完全性脊髓损伤所致慢性非进展性神经功能缺损；在诊所结合功能任务训练改善手部感觉和力量",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-fda-den240014",
+          "title": "FDA De Novo: ARC-EX System",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf",
+          "year": 2024,
+          "date": "2024-12-19",
+          "type": "监管来源",
+          "scope": "实际读取对应监管记录；仅限所列产品和决定范围。",
+          "identifier": "DEN240014",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与SAINT的抑郁症用途不同；所列为该器械的De Novo决定与审查范围。",
+        "originalExampleId": "phys-neuromod-bci-example-5",
+        "originalName": "ONWARD ARC-EX & Magnus SAINT (无创脊髓与精准加速磁刺激系统)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-12-19",
+        "sourceDateKind": "监管决定"
+      },
+      {
+        "id": "phys-neuromod-bci-example-5-part-2",
+        "name": "Magnus SAINT",
+        "target": "前额叶相关神经活动",
+        "researchContext": "本次发作中既往抗抑郁药未取得满意改善的成人重度抑郁障碍",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-fda-k220177",
+          "title": "FDA 510(k): Magnus Neuromodulation System with SAINT Technology",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K220177.pdf",
+          "year": 2022,
+          "date": "2022-09-01",
+          "type": "监管来源",
+          "scope": "实际读取对应监管记录；仅限所列产品和决定范围。",
+          "identifier": "K220177",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "FDA 510(k)许可针对所列用途；不借用ARC-EX的脊髓损伤批准记录。",
+        "originalExampleId": "phys-neuromod-bci-example-5",
+        "originalName": "ONWARD ARC-EX & Magnus SAINT (无创脊髓与精准加速磁刺激系统)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022-09-01",
+        "sourceDateKind": "监管决定"
+      }
+    ],
+    "phys-neuromod-bci-example-8": [
+      {
+        "id": "phys-neuromod-bci-example-8",
+        "name": "Synchron运动神经假体：COMMAND",
+        "target": "运动相关神经信号与数字设备控制",
+        "researchContext": "严重四肢无力或瘫痪人群的早期可行性研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05035823",
+          "title": "COMMAND Early Feasibility Study: Implantable BCI to Control a Digital Device for People With Paralysis",
+          "url": "https://clinicaltrials.gov/study/NCT05035823",
+          "year": 2026,
+          "date": "2026-09-08",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05035823",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅概括登记的人群与数字设备控制目标；不借此证明语音合成或另一BCI产品的临床效果。",
+        "originalExampleId": "phys-neuromod-bci-example-8",
+        "originalName": "Synchron Stentrode & Paradromics Connexus (血管介入与高通量皮层内 BCI)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-09-08",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "phys-neuromod-bci-example-8-part-2",
+        "name": "Paradromics Connexus：Connect-One",
+        "target": "与沟通功能相关的神经信号",
+        "researchContext": "22–75岁、轮椅依赖且严重上肢功能受损，同时有失构音或重度构音障碍的人群；早期可行性研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07357428",
+          "title": "Connect-One: Early Feasibility Study of Connexus® Brain-Computer Interface (BCI)",
+          "url": "https://clinicaltrials.gov/study/NCT07357428",
+          "year": 2026,
+          "date": "2026-04-14",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07357428",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立器械与登记；研究目标不代表已证明的沟通获益，正式phase字段为不适用。",
+        "originalExampleId": "phys-neuromod-bci-example-8",
+        "originalName": "Synchron Stentrode & Paradromics Connexus (血管介入与高通量皮层内 BCI)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-04-14",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "phys-pdt-sdt-ttfields-example-7": [
+      {
+        "id": "phys-pdt-sdt-ttfields-example-7",
+        "name": "Porfimer sodium（Photofrin）",
+        "target": "光敏药物相关局部组织作用",
+        "researchContext": "标签限定的梗阻性食管癌或支气管内NSCLC情景，以及不行食管切除的Barrett食管高级别异型增生",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-label-photofrin",
+          "title": "FDA structured label: PHOTOFRIN",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22PHOTOFRIN%22&limit=1",
+          "year": 2026,
+          "date": "2026-04-28",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证；版本日期不等于首次批准日期。",
+          "identifier": "NDA020451",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "按所列美国标签的人群和限制解读；不把Visudyne的眼科用途混入。",
+        "originalExampleId": "phys-pdt-sdt-ttfields-example-7",
+        "originalName": "Porfimer sodium (Photofrin) / Verteporfin (Visudyne)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-04-28",
+        "sourceDateKind": "标签版本"
+      },
+      {
+        "id": "phys-pdt-sdt-ttfields-example-7-part-2",
+        "name": "Verteporfin（Visudyne）",
+        "target": "脉络膜新生血管相关光动力作用",
+        "researchContext": "AMD、病理性近视或推定眼组织胞浆菌病导致的以经典型为主的中心凹下脉络膜新生血管",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-label-visudyne",
+          "title": "FDA structured label: VISUDYNE",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22VISUDYNE%22&limit=1",
+          "year": 2023,
+          "date": "2023-02-24",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证；版本日期不等于首次批准日期。",
+          "identifier": "NDA021119",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所列美国标签不包含中心性浆液性脉络膜视网膜病变；适应证外研究应单独引证。",
+        "originalExampleId": "phys-pdt-sdt-ttfields-example-7",
+        "originalName": "Porfimer sodium (Photofrin) / Verteporfin (Visudyne)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023-02-24",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "phys-pdt-sdt-ttfields-example-8": [
+      {
+        "id": "phys-pdt-sdt-ttfields-example-8",
+        "name": "Alpheus LIDU声动力研究",
+        "target": "声敏剂与超声相关肿瘤治疗研究",
+        "researchContext": "完成放化疗后的新诊断胶质母细胞瘤；与标准辅助治疗比较的Ⅱ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07225621",
+          "title": "Adjuvant Temozolomide ± 5-Aminolevulinic Acid + Low Intensity Diffuse Ultrasound Sonodynamic Therapy System for Newly Diagnosed Glioblastoma",
+          "url": "https://clinicaltrials.gov/study/NCT07225621",
+          "year": 2026,
+          "date": "2026-07-17",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07225621",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "此登记针对新诊断GBM；不共用SONALA-001研究的人群、器械或结果。",
+        "originalExampleId": "phys-pdt-sdt-ttfields-example-8",
+        "originalName": "Alpheus CV-01 (LIDU 全半球弥散超声 + 口服 5-ALA SDT) & SONALA-001",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-17",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "phys-pdt-sdt-ttfields-example-8-part-2",
+        "name": "SONALA-001与Exablate：复发GBM研究",
+        "target": "声敏剂与超声相关肿瘤治疗研究",
+        "researchContext": "进展或复发胶质母细胞瘤的Ⅰ/Ⅱ期登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct05370508",
+          "title": "A Study of Sonodynamic Therapy Using SONALA-001 and Exablate 4000 Type 2.0 in Subjects With Recurrent GBM",
+          "url": "https://clinicaltrials.gov/study/NCT05370508",
+          "year": 2024,
+          "date": "2024-07-26",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05370508",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所读2024-07-26登记列为因资金困难提前终止，记录称并非安全问题所致；该状态仅限此项试验。",
+        "originalExampleId": "phys-pdt-sdt-ttfields-example-8",
+        "originalName": "Alpheus CV-01 (LIDU 全半球弥散超声 + 口服 5-ALA SDT) & SONALA-001",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-07-26",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "sm-cytotoxic-example-1": [
+      {
+        "id": "sm-cytotoxic-example-1",
+        "name": "Cisplatin：播散性生殖细胞瘤研究",
+        "target": "DNA相关铂类细胞毒作用",
+        "researchContext": "男性播散性生殖细胞瘤；两种含顺铂联合方案的1987年随机比较",
+        "sourceYear": 1987,
+        "source": {
+          "id": "reviewed-pmid-2437455",
+          "title": "Treatment of disseminated germ-cell tumors with cisplatin, bleomycin, and either vinblastine or etoposide.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2437455/",
+          "year": 1987,
+          "date": "1987",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "2437455",
+          "doi": "10.1056/nejm198706043162302",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所引研究不包含Carboplatin，也不证明所有实体瘤含铂方案的效果。",
+        "originalExampleId": "sm-cytotoxic-example-1",
+        "originalName": "Cisplatin / Carboplatin",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "1987",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "sm-cytotoxic-example-1-part-2",
+        "name": "Carboplatin",
+        "target": "DNA相关铂类细胞毒作用",
+        "researchContext": "所读美国标签中的晚期卵巢癌初治联合治疗，及既往化疗后复发卵巢癌的姑息治疗",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-label-carboplatin",
+          "title": "FDA structured label: CARBOPLATIN",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22CARBOPLATIN%22&limit=1",
+          "year": 2024,
+          "date": "2024-01-07",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证；版本日期不等于首次批准日期。",
+          "identifier": "ANDA077861",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "本标签对应具体制剂；不能由顺铂生殖细胞瘤试验推导本产品的全部临床用途。",
+        "originalExampleId": "sm-cytotoxic-example-1",
+        "originalName": "Cisplatin / Carboplatin",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-01-07",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "sm-cytotoxic-example-2": [
+      {
+        "id": "sm-cytotoxic-example-2",
+        "name": "Paclitaxel与nab-Paclitaxel：乳腺癌比较研究",
+        "target": "微管相关细胞毒作用",
+        "researchContext": "转移性乳腺癌的Ⅲ期随机试验；比较两种紫杉醇制剂",
+        "sourceYear": 2005,
+        "source": {
+          "id": "reviewed-pmid-16172456",
+          "title": "Phase III trial of nanoparticle albumin-bound paclitaxel compared with polyethylated castor oil-based paclitaxel in women with breast cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16172456/",
+          "year": 2005,
+          "date": "2005",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "16172456",
+          "doi": "10.1200/jco.2005.04.937",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "保留为真实头对头比较，不把两种制剂当同一干预；这篇论文不能支持其他癌种的结果。",
+        "originalExampleId": "sm-cytotoxic-example-2",
+        "originalName": "Paclitaxel / nab-Paclitaxel (Abraxane)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2005",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "sm-cytotoxic-example-3": [
+      {
+        "id": "sm-cytotoxic-example-3",
+        "name": "Irinotecan：结直肠癌研究",
+        "target": "拓扑异构酶Ⅰ相关细胞毒作用",
+        "researchContext": "转移性结直肠癌一线联合治疗的2000年随机比较",
+        "sourceYear": 2000,
+        "source": {
+          "id": "reviewed-pmid-11006366",
+          "title": "Irinotecan plus fluorouracil and leucovorin for metastatic colorectal cancer. Irinotecan Study Group.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11006366/",
+          "year": 2000,
+          "date": "2000",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "11006366",
+          "doi": "10.1056/nejm200009283431302",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原论文评价特定联合治疗；不把脂质体制剂的胰腺癌结果套用到普通制剂。",
+        "originalExampleId": "sm-cytotoxic-example-3",
+        "originalName": "Irinotecan / Liposomal Irinotecan (Onivyde)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2000",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "sm-cytotoxic-example-3-part-2",
+        "name": "Liposomal irinotecan：NAPOLI 3",
+        "target": "拓扑异构酶Ⅰ相关细胞毒作用",
+        "researchContext": "未接受转移期治疗的转移性胰腺导管腺癌；NALIRIFOX联合方案的Ⅲ期比较",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37708904",
+          "title": "NALIRIFOX versus nab-paclitaxel and gemcitabine in treatment-naive patients with metastatic pancreatic ductal adenocarcinoma (NAPOLI 3): a randomised, open-label, phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/",
+          "year": 2023,
+          "date": "2023",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "37708904",
+          "doi": "10.1016/s0140-6736(23)01366-1",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "结果属于包含脂质体伊立替康的联合方案，不能归因于单药或推广为结直肠癌证据。",
+        "originalExampleId": "sm-cytotoxic-example-3",
+        "originalName": "Irinotecan / Liposomal Irinotecan (Onivyde)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "sm-cytotoxic-example-5": [
+      {
+        "id": "sm-cytotoxic-example-5",
+        "name": "5-Fluorouracil：结直肠癌联合治疗研究",
+        "target": "氟嘧啶相关细胞毒作用",
+        "researchContext": "转移性结直肠癌联合方案的2000年随机比较",
+        "sourceYear": 2000,
+        "source": {
+          "id": "reviewed-pmid-11006366",
+          "title": "Irinotecan plus fluorouracil and leucovorin for metastatic colorectal cancer. Irinotecan Study Group.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11006366/",
+          "year": 2000,
+          "date": "2000",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "11006366",
+          "doi": "10.1056/nejm200009283431302",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所引为含氟尿嘧啶的特定联合方案，不代表本药全部适应证，也不使用卡培他滨标签作直接证据。",
+        "originalExampleId": "sm-cytotoxic-example-5",
+        "originalName": "5-Fluorouracil / Capecitabine (Xeloda)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2000",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "sm-cytotoxic-example-5-part-2",
+        "name": "Capecitabine（Xeloda）",
+        "target": "氟嘧啶前体药物相关细胞毒作用",
+        "researchContext": "所读标签中的结直肠癌、乳腺癌及部分消化道肿瘤；具体治疗阶段和联合条件按标签限定",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-label-xeloda",
+          "title": "FDA structured label: XELODA",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22XELODA%22&limit=1",
+          "year": 2026,
+          "date": "2026-02-05",
+          "type": "监管标签",
+          "scope": "实际读取所列标签版本的适应证；版本日期不等于首次批准日期。",
+          "identifier": "NDA020896",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "不同病种有不同的单药、联合或辅助治疗条件；不能把所有列举癌种视为可互换的用法。",
+        "originalExampleId": "sm-cytotoxic-example-5",
+        "originalName": "5-Fluorouracil / Capecitabine (Xeloda)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-02-05",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "cell-stem-ipsc-example-8": [
+      {
+        "id": "cell-stem-ipsc-example-8",
+        "name": "VX-264",
+        "target": "胰岛细胞替代与封装器械",
+        "researchContext": "1型糖尿病的Ⅰ/Ⅱ期研究；项目停止继续临床推进",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05791201",
+          "title": "A Safety, Tolerability, and Efficacy Study of VX-264 in Participants With Type 1 Diabetes",
+          "url": "https://clinicaltrials.gov/study/NCT05791201",
+          "year": 2026,
+          "date": "2026-10-09",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05791201",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "Vertex Announces Program Updates for Type 1 Diabetes Portfolio",
+            "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-program-updates-type-1-diabetes-portfolio",
+            "kind": "sponsor",
+            "date": "2025-03-28",
+            "note": "支持VX-264疗效终点未达及停止继续临床开发的明确决定"
+          },
+          {
+            "title": "ClinicalTrials.gov: NCT05791201",
+            "url": "https://clinicaltrials.gov/study/NCT05791201",
+            "kind": "registry",
+            "date": "2026-10-09",
+            "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "systemic-vx264",
+            "title": "VX-264",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-vx264",
+            "stage": "historical",
+            "stageNote": "Vertex于2025-03-28明确宣布VX-264未达到疗效终点、不再推进临床开发。登记仍列随访状态不能视为项目继续开发；本卡保留为历史临床案例。"
+          }
+        ],
+        "scope": "Vertex于2025-03-28披露未达到疗效终点并不再推进VX-264临床开发。登记仍列随访状态不能视为项目继续开发。",
+        "originalExampleId": "cell-stem-ipsc-example-8",
+        "originalName": "VX-264",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-10-09",
+        "sourceDateKind": "登记更新",
+        "reviewedSources": [
+          {
+            "id": "reviewed-vx264-program-update",
+            "title": "Vertex Announces Program Updates for Type 1 Diabetes Portfolio",
+            "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-program-updates-type-1-diabetes-portfolio",
+            "year": 2025,
+            "date": "2025-03-28",
+            "type": "申办方一手披露",
+            "scope": "支持疗效终点未达与不继续推进项目的决定；不替代完整临床报告。",
+            "identifier": "VX264-20250328",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ]
+      }
+    ],
+    "cell-tissue-engineering-example-2": [
+      {
+        "id": "cell-tissue-engineering-example-2",
+        "name": "MACI",
+        "target": "含自体软骨细胞的支架产品",
+        "researchContext": "成人膝关节症状性、单发或多发全层软骨缺损，可伴或不伴骨累及",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-fda-bla125603",
+          "title": "MACI Prescribing Information",
+          "url": "https://www.fda.gov/media/101914/download?attachment",
+          "year": 2024,
+          "date": "2024-08",
+          "type": "监管标签",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "BLA125603",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所读标签明确作用机制尚未确立；产品组成和修复用途不能等同已确证的细胞机制。",
+        "originalExampleId": "cell-tissue-engineering-example-2",
+        "originalName": "MACI",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-08",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "cell-tissue-engineering-example-4": [
+      {
+        "id": "cell-tissue-engineering-example-4",
+        "name": "Apligraf (Graftskin)",
+        "target": "含活细胞的双层皮肤替代材料",
+        "researchContext": "持续超过1个月、常规处理反应不足的非感染性静脉功能不全相关部分或全层皮肤溃疡",
+        "sourceYear": 1998,
+        "source": {
+          "id": "reviewed-fda-p950032",
+          "title": "FDA original PMA: Apligraf (Graftskin)",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P950032",
+          "year": 1998,
+          "date": "1998-05-22",
+          "type": "监管来源",
+          "scope": "实际读取对应监管记录；仅限所列产品和决定范围。",
+          "identifier": "P950032",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所列原始PMA用途包括与标准治疗性加压联用；本条不概括所有后续适应证扩展。",
+        "originalExampleId": "cell-tissue-engineering-example-4",
+        "originalName": "Apligraf (Graftskin)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "1998-05-22",
+        "sourceDateKind": "监管决定"
+      }
+    ],
+    "cell-tissue-engineering-example-5": [
+      {
+        "id": "cell-tissue-engineering-example-5",
+        "name": "Rethymic",
+        "target": "胸腺组织微环境与T细胞发育",
+        "researchContext": "先天性无胸腺症儿童的免疫重建",
+        "sourceYear": 2021,
+        "source": {
+          "id": "reviewed-fda-bla125685",
+          "title": "RETHYMIC Prescribing Information",
+          "url": "https://www.fda.gov/media/152912/download?attachment",
+          "year": 2021,
+          "date": "2021-10",
+          "type": "监管标签",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "BLA125685",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "RETHYMIC — FDA product page",
+            "url": "https://www.fda.gov/vaccines-blood-biologics/rethymic",
+            "kind": "regulator",
+            "date": "",
+            "note": "核验监管状态、限定适应证及证据范围"
+          },
+          {
+            "title": "RETHYMIC Prescribing Information",
+            "url": "https://www.fda.gov/media/152912/download?attachment",
+            "kind": "regulator",
+            "date": "2021-10-08",
+            "note": "核验适应证、SCID限制、机制、研究设计和安全性"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "immune-rethymic",
+            "title": "RETHYMIC：先天性无胸腺症",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=immune-rethymic",
+            "stage": "approved",
+            "stageNote": "FDA于2021-10-08批准，目前仍列入FDA获批细胞与基因治疗产品目录；标签仅限先天性无胸腺症儿童的免疫重建，不适用于SCID。"
+          }
+        ],
+        "scope": "标签将支持受者T细胞发育描述为拟议机制；本产品不适用于重症联合免疫缺陷病，不能把两类免疫缺陷混同。",
+        "originalExampleId": "cell-tissue-engineering-example-5",
+        "originalName": "Rethymic",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2021-10",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "cell-tissue-engineering-example-8": [
+      {
+        "id": "cell-tissue-engineering-example-8",
+        "name": "Sernova Cell Pouch",
+        "target": "胰岛细胞移植相关支撑载体",
+        "researchContext": "伴低血糖感知障碍及严重低血糖史的成人1型糖尿病；Ⅰ/Ⅱ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct03513939",
+          "title": "A Safety, Tolerability and Efficacy Study of Sernova's Cell Pouch™ for Clinical Islet Transplantation",
+          "url": "https://clinicaltrials.gov/study/NCT03513939",
+          "year": 2026,
+          "date": "2026-02-25",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT03513939",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [
+          {
+            "id": "coverage-nct03513939",
+            "title": "Sernova Cell Pouch：胰岛移植研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct03513939",
+            "stage": "clinical",
+            "stageNote": "仅按NCT03513939：Phase 1/Phase 2，进行中但不招募（登记更新2026-02-25）。这不是项目全球最高阶段或全部地区状态。"
+          }
+        ],
+        "scope": "器械与胰岛细胞组合的研究；登记中的设计目标不等于已证实持久胰岛素独立。",
+        "originalExampleId": "cell-tissue-engineering-example-8",
+        "originalName": "Sernova Cell Pouch",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-02-25",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "cell-treg-tolerogenic-example-1": [
+      {
+        "id": "cell-treg-tolerogenic-example-1",
+        "name": "TREGZI (Orca-T)",
+        "target": "造血与免疫重建中的Treg相关免疫调节",
+        "researchContext": "成人血液恶性肿瘤的匹配供者造血干细胞移植；标签限定预处理背景",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-fda-bla125868",
+          "title": "TREGZI replacement approval letter: original effective approval 2026-06-30",
+          "url": "https://www.fda.gov/media/193424/download?attachment",
+          "year": 2026,
+          "date": "2026-07-01",
+          "type": "监管来源",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "BLA125868",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [
+          {
+            "id": "immune-tregzi",
+            "title": "TREGZI",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=immune-tregzi",
+            "stage": "approved",
+            "stageNote": "FDA美国标签适应证已批准；批准不代表其他地区或其他适应证同样获批。"
+          }
+        ],
+        "scope": "FDA批准生效日期是2026-06-30，7月1日函仅更正制造地点。多组分产品包含Treg、造血干祖细胞与常规T细胞；Treg的确切作用机制尚未完全明确。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-fda-bla125868-label",
+            "title": "TREGZI Prescribing Information",
+            "url": "https://www.fda.gov/media/193421/download?attachment",
+            "year": 2026,
+            "date": "2026",
+            "type": "监管标签",
+            "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+            "identifier": "BLA125868-label",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "cell-treg-tolerogenic-example-1",
+        "originalName": "TREGZI (Orca-T)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-01",
+        "sourceDateKind": "更正函日期"
+      }
+    ],
+    "na-aptamer-ncrna-example-3": [
+      {
+        "id": "na-aptamer-ncrna-example-3",
+        "name": "REG1：pegnivacogin与anivamersen",
+        "target": "凝血因子IXa相关抗凝与特异性逆转",
+        "researchContext": "经皮冠状动脉介入治疗中的历史抗凝研究；REGULATE-PCI",
+        "sourceYear": 2016,
+        "source": {
+          "id": "reviewed-pmid-26547100",
+          "title": "Effect of the REG1 anticoagulation system versus bivalirudin on outcomes after percutaneous coronary intervention (REGULATE-PCI): a randomised clinical trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26547100/",
+          "year": 2016,
+          "date": "2016",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "26547100",
+          "doi": "10.1016/s0140-6736(15)00515-2",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "两组分是所研究的同一系统，保留为组合例子。试验因严重过敏提前停止；不能将特异性逆转剂称为通用解毒剂或把该历史研究当作现行治疗方案。",
+        "originalExampleId": "na-aptamer-ncrna-example-3",
+        "originalName": "Pegnivacogin / REG1 (with Anivamersen)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2016",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "prot-mab-example-15": [
+      {
+        "id": "prot-mab-example-15",
+        "name": "Magrolimab (GS-4721)",
+        "target": "CD47相关免疫调节",
+        "researchContext": "初治较高风险骨髓增生异常综合征；ENHANCEⅢ期联合治疗研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42441929",
+          "title": "Magrolimab Plus Azacitidine Versus Placebo Plus Azacitidine in Patients With Untreated Higher-Risk Myelodysplastic Syndromes: The Phase III ENHANCE Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42441929/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42441929",
+          "doi": "10.1200/jco-25-00617",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "该随机试验未达到完全缓解和总生存双主要终点，并观察到更多严重不良事件；本论文不能作为AML疗效证据。",
+        "originalExampleId": "prot-mab-example-15",
+        "originalName": "Magrolimab (GS-4721)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "sm-covalent-example-13": [
+      {
+        "id": "sm-covalent-example-13",
+        "name": "RO7589831（VVD-133214）",
+        "target": "WRN解旋酶相关作用",
+        "researchContext": "MSI或DNA错配修复缺陷的晚期实体瘤；所引Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42811189",
+          "title": "Werner helicase inhibitor for advanced microsatellite instability solid tumors: a phase 1 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42811189/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42811189",
+          "doi": "10.1038/s41591-026-04657-3",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "按原论文标识列出同一研究药物；早期抗肿瘤信号与随机比较的生存获益不是同一证据。",
+        "originalExampleId": "sm-covalent-example-13",
+        "originalName": "VVD-214 / RO7589831",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "sm-cytotoxic-example-6": [
+      {
+        "id": "sm-cytotoxic-example-6",
+        "name": "CPX-351（Vyxeos）：脂质体阿糖胞苷与柔红霉素组合",
+        "target": "两种细胞毒药物的脂质体组合",
+        "researchContext": "60–75岁、新诊断高风险或继发AML；原Ⅲ期随机试验",
+        "sourceYear": 2018,
+        "source": {
+          "id": "reviewed-pmid-30024784",
+          "title": "CPX-351 (cytarabine and daunorubicin) Liposome for Injection Versus Conventional Cytarabine Plus Daunorubicin in Older Patients With Newly Diagnosed Secondary Acute Myeloid Leukemia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30024784/",
+          "year": 2018,
+          "date": "2018",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "30024784",
+          "doi": "10.1200/jco.2017.77.6112",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "保留为同一固定组合产品；论文人群与具体对照不代表全部年龄和全部AML适应证。",
+        "originalExampleId": "sm-cytotoxic-example-6",
+        "originalName": "Liposomal Daunorubicin / Cytarabine (Vyxeos / CPX-351)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2018",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "sm-epigenetic-example-2": [
+      {
+        "id": "sm-epigenetic-example-2",
+        "name": "Decitabine与cedazuridine（Inqovi）",
+        "target": "DNA甲基转移酶相关作用与胞苷脱氨酶抑制的组合",
+        "researchContext": "成人MDS或CMML；ASCERTAIN随机交叉药代研究",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-pmid-38135371",
+          "title": "Oral decitabine-cedazuridine versus intravenous decitabine for myelodysplastic syndromes and chronic myelomonocytic leukaemia (ASCERTAIN): a registrational, randomised, crossover, pharmacokinetics, phase 3 study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38135371/",
+          "year": 2024,
+          "date": "2024",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "38135371",
+          "doi": "10.1016/s2352-3026(23)00338-1",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "这是同一口服组合产品。主要评价与静脉地西他滨的药物暴露，不能把暴露等效直接写成临床优效。",
+        "originalExampleId": "sm-epigenetic-example-2",
+        "originalName": "Decitabine + Cedazuridine (Inqovi)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "mic-lbp-microbiome-example-5": [
+      {
+        "id": "mic-lbp-microbiome-example-5",
+        "name": "MaaT013：HERACLES",
+        "target": "混合供者来源的同种异体粪菌制剂",
+        "researchContext": "激素难治性胃肠道急性移植物抗宿主病；单臂Ⅱ期研究",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37654670",
+          "title": "Pooled allogeneic faecal microbiota MaaT013 for steroid-resistant gastrointestinal acute graft-versus-host disease: a single-arm, multicentre phase 2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37654670/",
+          "year": 2023,
+          "date": "2023",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "37654670",
+          "doi": "10.1016/j.eclinm.2023.102111",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "2023论文的人群不能改写为ARES的芦可替尼难治人群。EMA于2026年公开复审确认拒绝Xervyteg许可；不把拟用商品名写为已获批治疗。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-xervyteg",
+            "title": "EMA Xervyteg: re-examination confirms refusal",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xervyteg",
+            "year": 2026,
+            "date": "2026-09-18",
+            "type": "监管文件",
+            "scope": "所列日期为拒绝许可复审说明首次公开日期，不是产品批准日期。",
+            "identifier": "EMA-XERVYTEG",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "mic-lbp-microbiome-example-5",
+        "originalName": "MaaT013 (Xervyteg)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "mic-lbp-microbiome-example-5-part-2",
+        "name": "MaaT013：ARES",
+        "target": "混合供者来源的同种异体粪菌制剂",
+        "researchContext": "芦可替尼难治性胃肠道急性移植物抗宿主病的挽救治疗研究；Ⅲ期登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct04769895",
+          "title": "MaaT013 As Salvage Therapy in Ruxolitinib Refractory GI-aGVHD Patients",
+          "url": "https://clinicaltrials.gov/study/NCT04769895",
+          "year": 2024,
+          "date": "2024-10-17",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04769895",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "按独立登记描述研究人群，不借用HERACLES结果；EMA复审确认拒绝许可不等于取消所有在研或同情使用项目。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-xervyteg",
+            "title": "EMA Xervyteg: re-examination confirms refusal",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xervyteg",
+            "year": 2026,
+            "date": "2026-09-18",
+            "type": "监管文件",
+            "scope": "所列日期为拒绝许可复审说明首次公开日期，不是产品批准日期。",
+            "identifier": "EMA-XERVYTEG",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "mic-lbp-microbiome-example-5",
+        "originalName": "MaaT013 (Xervyteg)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-10-17",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "mic-oncolytic-virus-example-4": [
+      {
+        "id": "mic-oncolytic-virus-example-4",
+        "name": "Cretostimogene：BOND-003",
+        "target": "膀胱肿瘤相关溶瘤治疗研究",
+        "researchContext": "高危、BCG无应答、伴原位癌的非肌层浸润性膀胱癌；BOND-003队列C",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42508433",
+          "title": "Intravesical cretostimogene grenadenorepvec oncolytic immunotherapy in high-risk, BCG-unresponsive, non-muscle-invasive bladder cancer with carcinoma in situ (BOND-003 Cohort C): a single-arm, phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42508433/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42508433",
+          "doi": "10.1016/s1470-2045(26)00194-4",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "Safety and Efficacy of CG0070 Oncolytic Virus Regimen for High Grade NMIBC After BCG Failure",
+            "url": "https://clinicaltrials.gov/study/NCT02365818",
+            "kind": "registry",
+            "date": "2021-04-14",
+            "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-nct02365818",
+            "title": "Cretostimogene（CG0070）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-nct02365818",
+            "stage": "clinical",
+            "stageNote": "截至本条核验，所列试验登记为已完成（登记更新：2021-04-14）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。"
+          }
+        ],
+        "scope": "所引Ⅲ期研究为单臂设计；不能作为PIVOT-006不同风险人群的证据，也不代表FDA批准。",
+        "originalExampleId": "mic-oncolytic-virus-example-4",
+        "originalName": "Cretostimogene grenadenorepvec (CG0070)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "mic-oncolytic-virus-example-4-part-2",
+        "name": "Cretostimogene：PIVOT-006",
+        "target": "膀胱肿瘤相关溶瘤治疗研究",
+        "researchContext": "中危非肌层浸润性膀胱癌术后辅助治疗；PIVOT-006Ⅲ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06111235",
+          "title": "A Study of Adjuvant Cretostimogene Grenadenorepvec for Treatment of Intermediate Risk NMIBC Following TURBT",
+          "url": "https://clinicaltrials.gov/study/NCT06111235",
+          "year": 2026,
+          "date": "2026-07-01",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06111235",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "Safety and Efficacy of CG0070 Oncolytic Virus Regimen for High Grade NMIBC After BCG Failure",
+            "url": "https://clinicaltrials.gov/study/NCT02365818",
+            "kind": "registry",
+            "date": "2021-04-14",
+            "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-nct02365818",
+            "title": "Cretostimogene（CG0070）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-nct02365818",
+            "stage": "clinical",
+            "stageNote": "截至本条核验，所列试验登记为已完成（登记更新：2021-04-14）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。"
+          }
+        ],
+        "scope": "与高危BCG无应答原位癌研究分开；中危资格以该登记为准，不能推广为全部Ta病变。",
+        "originalExampleId": "mic-oncolytic-virus-example-4",
+        "originalName": "Cretostimogene grenadenorepvec (CG0070)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-07-01",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "mic-oncolytic-virus-example-5": [
+      {
+        "id": "mic-oncolytic-virus-example-5",
+        "name": "VCN-01：VIRAGE",
+        "target": "肿瘤相关溶瘤治疗研究",
+        "researchContext": "转移性胰腺导管腺癌的一线联合化疗研究；随机Ⅱb期",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42816596",
+          "title": "Intravenous hyaluronidase-expressing oncolytic adenovirus with chemotherapy in metastatic pancreatic cancer: a randomized phase 2b trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42816596/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42816596",
+          "doi": "10.1038/s41591-026-04705-y",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "Study of Nab-Paclitaxel and Gemcitabine and Plus/Minus VCN-01 in Patients With Metastatic Pancreatic Cancer",
+            "url": "https://clinicaltrials.gov/study/NCT05673811",
+            "kind": "registry",
+            "date": "2026-10-30",
+            "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-nct05673811",
+            "title": "VCN-01（VIRAGE）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-nct05673811",
+            "stage": "clinical",
+            "stageNote": "截至本条核验，所列试验登记为已完成（登记更新：2026-10-30）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。"
+          }
+        ],
+        "scope": "研究联合方案与其对照；不能将其写成已确立的所有患者一线标准或头颈癌证据。",
+        "originalExampleId": "mic-oncolytic-virus-example-5",
+        "originalName": "Zabilugene almadenorepvec (VCN-01)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "mic-oncolytic-virus-example-5-part-2",
+        "name": "VCN-01：头颈鳞癌研究",
+        "target": "肿瘤相关溶瘤治疗研究",
+        "researchContext": "抗PD-(L)1治疗难治的复发或转移性头颈鳞癌；与度伐利尤单抗联合的Ⅰ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42257887",
+          "title": "Phase I Trial of Intravenous VCN-01 Oncolytic Adenovirus and Durvalumab in Patients with Head and Neck Metastatic Squamous Cell Carcinoma Refractory to Immunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42257887/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42257887",
+          "doi": "10.1158/1078-0432.ccr-26-0601",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "Study of Nab-Paclitaxel and Gemcitabine and Plus/Minus VCN-01 in Patients With Metastatic Pancreatic Cancer",
+            "url": "https://clinicaltrials.gov/study/NCT05673811",
+            "kind": "registry",
+            "date": "2026-10-30",
+            "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-nct05673811",
+            "title": "VCN-01（VIRAGE）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-nct05673811",
+            "stage": "clinical",
+            "stageNote": "截至本条核验，所列试验登记为已完成（登记更新：2026-10-30）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。"
+          }
+        ],
+        "scope": "独立人群、联合药物与早期研究；不能借用胰腺癌随机研究结果，亦不能从单臂信号确认生存获益。",
+        "originalExampleId": "mic-oncolytic-virus-example-5",
+        "originalName": "Zabilugene almadenorepvec (VCN-01)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "mic-oncolytic-virus-example-9": [
+      {
+        "id": "mic-oncolytic-virus-example-9",
+        "name": "BT-001：晚期实体瘤研究",
+        "target": "肿瘤相关溶瘤治疗研究",
+        "researchContext": "转移或晚期实体瘤；单药与联合帕博利珠单抗的Ⅰ/Ⅱ期登记",
+        "sourceYear": 2025,
+        "source": {
+          "id": "reviewed-nct04725331",
+          "title": "A Clinical Trial Assessing BT-001 Alone and in Combination With Pembrolizumab in Metastatic or Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT04725331",
+          "year": 2025,
+          "date": "2025-11-21",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04725331",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所列登记对应晚期疾病；不使用2026年局限性直肠癌首例公告作为本试验的结果。",
+        "originalExampleId": "mic-oncolytic-virus-example-9",
+        "originalName": "BT-001",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2025-11-21",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "mic-oncolytic-virus-example-9-part-2",
+        "name": "BT-001：OV-PRIME-R",
+        "target": "肿瘤相关溶瘤治疗研究",
+        "researchContext": "错配修复功能正常的直肠癌术前研究；Ⅰ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct07687875",
+          "title": "Oncolytic Virotherapy to Enhance PReoperative IMmunotherapy Efficacy in Patients With Proficient Mismatch Repair (pMMR) Rectal Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07687875",
+          "year": 2026,
+          "date": "2026-11-04",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT07687875",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "独立试验与疾病阶段；首例给药或登记不等于已证明疗效。",
+        "originalExampleId": "mic-oncolytic-virus-example-9",
+        "originalName": "BT-001",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-04",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "mic-phage-example-4": [
+      {
+        "id": "mic-phage-example-4",
+        "name": "AP-PA02：SWARM-P.a.",
+        "target": "针对铜绿假单胞菌感染的研究性噬菌体方案",
+        "researchContext": "囊性纤维化伴慢性铜绿假单胞菌肺感染；Ⅰ/Ⅱ期登记",
+        "sourceYear": 2024,
+        "source": {
+          "id": "reviewed-nct04596319",
+          "title": "Ph 1/2 Study Evaluating Safety and Tolerability of Inhaled AP-PA02 in Subjects With Chronic Pseudomonas Aeruginosa Lung Infections and Cystic Fibrosis",
+          "url": "https://clinicaltrials.gov/study/NCT04596319",
+          "year": 2024,
+          "date": "2024-01-31",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT04596319",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "仅描述所列研究的人群与状态；不同基础肺病的结果不能互相外推。",
+        "originalExampleId": "mic-phage-example-4",
+        "originalName": "AP-PA02",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2024-01-31",
+        "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "mic-phage-example-4-part-2",
+        "name": "AP-PA02：Tailwind",
+        "target": "针对铜绿假单胞菌感染的研究性噬菌体方案",
+        "researchContext": "非囊性纤维化支气管扩张伴慢性铜绿假单胞菌肺感染；Ⅱ期登记",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct05616221",
+          "title": "Study to Evaluate the Safety, Phage Kinetics, and Efficacy of Inhaled AP-PA02 in Subjects With Non-Cystic Fibrosis Bronchiectasis and Chronic Pulmonary Pseudomonas Aeruginosa Infection",
+          "url": "https://clinicaltrials.gov/study/NCT05616221",
+          "year": 2026,
+          "date": "2026-01-05",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT05616221",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "与囊性纤维化研究分开；试验完成不等于临床有效或产品已获许可。",
+        "originalExampleId": "mic-phage-example-4",
+        "originalName": "AP-PA02",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-01-05",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-aptamer-ncrna-example-5": [
+      {
+        "id": "na-aptamer-ncrna-example-5",
+        "name": "CDR132L",
+        "target": "miR-132相关作用的研究性反义寡核苷酸",
+        "researchContext": "近期心肌梗死后左室收缩功能障碍；HF-REVERT随机Ⅱ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42108271",
+          "title": "The microRNA inhibitor CDR132L in patients with reduced left ventricular ejection fraction after myocardial infarction: a randomized phase 2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42108271/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42108271",
+          "doi": "10.1038/s41591-026-04408-4",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "所引研究主要终点和列出的次要终点未显示组间显著差异。靶标或探索性亚组信号不能等同已证实的心力衰竭临床获益。",
+        "originalExampleId": "na-aptamer-ncrna-example-5",
+        "originalName": "CDR132L",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "na-aptamer-ncrna-example-7": [
+      {
+        "id": "na-aptamer-ncrna-example-7",
+        "name": "MRX34",
+        "target": "miR-34a模拟物相关研究",
+        "researchContext": "标准治疗难治的晚期实体瘤Ⅰ期研究；历史安全性案例",
+        "sourceYear": 2020,
+        "source": {
+          "id": "reviewed-pmid-32238921",
+          "title": "Phase 1 study of MRX34, a liposomal miR-34a mimic, in patients with advanced solid tumours.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32238921/",
+          "year": 2020,
+          "date": "2020",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "32238921",
+          "doi": "10.1038/s41416-020-0802-1",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "试验因严重免疫介导不良事件及4例患者死亡而提前关闭；分子读出不能抵消这一安全性边界，也不能把历史试验写为现行治疗选择。",
+        "originalExampleId": "na-aptamer-ncrna-example-7",
+        "originalName": "MRX34",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2020",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "na-aptamer-ncrna-example-8": [
+      {
+        "id": "na-aptamer-ncrna-example-8",
+        "name": "Obefazimod (ABX464)",
+        "target": "口服小分子；机制研究观察到miR-124上调",
+        "researchContext": "炎症相关RNA调控机制研究；不是RNA制剂本身",
+        "sourceYear": 2019,
+        "source": {
+          "id": "reviewed-pmid-30692590",
+          "title": "Both anti-inflammatory and antiviral properties of novel drug candidate ABX464 are mediated by modulation of RNA splicing.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30692590/",
+          "year": 2019,
+          "date": "2019",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "30692590",
+          "doi": "10.1038/s41598-018-37813-y",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "作为RNA调控的相邻路线例子；不把某个转录本标识或机制中介误写为已确证的临床获益原因。",
+        "originalExampleId": "na-aptamer-ncrna-example-8",
+        "originalName": "Obefazimod (ABX464)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2019",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "na-aptamer-ncrna-example-9": [
+      {
+        "id": "na-aptamer-ncrna-example-9",
+        "name": "Apazunersen (GTX-102)",
+        "target": "拟调节UBE3A相关表达的研究性反义寡核苷酸",
+        "researchContext": "儿童Angelman综合征；ASPIREⅢ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-nct06617429",
+          "title": "Phase 3 Efficacy and Safety Study of GTX-102 in Pediatric Subjects With Angelman Syndrome (AS)",
+          "url": "https://clinicaltrials.gov/study/NCT06617429",
+          "year": 2026,
+          "date": "2026-11-03",
+          "type": "临床登记",
+          "scope": "已读取正式登记；研究对象和状态不构成疗效证明。",
+          "identifier": "NCT06617429",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "申办方于2026-09-02披露主要及关键次要终点未达；所读2026-11-03登记列为提前终止。设计目标不能写成已证实的功能恢复。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-aspire-results",
+            "title": "Ultragenyx Announces Phase 3 Aspire results in Angelman Syndrome",
+            "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome",
+            "year": 2026,
+            "date": "2026-09-02",
+            "type": "申办方一手披露",
+            "scope": "支持所披露的主要和关键次要终点未达；不是独立的完整同行评议报告。",
+            "identifier": "ASPIRE-20260902",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aptamer-ncrna-example-9",
+        "originalName": "Apazunersen (GTX-102)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-11-03",
+        "sourceDateKind": "登记更新"
+      }
+    ],
+    "na-aso-example-5": [
+      {
+        "id": "na-aso-example-5",
+        "name": "Eplontersen：ATTR多发性神经病",
+        "target": "TTR相关RNA",
+        "researchContext": "遗传性ATTR伴多发性神经病；NEURO-TTRansform研究及美国标签",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-pmid-37768671",
+          "title": "Eplontersen for Hereditary Transthyretin Amyloidosis With Polyneuropathy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37768671/",
+          "year": 2023,
+          "date": "2023",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "37768671",
+          "doi": "10.1001/jama.2023.18688",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "论文为开放、单组研究，并使用历史安慰剂对照；美国标签限成人hATTR多发性神经病。不能使用2026年心肌病论文支撑此适应证。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-fda-nda217388",
+            "title": "WAINUA Prescribing Information",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217388s002lbl.pdf",
+            "year": 2024,
+            "date": "2024",
+            "type": "监管标签",
+            "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+            "identifier": "NDA217388",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aso-example-5",
+        "originalName": "Eplontersen (Wainua)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023",
+        "sourceDateKind": "论文发表年"
+      },
+      {
+        "id": "na-aso-example-5-part-2",
+        "name": "Eplontersen：ATTR心肌病",
+        "target": "TTR相关RNA",
+        "researchContext": "ATTR心肌病；CARDIO-TTRansform随机Ⅲ期研究",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-42663301",
+          "title": "Eplontersen for Transthyretin Amyloid Cardiomyopathy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42663301/",
+          "year": 2026,
+          "date": "2026",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "42663301",
+          "doi": "10.1056/nejmoa2608510",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "该试验未显示心血管死亡与反复心血管事件复合主要终点风险低于安慰剂；不能把另一器官表现的许可或结果转用到心肌病。",
+        "originalExampleId": "na-aso-example-5",
+        "originalName": "Eplontersen (Wainua)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "na-aso-example-4": [
+      {
+        "id": "na-aso-example-4",
+        "name": "Bepirovirsen (Hibsago)",
+        "target": "HBV RNA相关作用",
+        "researchContext": "已接受核苷(酸)类似物至少6个月、HBV DNA受抑制且符合HBsAg检测限定的无肝硬化成人；须与背景治疗联用",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-fda-nda221276",
+          "title": "HIBSAGO Prescribing Information",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf",
+          "year": 2026,
+          "date": "2026-10",
+          "type": "监管标签",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "NDA221276",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "标签限定人群与联合治疗，不代表所有慢性乙肝患者均可停药；黑框警告涉及治疗期肝炎发作和血小板减少。",
+        "originalExampleId": "na-aso-example-4",
+        "originalName": "Bepirovirsen (Hibsago)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-10",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "na-aso-example-6": [
+      {
+        "id": "na-aso-example-6",
+        "name": "Tofersen (Qalsody)",
+        "target": "SOD1相关RNA",
+        "researchContext": "成人SOD1突变相关ALS；VALOR随机研究与美国加速批准标签",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-pmid-36129998",
+          "title": "Trial of Antisense Oligonucleotide Tofersen for SOD1 ALS.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36129998/",
+          "year": 2022,
+          "date": "2022",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "36129998",
+          "doi": "10.1056/nejmoa2204705",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "VALOR的28周临床终点未改善，生物标志物下降须分开解释；美国加速批准仍要求验证临床获益，不能推广到非SOD1相关ALS。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-label-qalsody",
+            "title": "FDA structured label: QALSODY",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22QALSODY%22&limit=1",
+            "year": 2026,
+            "date": "2026-10-23",
+            "type": "监管标签",
+            "scope": "实际读取所列标签版本的适应证；版本日期不等于首次批准日期。",
+            "identifier": "NDA215887",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "na-aso-example-6",
+        "originalName": "Tofersen (Qalsody)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "mic-oncolytic-virus-example-1": [
+      {
+        "id": "mic-oncolytic-virus-example-1",
+        "name": "Talimogene laherparepvec (Imlygic / T-VEC)",
+        "target": "肿瘤细胞相关局部溶瘤作用",
+        "researchContext": "初始手术后复发黑色素瘤的不可切除皮肤、皮下或淋巴结病灶局部治疗；美国标签",
+        "sourceYear": 2023,
+        "source": {
+          "id": "reviewed-fda-bla125518",
+          "title": "IMLYGIC Prescribing Information",
+          "url": "https://www.fda.gov/media/94129/download",
+          "year": 2023,
+          "date": "2023-02",
+          "type": "监管标签",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "BLA125518",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "FDA IMLYGIC product information",
+            "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/imlygic",
+            "kind": "regulator",
+            "date": "",
+            "note": "当前适应证、制造商及许可资料；日期留空表示未把网页更新时间当作首次批准日。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-imlygic",
+            "title": "Imlygic（T-VEC）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-imlygic",
+            "stage": "approved",
+            "stageNote": "美国FDA于2015年首次批准；现行美国范围限定术后复发黑色素瘤的不可切除皮肤、皮下或淋巴结病灶局部治疗。"
+          }
+        ],
+        "scope": "标签明确未证明改善总生存或影响内脏转移；不能将局部反应解释为全身临床获益。",
+        "originalExampleId": "mic-oncolytic-virus-example-1",
+        "originalName": "Talimogene laherparepvec (Imlygic / T-VEC)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2023-02",
+        "sourceDateKind": "标签版本"
+      }
+    ],
+    "mic-oncolytic-virus-example-2": [
+      {
+        "id": "mic-oncolytic-virus-example-2",
+        "name": "Teserpaturev (Delytact / G47Δ)",
+        "target": "肿瘤相关溶瘤治疗研究",
+        "researchContext": "放疗和替莫唑胺后残余或复发的幕上胶质母细胞瘤；19名成人的单臂Ⅱ期研究",
+        "sourceYear": 2022,
+        "source": {
+          "id": "reviewed-pmid-35864254",
+          "title": "Intratumoral oncolytic herpes virus G47∆ for residual or recurrent glioblastoma: a phase 2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35864254/",
+          "year": 2022,
+          "date": "2022",
+          "type": "原始论文",
+          "scope": "已读取题录与摘要，按具体产品及研究对象解读。",
+          "identifier": "35864254",
+          "doi": "10.1038/s41591-022-01897-x",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "PMDA Delytact review report",
+            "url": "https://www.pmda.go.jp/files/000242808.pdf",
+            "kind": "regulator",
+            "date": "2021-05-24",
+            "note": "审评报告中的适应证、批准条件及期限；日期为审议报告日。"
+          },
+          {
+            "title": "PMDA approved regenerative medical products",
+            "url": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/0004.html",
+            "kind": "regulator",
+            "date": "",
+            "note": "当前日本官方审评产品列表交叉核验。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-delytact",
+            "title": "Delytact（teserpaturev）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-delytact",
+            "stage": "approved",
+            "stageNote": "日本2021年有条件及有期限批准，PMDA审评规定期限7年并要求上市后评估；不称为无条件全球批准。"
+          }
+        ],
+        "scope": "论文发表于2022年，研究人群窄于日本恶性胶质瘤许可病名；日本为有条件、有期限许可，不等同随机试验确证或美国批准。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-fda-pmda-delytact",
+            "title": "PMDA Delytact review report",
+            "url": "https://www.pmda.go.jp/files/000242808.pdf",
+            "year": 2021,
+            "date": "2021-05-24",
+            "type": "监管审评报告",
+            "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+            "identifier": "PMDA-DELYTACT",
+            "doi": "",
+            "verifiedMetadata": true
+          }
+        ],
+        "originalExampleId": "mic-oncolytic-virus-example-2",
+        "originalName": "Teserpaturev (Delytact / G47Δ)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2022",
+        "sourceDateKind": "论文发表年"
+      }
+    ],
+    "mic-oncolytic-virus-example-3": [
+      {
+        "id": "mic-oncolytic-virus-example-3",
+        "name": "Vusolimogene oderparepvec-wtpg (Tudriqev / RP1)",
+        "target": "溶瘤治疗与免疫检查点抑制联合",
+        "researchContext": "含抗PD-1方案后进展的不可切除晚期皮肤黑色素瘤成人；与纳武利尤单抗联合",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-fda-bla125827",
+          "title": "FDA grants accelerated approval to vusolimogene oderparepvec-wtpg with nivolumab",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma",
+          "year": 2026,
+          "date": "2026-08-06",
+          "type": "监管来源",
+          "scope": "已读取所列官方文件，按该版本的产品组成、用途与证据边界解读。",
+          "identifier": "BLA125827",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [
+          {
+            "title": "FDA TUDRIQEV product information",
+            "url": "https://www.fda.gov/vaccines-blood-biologics/tudriqev",
+            "kind": "regulator",
+            "date": "",
+            "note": "当前适应证、制造商及许可资料；日期留空表示未把网页更新时间当作首次批准日。"
+          },
+          {
+            "title": "Package Insert - TUDRIQEV",
+            "url": "https://www.fda.gov/media/194127/download?attachment",
+            "kind": "regulator",
+            "date": "",
+            "note": "已读取现行说明书适应证、批准条件及主要警示；不在本网站重现用法和制备信息。"
+          }
+        ],
+        "cgtLinks": [
+          {
+            "id": "oncology-tudriqev",
+            "title": "Tudriqev（RP1）",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-tudriqev",
+            "stage": "approved",
+            "stageNote": "截至2026-12-02核对FDA现行产品页面；本卡只陈述列出的监管地域及标签范围。美国为加速批准，需后续验证临床获益。"
+          }
+        ],
+        "scope": "美国加速批准基于客观缓解率和缓解持续时间，仍须验证临床获益；不是单药许可或已确证的生存改善。",
+        "originalExampleId": "mic-oncolytic-virus-example-3",
+        "originalName": "Vusolimogene oderparepvec-wtpg (Tudriqev / RP1)",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-03",
+          "scope": "独立核对产品、研究对象与引文关系；不是全部医学结论认证。"
+        },
+        "sourceDate": "2026-08-06",
+        "sourceDateKind": "监管决定"
+      }
+    ],
+    "mic-lbp-microbiome-example-1": [
+      {
+        "id": "mic-lbp-microbiome-example-1",
+        "name": "Vowst (SER-109)",
+        "target": "人源粪便菌群孢子制剂；预防复发的确切作用机制尚未确立",
+        "researchContext": "成人 rCDI 抗生素治疗后预防复发",
+        "sourceYear": 2022,
+        "source": {
+          "id": "feuerstadt-2022-ecospor3",
+          "title": "SER-109, an Oral Microbiome Therapy for Recurrent Clostridioides difficile Infection.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35045228/",
+          "year": 2022,
+          "type": "论文元数据",
+          "scope": "元数据已核验，未逐句核对全部论断",
+          "identifier": "35045228",
+          "doi": "10.1056/nejmoa2106516",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-label-vowst",
+            "title": "VOWST 美国结构化标签：机制尚未确立",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22VOWST%22&limit=1",
+            "year": 2026,
+            "date": "2026-04-23",
+            "type": "监管标签",
+            "scope": "实际读取标签第11与12.1节，仅核对制剂属性和机制证据边界。",
+            "identifier": "cd143fac-e440-417f-bb29-f21b3f8526e5",
+            "verifiedMetadata": true
+          }
+        ],
+        "fieldReview": {
+          "fields": [
+            "target"
+          ],
+          "verifiedAt": "2026-12-03",
+          "scope": "本次只收窄制剂属性与机制断言；不构成全文医学复核。"
+        }
+      }
+    ],
+    "mic-lbp-microbiome-example-2": [
+      {
+        "id": "mic-lbp-microbiome-example-2",
+        "name": "Rebyota (RBX2660)",
+        "target": "人源粪便活菌群制剂；预防复发的确切作用机制尚未确立",
+        "researchContext": "成人 rCDI 抗生素治疗后预防复发",
+        "sourceYear": 2022,
+        "source": {
+          "id": "khanna-2022-punch-cd3",
+          "title": "Efficacy and Safety of RBX2660 in PUNCH CD3, a Phase III, Randomized, Double-Blind, Placebo-Controlled Trial with a Bayesian Primary Analysis for the Prevention of Recurrent Clostridioides difficile Infection.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36287379/",
+          "year": 2022,
+          "type": "论文元数据",
+          "scope": "元数据已核验，未逐句核对全部论断",
+          "identifier": "36287379",
+          "doi": "10.1007/s40265-022-01797-x",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。",
+        "reviewedSources": [
+          {
+            "id": "reviewed-label-rebyota",
+            "title": "REBYOTA 美国结构化标签：机制尚未确立",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22REBYOTA%22&limit=1",
+            "year": 2024,
+            "date": "2024-12-23",
+            "type": "监管标签",
+            "scope": "实际读取标签第11与12.1节，仅核对制剂属性和机制证据边界。",
+            "identifier": "2484fbb1-68f0-4bae-890e-8a208e5d3c7a",
+            "verifiedMetadata": true
+          }
+        ],
+        "fieldReview": {
+          "fields": [
+            "target"
+          ],
+          "verifiedAt": "2026-12-03",
+          "scope": "本次只收窄制剂属性与机制断言；不构成全文医学复核。"
+        }
+      }
+    ],
+    "prot-extracellular-degrader-example-13": [
+      {
+        "id": "prot-extracellular-degrader-example-13",
+        "name": "BHV-1310 / BHV-1600",
+        "target": "两个项目的作用对象与具体机制仍待逐项核对",
+        "researchContext": "临床人群与项目状态待核；所列财务披露不作为疗效证据。",
+        "sourceYear": 2026,
+        "source": {
+          "id": "ref-sec-bhvn-q3-2026",
+          "title": "Biohaven Ltd. Form 10-Q for the Quarterly Period Ended September 30, 2026 (Filed Oct 29, 2026 — MoDE/TRAP Pipeline, R&D Spend & Ono Stability Terms)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm",
+          "year": 2026,
+          "type": "观点与背景",
+          "scope": "原站引用，需结合原文核对具体论断",
+          "identifier": "SEC-0001935979-10Q-2026Q3",
+          "doi": "",
+          "verifiedMetadata": false
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
       }
     ]
   },

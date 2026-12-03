@@ -41,7 +41,7 @@ for c in cg:
   t=' '.join(c['diseaseEn']+c['diseases']).lower();ds=['dis-oncology-heme'] if re.search('leukemia|leukaemia|lymphoma|myeloma|白血病|淋巴瘤|骨髓瘤',t) else ['dis-oncology-solid']
  for nid in mids+ds:nd[nid]['cgIds'].append(c['id'])
  evidence.append({'id':c['id'],'collection':'cgt','title':c['name'],'summary':c['summary'],'input':c['input'],'output':c['output'],'stage':c['stage'],'stageNote':c['stageNote'],'diseases':c['diseases'],'modality':c['modality'],'nodeIds':mids+ds,'url':'https://alexbiotech.github.io/cgt-atlas/#therapy='+c['id'],'sources':c['sources'],'pros':c['pros'],'cons':c['cons']})
-am={'protein':'tech-ai-structure-design','genomics':'tech-ai-genomics','singlecell':'tech-virtual-cell-foundation','drug':'tech-ai-smallmol-rna','imaging':'tech-ai-imaging'}
+am={'protein':'tech-ai-structure-design','genomics':'tech-ai-genomics','singlecell':'tech-virtual-cell-foundation','drug':'tech-ai-smallmol-rna','imaging':'tech-ai-imaging','clinical':'tech-clinical-ai','research-tools':'tech-research-agents'}
 for a in ai:
  id=am[a['category']];nd[id]['studyIds'].append(a['id']);evidence.append({'id':a['id'],'collection':'ai','title':a['shortTitle'],'fullTitle':a['title'],'summary':a['summary'],'input':a['input'],'output':a['output'],'stage':a['evidence'],'stageNote':a['venue']+' '+str(a['year']),'diseases':a.get('tasks',[]),'nodeIds':[id],'url':'https://alexbiotech.github.io/ai-bio-atlas/#study='+a['id'],'sources':[{'title':a['title'],'url':a['url'],'kind':'paper'}],'pros':a['pros'],'cons':a['cons']})
 for n in nodes:
@@ -63,4 +63,7 @@ if curation_file.exists():
 fields_file=P/'src/data/curation-node-fields.json'
 if fields_file.exists():
  for id,fields in json.loads(fields_file.read_text()).items():nd[id].update(fields)
+for n in nodes:
+ for rid in n['relations']:
+  if n['id'] not in nd[rid]['relations']:nd[rid]['relations'].append(n['id'])
 P.joinpath('src/data/nodes.json').write_text(json.dumps(nodes,ensure_ascii=False,indent=2));P.joinpath('src/data/evidence.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2));P.joinpath('src/data/categories.json').write_text(json.dumps([{'id':x['id'],'name':x['short_label'],'color':x['color_hex']} for x in orig['pillars']],ensure_ascii=False,indent=2));W.joinpath('reviews/biomed-new-nodes.json').write_text(json.dumps([{'id':n['id'],'kind':n['kind'],'title':n['title'],'summary':n['summary'],'input':n['input'],'output':n['output'],'pros':n['pros'],'cons':n['cons'],'evidenceNote':n['evidenceNote']} for n in nodes],ensure_ascii=False,indent=2));print('nodes',len(nodes),'references',sum(len(n['references']) for n in nodes),'evidence',len(evidence));print(collections.Counter(n['kind'] for n in nodes))

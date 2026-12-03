@@ -57,7 +57,7 @@
         "mx": 190,
         "my": 470,
         "role": "长期判断",
-        "explanation": "疾病缓解、免疫组成变化和长期耐受是不同问题。"
+        "explanation": "疾病缓解、免疫组成变化和长期耐受是不同问题。短期炎症改善不能替代长期耐受证据。"
       }
     ],
     "edges": [
@@ -98,16 +98,6 @@
         "kind": "inhibits",
         "label": "限制自身反应",
         "explanation": "耐受在概念上限制针对自身成分的反应，不表示患者已获永久耐受。",
-        "curve": 0,
-        "mcurve": 0
-      },
-      {
-        "id": "outcome",
-        "source": "tissue",
-        "target": "tolerance",
-        "kind": "association",
-        "label": "需长期随访",
-        "explanation": "短期炎症改善不能替代长期耐受证据。",
         "curve": 0,
         "mcurve": 0
       }
