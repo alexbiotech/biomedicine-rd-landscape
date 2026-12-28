@@ -33,7 +33,7 @@ def main():
    r.update(title=src['shortTitle'],fullTitle=src['title'],summary=src['summary'],input=src['input'],output=src['output'],stage=src['evidence'],stageNote=src['venue']+' '+str(src['year']),diseases=src.get('tasks',[]),sources=[{'title':src['title'],'url':src['url'],'kind':{'preprint':'preprint','resource':'resource','conference':'conference'}.get(src['evidence'],'paper')}],pros=src['pros'],cons=src['cons'])
    if src.get('sourceUrl') and src['sourceUrl']!=src['url']:r['sources'].append({'title':'Metadata / primary source','url':src['sourceUrl'],'kind':'metadata'})
   # Preserve identifiers and the population or time window attached to each outcome.
-  extras={'trialIds':src.get('trialIds'),'outcomes':src.get('outcomes')} if key=='cgt' else {name:src.get(name) for name in ('doi','pmid','publicationDate')}
+  extras={'trialIds':src.get('trialIds'),'outcomes':src.get('outcomes')} if key=='cgt' else {name:src.get(name) for name in ('doi','pmid','publicationDate','authors','citationTitle','citationDate','citationVersion')}
   extras['addedAt']=src.get('coverageAddedAt') if key=='ai' else src.get('addedAt')
   for name,value in extras.items():
    if value:r[name]=value

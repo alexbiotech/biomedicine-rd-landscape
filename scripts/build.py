@@ -18,6 +18,8 @@ for e in evidence:
  assert e['nodeIds'] and set(e['nodeIds'])<=byid.keys(),e['id']
  assert len(e['nodeIds'])==len(set(e['nodeIds'])), e['id']
  assert all(re.fullmatch(r'NCT[0-9]{8}',t) for t in e.get('trialIds',[])),e['id']
+ if e['collection']=='ai' and e['stage']!='resource':
+  assert e.get('authors') and all(e['authors']) and e['fullTitle'],e['id']
  if e.get('pmid'):assert str(e['pmid']).isdecimal(),e['id']
  for outcome in e.get('outcomes',[]):
   assert all(outcome[k] for k in ('label','value','scope','source')) and outcome['source'].startswith('https://'),e['id']
@@ -57,7 +59,7 @@ for uid,reading in readings.items():
   assert all(example[field] for field in ('label','figure','context','meaning','sourceUrl')),uid
   example['refIndex']=sources.index(example.pop('sourceUrl'))
 index=[{k:v for k,v in n.items() if k not in ['references','cgIds','studyIds']}|{'referenceCount':len(n['references']),'cgCount':sum(e['collection']=='cgt' and n['id'] in e['nodeIds'] for e in evidence),'studyCount':sum(e['collection']=='ai' and n['id'] in e['nodeIds'] for e in evidence),'depthCount':len(depth_by.get(n['id'],{}).get('products',[])),'lateCount':len(late_by.get(n['id'],[]))} for n in nodes]
-compact=[{k:v for k,v in e.items() if k in ['id','collection','title','summary','stage','stageNote','nodeIds','url','pmid','doi','trialIds','outcomes','addedAt','publicationDate']} for e in evidence]
+compact=[{k:v for k,v in e.items() if k in ['id','collection','title','summary','stage','stageNote','nodeIds','url','pmid','doi','trialIds','outcomes','addedAt','publicationDate','fullTitle','authors','citationTitle','citationDate','citationVersion']} for e in evidence]
 write('data/index.json',index)
 if (ROOT/'src/data/evidence-provenance.json').exists():write('data/evidence-provenance.json',json.loads((ROOT/'src/data/evidence-provenance.json').read_text()))
 cgt_by={e['id']:e for e in evidence if e['collection']=='cgt'}

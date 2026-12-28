@@ -63,15 +63,34 @@ const evidenceScopes={
  trial:{name:'关联注册号',matches:e=>e.trialIds?.length},
  pmid:{name:'含 PMID',matches:e=>e.pmid}
 };
-const termText=s=>String(s||'').normalize('NFKC').toLowerCase().trim();
+const termText=s=>String(s||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().trim();
 function matchText(fields,query){
- const terms=termText(query).replace(/https?:\/\/(?:dx\.)?doi\.org\/|\b(?:doi|pmid|nct)(?:\s*:\s*|\s+)/g,'').split(/\s+/);
+ const terms=termText(query).replace(/https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/?/g,'$1').replace(/https?:\/\/(?:dx\.)?doi\.org\/|\b(?:doi|pmid|nct)(?:\s*:\s*|\s+)/g,'').split(/\s+/);
  const text=termText(fields.filter(Boolean).join(' '));
  return terms.every(t=>text.includes(t));
 }
+function authorFilter(e,q){
+ const match=q.match(/^(?:作者|author)\s*[:：]\s*(.*)$/i);
+ if(match){
+  const raw=match[1].trim(),exact=/^".*"$/.test(raw);
+  const term=termText(exact?raw.slice(1,-1):raw);
+  return (e.authors||[]).some(name=>exact?termText(name)===term:termText(name).includes(term));
+ }
+ return matchText([e.id,e.title,e.fullTitle,e.citationTitle,e.summary,e.stageNote,e.doi,e.pmid,e.publicationDate,e.citationDate,
+     ...(e.authors||[]),...(e.trialIds||[]),...e.nodeIds.map(id=>byId[id]?.title)],q);
+}
+function authorInfo(e){
+ if(!e.authors?.length)return '';
+ const title=e.citationTitle||e.fullTitle||e.title;
+ const names=e.authors.map(name=>`<a href="${href({view:'evidence',q:'作者:"'+name+'"'})}">${esc(name)}</a>`);
+ return `<details class="evidence-authors"><summary>${esc(e.authors[0])}${names.length>1?' 等 · '+names.length+' 个署名':''}</summary>
+   ${title!==e.title?`<p lang="en">${esc(title)}</p>`:''}
+   <div>${names.join('')}</div></details>`;
+}
+
 function evidenceCard(e){
  const terms=(e.nodeIds||[]).map(id=>byId[id]).filter(Boolean);
- const stamp=e.publicationDate||'';
+ const stamp=e.citationVersion?'v'+e.citationVersion+' · '+e.citationDate:e.publicationDate||'';
  const values=e.outcomes?.length?`<details class="endpoint-values"><summary>定量终点 · ${e.outcomes.length}</summary>
    ${e.outcomes.map(o=>`<div><strong>${esc(o.label)} · ${esc(o.value)}</strong><p>${esc(o.scope)}</p>
    <a href="${esc(o.source)}" target="_blank" rel="noopener noreferrer">原始来源 ↗</a></div>`).join('')}</details>`:'';
@@ -79,7 +98,7 @@ function evidenceCard(e){
   <div class="badge-row"><span class="tag ${e.collection==='ai'?'purple':'green'}">${e.collection==='ai'?'AI × Bio':'CGT'}</span>
   <span class="tag ${e.stage==='preclinical'||e.stage==='preprint'?'amber':''}">${esc(STAGES[e.stage]||e.stage)}</span>
   ${stamp?`<span class="small">${esc(stamp)}</span>`:''}</div>
-  <h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><p class="small">${esc(e.stageNote)}</p>
+  <h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><p class="small">${esc(e.stageNote)}</p>${authorInfo(e)}
   ${values}
   ${terms.length?`<div class="topic-trail">${terms.map(n=>`<a href="${href({view:'atlas',node:n.id})}">${esc(n.title)}</a>`).join('')}</div>`:''}
   <div class="source-links">
@@ -92,7 +111,7 @@ function evidenceCard(e){
 function evidenceExport(rows,type){
  const entries=rows.map(e=>({...e,topics:e.nodeIds.map(id=>byId[id]?.title||id)}));
  if(type==='json')return download('biomed-evidence.json',JSON.stringify(entries,null,2),'application/json;charset=utf-8');
- const keys=['collection','id','title','stage','stageNote','summary','topics','publicationDate','pmid','doi','trialIds','outcomes','addedAt','url'];
+ const keys=['collection','id','title','fullTitle','authors','stage','stageNote','summary','topics','publicationDate','citationTitle','citationDate','citationVersion','pmid','doi','trialIds','outcomes','addedAt','url'];
  const cell=value=>{
   let s=Array.isArray(value)?value.map(x=>typeof x==='object'?JSON.stringify(x):x).join(' | '):String(value??'');
   if(/^\s*[=+@-]/.test(s))s="'"+s;
@@ -166,17 +185,16 @@ async function evidenceView(s,token){
   (!scope||scope.matches(e))&&(!s.topic||e.nodeIds.includes(s.topic))&&
   (!linked.length||e.nodeIds.some(id=>linked.includes(id)))&&
   (!via.length||e.nodeIds.some(id=>via.includes(id)))&&
-  (!s.q||matchText([e.id,e.title,e.summary,e.stageNote,e.doi,e.pmid,e.publicationDate,
-      ...(e.trialIds||[]),...e.nodeIds.map(id=>byId[id]?.title)],s.q))
+  (!s.q||authorFilter(e,s.q))
  ).sort((a,b)=>String(b.addedAt||'').localeCompare(a.addedAt||'')||
-              String(b.publicationDate||'').localeCompare(a.publicationDate||''));
+              String(b.citationDate||b.publicationDate||'').localeCompare(a.citationDate||a.publicationDate||''));
  const countPages=Math.max(1,Math.ceil(found.length/24)),page=Math.min(s.page,countPages);
  const options=(values,selected)=>Object.entries(values).map(([k,v])=>`<option value="${esc(k)}" ${selected===k?'selected':''}>${esc(v)}</option>`).join('');
  const scopeLabels=Object.fromEntries(Object.entries(evidenceScopes).map(([k,v])=>[k,v.name]));
  $('#app').innerHTML=`<main class="page-wide" id="main">
   <div class="index-heading"><h1>证据索引</h1>${topicLinks()}</div>
   <form class="filterbar evidence-filter" id="evidence-filter">
-   <div><label for="evidence-query">项目、研究或编号</label><input type="search" id="evidence-query" value="${esc(s.q)}" placeholder="名称、主题、PMID、DOI、NCT"></div>
+   <div><label for="evidence-query">项目、研究或编号</label><input type="search" id="evidence-query" value="${esc(s.q)}" placeholder="名称、作者、PMID、DOI、NCT"></div>
    <div><label for="collection">资料集合</label><select id="collection"><option value="">全部资料</option>${options({cgt:'细胞与基因治疗',ai:'AI × Bio 研究'},s.collection)}</select></div>
    <div><label for="stage">证据阶段 / 类型</label><select id="stage"><option value="">全部类型</option>${options(STAGES,s.stage)}</select></div>
    <div><label for="evidence-scope">收录范围</label><select id="evidence-scope"><option value="">不限范围</option>${options(scopeLabels,s.scope)}</select></div>

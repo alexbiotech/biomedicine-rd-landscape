@@ -11,7 +11,7 @@
 
 105 个主题节点覆盖 44 条治疗路线、31 个技术平台、14 个生物机制和 16 个疾病视角。证据索引连接 507 条 CGT 记录和 550 条 AI × Bio 记录。近期进展收录 38 条，深层阅读共 513 条线索。
 
-- `#view=evidence&scope=new` 显示最近一次跨站更新收录的项目。可按关联主题、集合和类型筛选，也可检索 PMID、DOI 或 NCT 编号。导出 JSON 或 CSV 包含全部筛选结果。
+- `#view=evidence&scope=new` 显示最近一次跨站更新收录的项目。可按关联主题、集合和类型筛选，也可按论文题名、作者、PMID、DOI 或 NCT 编号检索。选择作者名可查看相同署名的研究。导出 JSON 或 CSV 包含全部筛选结果。
 - `#view=evidence&scope=outcomes` 展开定量终点。数值须和各自的人群、观察窗口、对照与出处一同解读。
 - `#view=atlas&node=tech-clinical-endpoints` 和另外五个主题提供可切换的原文解读。引用位置在构建时由来源网址定位。
 - `#view=updates&item=focus-cgt-zenddmya` 打开单条进展，`#view=updates&topic=tech-model-validation` 查看某一主题的全部进展。

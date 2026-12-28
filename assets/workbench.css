@@ -120,3 +120,9 @@
  .filterbar select{padding-inline:4px}
  .site-header{padding-inline:10px}
 }
+
+.evidence-authors{margin:5px 0 10px;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.evidence-authors summary{color:#295c68;cursor:pointer;padding:5px 0}
+.evidence-authors p{margin:4px 0 6px;font-size:15px;line-height:1.45}
+.evidence-authors>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 15px;padding:6px 2px;max-height:220px;overflow-y:auto}
+.evidence-authors>div a{overflow-wrap:anywhere;max-width:100%;padding:4px 0;color:#216d70}
