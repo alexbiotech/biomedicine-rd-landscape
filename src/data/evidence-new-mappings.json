@@ -666,5 +666,419 @@
     "bio-central-dogma-rna",
     "dis-oncology-solid",
     "dis-hepatic"
+  ],
+  "ai:protein-rfdpoly": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-na-mpnn": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-rfdiffusion3": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:gen-rhoagent": [
+    "tech-ai-genomics",
+    "tech-research-agents",
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:gen-compass": [
+    "tech-ai-genomics",
+    "na-aptamer-ncrna"
+  ],
+  "ai:tools-compass-mcp": [
+    "tech-ai-genomics",
+    "tech-research-agents"
+  ],
+  "ai:gen-evo2-icl": [
+    "tech-ai-genomics"
+  ],
+  "ai:gen-bolero": [
+    "tech-ai-genomics",
+    "tech-omics-singlecell"
+  ],
+  "ai:sc-devo": [
+    "tech-virtual-cell-foundation",
+    "tech-omics-singlecell"
+  ],
+  "ai:protein-antigen": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-germinal-multi": [
+    "tech-ai-structure-design"
+  ],
+  "ai:drug-agent-lnp": [
+    "tech-ai-smallmol-rna",
+    "tech-lnp-nanoparticle"
+  ],
+  "ai:tools-heuristic-learning": [
+    "tech-research-agents",
+    "tech-model-validation"
+  ],
+  "ai:tools-life-zip": [
+    "tech-research-agents",
+    "tech-model-validation"
+  ],
+  "ai:gen-context-length": [
+    "tech-ai-genomics",
+    "tech-model-validation"
+  ],
+  "ai:gen-gfmbench": [
+    "tech-ai-genomics",
+    "tech-model-validation"
+  ],
+  "ai:gen-scdeepvariant": [
+    "tech-ai-genomics",
+    "tech-omics-singlecell"
+  ],
+  "ai:gen-grn-evidence": [
+    "tech-ai-genomics",
+    "tech-virtual-cell-foundation",
+    "tech-model-validation"
+  ],
+  "ai:gen-rna-primitives": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:gen-pandora": [
+    "tech-ai-genomics",
+    "tech-omics-singlecell"
+  ],
+  "ai:sc-study-provenance": [
+    "tech-virtual-cell-foundation",
+    "tech-omics-singlecell",
+    "tech-model-validation"
+  ],
+  "ai:sc-schlc": [
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-heimdall": [
+    "tech-virtual-cell-foundation",
+    "tech-model-validation"
+  ],
+  "ai:sc-fusemap": [
+    "tech-spatial-omics",
+    "tech-omics-singlecell",
+    "tech-virtual-cell-foundation"
+  ],
+  "ai:sc-tinydense": [
+    "tech-omics-singlecell",
+    "tech-model-validation"
+  ],
+  "ai:sc-paired-inference": [
+    "tech-omics-singlecell",
+    "tech-model-validation"
+  ],
+  "ai:protein-proteinchat": [
+    "tech-ai-structure-design"
+  ],
+  "ai:protein-homology-splits": [
+    "tech-ai-structure-design",
+    "tech-model-validation"
+  ],
+  "ai:protein-riepair": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-dynaallo": [
+    "tech-ai-structure-design",
+    "tech-structural-biology"
+  ],
+  "ai:protein-dm-nmr": [
+    "tech-structural-biology"
+  ],
+  "ai:protein-fantasia-chestnut": [
+    "tech-ai-structure-design",
+    "tech-model-validation"
+  ],
+  "ai:protein-cyp2d6-clearance": [
+    "tech-ai-structure-design",
+    "tech-ai-smallmol-rna",
+    "tech-ai-genomics"
+  ],
+  "ai:imaging-cytology-transfer": [
+    "tech-ai-imaging",
+    "tech-digital-pathology",
+    "tech-model-validation"
+  ],
+  "ai:imaging-wsi-recurrence": [
+    "tech-ai-imaging",
+    "tech-digital-pathology",
+    "dis-oncology-solid"
+  ],
+  "ai:imaging-cryoet-slabs": [
+    "tech-ai-imaging",
+    "tech-structural-biology"
+  ],
+  "ai:imaging-globeready": [
+    "tech-ai-imaging",
+    "tech-clinical-ai",
+    "dis-ophthalmology"
+  ],
+  "ai:imaging-brain-anomaly": [
+    "tech-ai-imaging",
+    "tech-model-validation",
+    "dis-cns"
+  ],
+  "ai:drug-mcff-ddie": [
+    "tech-ai-smallmol-rna",
+    "tech-model-validation"
+  ],
+  "ai:drug-specmol": [
+    "tech-ai-smallmol-rna",
+    "tech-structural-biology"
+  ],
+  "ai:drug-ada-prediction": [
+    "prot-mab",
+    "tech-model-validation",
+    "tech-clinical-endpoints"
+  ],
+  "ai:drug-drugchat": [
+    "tech-ai-smallmol-rna"
+  ],
+  "ai:drug-organoid-transfer": [
+    "tech-organoids-pdx",
+    "tech-virtual-cell-foundation",
+    "tech-ai-smallmol-rna",
+    "dis-oncology-solid"
+  ],
+  "ai:drug-mosq-labels": [
+    "tech-ai-smallmol-rna",
+    "tech-model-validation"
+  ],
+  "ai:imaging-cin-signatures": [
+    "tech-digital-pathology",
+    "tech-ai-imaging",
+    "tech-biomarker-companion-dx",
+    "dis-oncology-solid"
+  ],
+  "ai:clinical-ecg-scaling": [
+    "tech-clinical-ai",
+    "tech-model-validation",
+    "dis-cardiovascular"
+  ],
+  "ai:clinical-report-extraction": [
+    "tech-clinical-ai",
+    "tech-evidence-extraction",
+    "tech-model-validation"
+  ],
+  "ai:clinical-pcavision": [
+    "tech-clinical-ai",
+    "tech-clinical-endpoints",
+    "tech-ai-imaging",
+    "dis-oncology-solid"
+  ],
+  "ai:clinical-spikenet2": [
+    "tech-clinical-ai",
+    "tech-model-validation",
+    "tech-clinical-endpoints",
+    "dis-cns"
+  ],
+  "ai:clinical-moa-idh1": [
+    "tech-clinical-ai",
+    "tech-digital-pathology",
+    "tech-evidence-extraction",
+    "dis-oncology-solid",
+    "dis-cns"
+  ],
+  "ai:tools-variantscape": [
+    "tech-evidence-extraction",
+    "tech-research-agents",
+    "tech-biomarker-companion-dx",
+    "dis-oncology-solid"
+  ],
+  "ai:tools-scivisagentbench": [
+    "tech-research-agents",
+    "tech-model-validation"
+  ],
+  "ai:tools-el-agente-grafico": [
+    "tech-research-agents",
+    "tech-lab-automation-closedloop"
+  ],
+  "ai:tools-medical-agent-evidence": [
+    "tech-research-agents",
+    "tech-clinical-ai",
+    "tech-clinical-endpoints",
+    "tech-model-validation"
+  ],
+  "ai:tools-ophthalmic-code": [
+    "tech-research-agents",
+    "tech-ai-imaging",
+    "tech-model-validation",
+    "dis-ophthalmology"
+  ],
+  "cgt:oncology-intismeran": [
+    "na-mrna-circrna",
+    "dis-oncology-solid",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:metabolic-mrna-3927": [
+    "na-mrna-circrna",
+    "dis-metabolic",
+    "dis-rare-genetic"
+  ],
+  "cgt:gene-editing-mp-be": [
+    "na-gene-editing",
+    "dis-rare-genetic"
+  ],
+  "cgt:oncology-apn-mrna-cart": [
+    "cell-in-vivo-car",
+    "na-mrna-circrna",
+    "dis-oncology-heme"
+  ],
+  "cgt:immune-dopg-lnp-ms": [
+    "na-mrna-circrna",
+    "tech-lnp-nanoparticle",
+    "dis-autoimmune",
+    "dis-cns"
+  ],
+  "cgt:musculo-darc1-capsid": [
+    "tech-nonviral-bio-carriers",
+    "dis-musculoskeletal",
+    "dis-rare-genetic"
+  ],
+  "cgt:cardiovascular-sarna-vegf": [
+    "na-mrna-circrna",
+    "dis-cardiovascular"
+  ],
+  "cgt:cgt-zenddmya": [
+    "cell-car-t",
+    "dis-oncology-heme",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-wm04-otof": [
+    "na-viral-gene-therapy",
+    "dis-otology",
+    "dis-rare-genetic",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-atsn101-lca": [
+    "na-viral-gene-therapy",
+    "dis-ophthalmology",
+    "dis-rare-genetic",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-reflect-lhon": [
+    "na-viral-gene-therapy",
+    "dis-ophthalmology",
+    "dis-rare-genetic",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-admsc-dkd": [
+    "cell-msc",
+    "dis-renal",
+    "dis-metabolic",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-ukt-cart19-ms": [
+    "cell-car-t",
+    "dis-autoimmune",
+    "dis-cns",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-jy231-dlbcl": [
+    "cell-in-vivo-car",
+    "dis-oncology-heme",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-mt027-mt026-hgg": [
+    "cell-car-t",
+    "dis-cns",
+    "dis-oncology-solid",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-thiscart19a-all": [
+    "cell-car-t",
+    "dis-oncology-heme",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-trovo-cel-asct": [
+    "cell-car-t",
+    "cell-hsc-transplant",
+    "dis-oncology-heme",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-imc002-gi": [
+    "cell-car-t",
+    "dis-oncology-solid",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-07981090": [
+    "cell-stem-ipsc",
+    "dis-cns"
+  ],
+  "cgt:cgt-07986160": [
+    "cell-msc",
+    "dis-cns"
+  ],
+  "cgt:cgt-07987369": [
+    "cell-msc",
+    "dis-cardiovascular"
+  ],
+  "cgt:cgt-07989228": [
+    "dis-cns",
+    "tech-clinical-endpoints"
+  ],
+  "cgt:cgt-07993401": [
+    "na-gene-editing",
+    "dis-metabolic",
+    "dis-rare-genetic"
+  ],
+  "cgt:cgt-07994363": [
+    "dis-musculoskeletal",
+    "dis-cardiovascular",
+    "dis-rare-genetic"
+  ],
+  "cgt:cgt-07990112": [
+    "cell-tissue-engineering",
+    "dis-cns"
+  ],
+  "cgt:cgt-08011874": [
+    "na-viral-gene-therapy",
+    "dis-ophthalmology",
+    "dis-metabolic"
+  ],
+  "cgt:cgt-08016502": [
+    "cell-car-nk",
+    "dis-autoimmune"
+  ],
+  "cgt:cgt-08011666": [
+    "dis-cardiovascular"
+  ],
+  "cgt:cgt-08008559": [
+    "cell-unmodified-effector",
+    "dis-oncology-solid",
+    "dis-musculoskeletal"
+  ],
+  "cgt:cgt-07988799": [
+    "cell-antigen-presenting",
+    "dis-oncology-solid"
+  ],
+  "cgt:cgt-07977372": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:cgt-08015670": [
+    "cell-tcr-star-til",
+    "dis-oncology-solid"
+  ],
+  "cgt:cgt-07965763": [
+    "dis-cns",
+    "dis-rare-genetic"
+  ],
+  "cgt:cgt-08013980": [
+    "cell-car-t",
+    "dis-oncology-solid",
+    "dis-hepatic"
+  ],
+  "cgt:cgt-07976423": [
+    "dis-cns"
+  ],
+  "cgt:cgt-08005478": [
+    "cell-tcr-star-til",
+    "dis-cns",
+    "dis-oncology-solid"
   ]
 }

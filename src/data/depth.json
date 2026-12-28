@@ -1408,7 +1408,7 @@
             "title": "Alofisel",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=immune-alofisel",
             "stage": "historical",
-            "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。 日本2021年曾获许可，官方产品页现列停销通知；欧洲许可撤回、日本停供与日本法律许可状态分别理解。"
+            "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。 日本2021年曾获许可，官方产品页现列停销通知；欧洲许可撤回、日本停供计划与日本法律许可状态分别理解。"
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
@@ -1453,7 +1453,7 @@
             "title": "UP421",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-up421",
             "stage": "clinical",
-            "stageNote": "仅按NCT06239636登记：Early Phase 1，状态为招募中（记录更新2024-12-11）；不代表整个项目全球最高阶段。"
+            "stageNote": "NCT06239636 登记为Early Phase 1，进行中，不再招募。登记更新于 2026-12-04。"
           }
         ],
         "scope": "2025年论文为单例早期观察，另有2026年随访通信；原代供者胰岛不能写成iPSC来源，也不能由单例推断普遍安全或长期治愈。",
@@ -1606,10 +1606,10 @@
         "cgtLinks": [
           {
             "id": "neuro-clin-anpd001-0",
-            "title": "ANPD001",
+            "title": "Sasineprocel（ANPD001）",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=neuro-clin-anpd001-0",
             "stage": "clinical",
-            "stageNote": "仅对应NCT06344026注册研究：Phase 1，状态为受邀入组；最后公开更新2026-12-01。不据此推定全球批准或整个项目的商业状态。"
+            "stageNote": "仅对应NCT06344026注册研究：Phase 1，状态为受邀入组；最后公开更新2026-12-01。不据此推定全球批准或整个项目的商业状态。 另有 III 期 INSPIRE-PD（NCT08001721），2026-12-17 首次公开，登记为招募中。"
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
@@ -6750,7 +6750,7 @@
             "title": "VERVE-102",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-verve-102",
             "stage": "clinical",
-            "stageNote": "仅按NCT06164730登记：Phase 1，状态为招募中（记录更新2026-09-02）；不代表整个项目全球最高阶段。"
+            "stageNote": "NCT06164730 登记为Phase 1，招募中。登记更新于 2026-12-09。"
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
@@ -6842,10 +6842,10 @@
         "cgtLinks": [
           {
             "id": "coverage-nct07748403",
-            "title": "PM577：Wilson病先导编辑研究",
+            "title": "PM577a：Wilson病体内先导编辑研究",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=coverage-nct07748403",
             "stage": "clinical",
-            "stageNote": "仅按NCT07748403：Phase 1/Phase 2，招募中（登记更新2026-11-30）。这不是项目全球最高阶段或全部地区状态。"
+            "stageNote": "NCT07748403：Phase 1/Phase 2，招募中（登记更新2026-12-28）。Prime Medicine 于2026年10月宣布首位患者已接受 PM577a 给药；登记与公司公告都不提供人体纠正效率或疗效结果。初步临床数据尚未在本条来源中公布。"
           }
         ],
         "scope": "登记为Wilson病I/II期、单次静脉LNP递送的体内prime editing，主要终点是安全性。2026-10-05公司宣布首位患者给药；尚无公开疗效，初步数据预计2027年。首次给药不是疗效证明。",
@@ -7006,7 +7006,7 @@
             "title": "VERVE-101",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=systemic-verve-101",
             "stage": "clinical",
-            "stageNote": "仅按NCT05398029登记：Phase 1，状态为已完成（记录更新2025-05-08）；不代表整个项目全球最高阶段。"
+            "stageNote": "NCT05398029 登记为Phase 1，已完成。登记更新于 2026-12-28。"
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
@@ -7123,7 +7123,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "gene-editing-mp-be",
+            "title": "MP-BE：错配编程 ADAR 碱基编辑",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=gene-editing-mp-be",
+            "stage": "preclinical",
+            "stageNote": "本卡限定 Nature Biotechnology 2026-12-08 论文中的细胞研究；不是已进入人体的治疗产品。"
+          }
+        ],
         "scope": "MP-ABE内源位点最高32.9%，胞嘧啶编辑最高约3%。细胞功能恢复不是人体治疗证据。",
         "reviewedSources": [],
         "sourceDate": "2026-12-08",
@@ -7458,7 +7466,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "oncology-intismeran",
+            "title": "intismeran autogene（mRNA-4157 / V940）联合 pembrolizumab",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=oncology-intismeran",
+            "stage": "clinical",
+            "stageNote": "III期 INTerpath-001 已发表；FDA 于2026-12-22受理并给予优先审评，PDUFA 目标日 2027-06-28。优先审评不是批准。登记 NCT05933577 最近一次公开更新仍为2025-09-24，结果以 NEJM 与公司公告为准。"
+          }
+        ],
         "scope": "INTerpath-001：1,137人，中位随访24.6个月，24个月RFS 82.2%对70.0%，DMFS 88.5%对80.2%。FDA于2026-12-22给予优先审评，PDUFA 2027-06-28。中期总生存未跨过预设边界。优先审评不是批准。",
         "sourceDate": "2026-12-17",
         "sourceDateKind": "论文发表",
@@ -7562,7 +7578,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "metabolic-mrna-3927",
+            "title": "mRNA-3927：丙酸血症细胞内蛋白替代",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=metabolic-mrna-3927",
+            "stage": "clinical",
+            "stageNote": "开放标签 Paramount 注册性研究已报 topline；公司称开始准备申报。截至资料日期尚未批准。登记 NCT04159103 最近公开更新为2026-01-22，topline 以2026-12-24公司公告为准。"
+          }
+        ],
         "scope": "2026年开放标签注册研究公司口径：约12个月代谢失代偿事件减少54%，相关住院减少52%。比较对象是同一批患者用药前时期；24人队列；完整数据未公布。2024年论文是更早的剂量探索，不能与这两个百分比直接对比。",
         "sourceDate": "2026-12-24",
         "sourceDateKind": "公司结果公布",
@@ -7729,7 +7753,15 @@
           "verifiedMetadata": true
         },
         "primarySources": [],
-        "cgtLinks": [],
+        "cgtLinks": [
+          {
+            "id": "cardiovascular-sarna-vegf",
+            "title": "m5C 优化 saRNA：心梗后心脏修复研究",
+            "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=cardiovascular-sarna-vegf",
+            "stage": "preclinical",
+            "stageNote": "本卡限定 Nature Biomedical Engineering 2026-12-21 论文中的动物研究；不是已批准的心脏 RNA 治疗。"
+          }
+        ],
         "scope": "小鼠同剂量荧光素酶表达高31.5倍；VEGF saRNA改善心梗后动物心功能。不是人体治疗证据。",
         "reviewedSources": [],
         "sourceDate": "2026-12-21",
@@ -9429,7 +9461,7 @@
             "title": "AMT-130",
             "url": "https://alexbiotech.github.io/cgt-atlas/#therapy=neuro-clin-amt-130-0",
             "stage": "clinical",
-            "stageNote": "仅对应NCT04120493注册研究：Phase 1/Phase 2，状态为进行中、不再招募；最后公开更新2026-11-30。不据此推定全球批准或整个项目的商业状态。"
+            "stageNote": "仅对应NCT04120493注册研究：Phase 1/Phase 2，状态为进行中、不再招募；最后公开更新2026-11-30。不据此推定全球批准或整个项目的商业状态。 另有 III 期 NCT08000239，2026-12-17 首次公开，尚未招募。"
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"

@@ -7383,7 +7383,9 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "drug-ada-prediction"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -17238,7 +17240,13 @@
       }
     ],
     "evidenceNote": "2026年III期黑色素瘤研究显示intismeran联合pembrolizumab改善无复发生存，但中期总生存未跨过预设边界，且当时仍属审评而非批准。mRNA-3927的注册研究为开放标签自身对照，54%与52%不能按随机对照解读。动物saRNA结果不能外推为人体心衰治疗。",
-    "cgIds": [],
+    "cgIds": [
+      "oncology-intismeran",
+      "metabolic-mrna-3927",
+      "oncology-apn-mrna-cart",
+      "immune-dopg-lnp-ms",
+      "cardiovascular-sarna-vegf"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -18062,7 +18070,8 @@
       "na-mrna-circrna",
       "na-rna-editing",
       "na-sirna",
-      "na-viral-gene-therapy"
+      "na-viral-gene-therapy",
+      "tech-clinical-endpoints"
     ],
     "references": [
       {
@@ -18946,7 +18955,9 @@
       "coverage-paper-10-1056-nejmoa2509807",
       "coverage-paper-10-1056-nejmoa2309915",
       "coverage-paper-10-1056-nejmoa2600931",
-      "coverage2-nct04819841"
+      "coverage2-nct04819841",
+      "gene-editing-mp-be",
+      "cgt-07993401"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
@@ -19807,7 +19818,8 @@
       "prot-recombinant-cytokine",
       "sm-rna-targeting",
       "phys-fus-bbb",
-      "phys-neuromod-bci"
+      "phys-neuromod-bci",
+      "tech-clinical-endpoints"
     ],
     "references": [
       {
@@ -21014,7 +21026,11 @@
       "coverage-collategene",
       "coverage-paper-10-1056-nejmoa2412392",
       "coverage2-nct06900049",
-      "coverage2-nct06695026"
+      "coverage2-nct06695026",
+      "cgt-wm04-otof",
+      "cgt-atsn101-lca",
+      "cgt-reflect-lhon",
+      "cgt-08011874"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -21071,7 +21087,9 @@
       "prot-extracellular-degrader",
       "prot-mab",
       "prot-nanobody-scaffold",
-      "sm-cytotoxic"
+      "sm-cytotoxic",
+      "tech-clinical-endpoints",
+      "cell-car-nk"
     ],
     "references": [
       {
@@ -21733,7 +21751,14 @@
       "coverage-paper-10-1056-nejmoa2408771",
       "coverage-paper-10-1038-s41591-025-03495-z",
       "coverage2-nct06917742",
-      "coverage2-nct06539338"
+      "coverage2-nct06539338",
+      "cgt-zenddmya",
+      "cgt-ukt-cart19-ms",
+      "cgt-mt027-mt026-hgg",
+      "cgt-thiscart19a-all",
+      "cgt-trovo-cel-asct",
+      "cgt-imc002-gi",
+      "cgt-08013980"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
@@ -22522,7 +22547,9 @@
       "coverage-nct07439796",
       "coverage-paper-10-1126-science-abm0594",
       "coverage2-nct06917742",
-      "coverage2-nct06539338"
+      "coverage2-nct06539338",
+      "oncology-apn-mrna-cart",
+      "cgt-jy231-dlbcl"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -23502,7 +23529,10 @@
       "coverage2-nct06218914",
       "coverage2-10-1126-science-adv7378",
       "coverage2-10-1182-blood-2013-03-490565",
-      "coverage2-nct03907852"
+      "coverage2-nct03907852",
+      "cgt-07977372",
+      "cgt-08015670",
+      "cgt-08005478"
     ],
     "studyIds": [
       "protein-tcr-esm"
@@ -24369,7 +24399,8 @@
       "neuro-approved-vyznova",
       "neuro-preclin-auditory-cells-0",
       "systemic-reactpaper",
-      "coverage-paper-10-1038-s41591-026-04525-0"
+      "coverage-paper-10-1038-s41591-026-04525-0",
+      "cgt-07981090"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -26111,7 +26142,8 @@
       "coverage-jelrix",
       "coverage-chondrocelect",
       "coverage-nct03513939",
-      "coverage-nct04399239"
+      "coverage-nct04399239",
+      "cgt-07990112"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -34868,7 +34900,8 @@
       "additional-zemcelpro",
       "additional-hpc-cord-blood-family",
       "immune-paper-10-1001-jama-2018-18743",
-      "neuro-clin-fbx-101-0"
+      "neuro-clin-fbx-101-0",
+      "cgt-trovo-cel-asct"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -35004,7 +35037,10 @@
       "systemic-nephstrom",
       "systemic-aether",
       "systemic-realist",
-      "systemic-startards"
+      "systemic-startards",
+      "cgt-admsc-dkd",
+      "cgt-07986160",
+      "cgt-07987369"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -35110,7 +35146,8 @@
       "oncology-nct00678119",
       "oncology-nct06172634",
       "oncology-nct00045968",
-      "oncology-nct02546102"
+      "oncology-nct02546102",
+      "cgt-07988799"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -35137,7 +35174,8 @@
     "relations": [
       "bio-cancer-immunity-cycle",
       "tech-cell-manufacturing",
-      "dis-oncology-heme"
+      "dis-oncology-heme",
+      "cell-car-nk"
     ],
     "references": [
       {
@@ -35165,7 +35203,8 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [
-      "oncology-ebvallo"
+      "oncology-ebvallo",
+      "cgt-08008559"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -36266,7 +36305,9 @@
     ],
     "evidenceNote": "RFDpoly、RhoAgent与COMPASS分别推进RNA结构设计、功能RNA迭代和非编码序列编目。识别或设计成功不等于临床作用。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "gen-compass"
+    ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
   },
@@ -36303,7 +36344,8 @@
       "na-mrna-circrna",
       "na-rna-editing",
       "na-aptamer-ncrna",
-      "tech-research-agents"
+      "tech-research-agents",
+      "tech-model-validation"
     ],
     "references": [
       {
@@ -36883,7 +36925,15 @@
       "drug-plinder",
       "drug-interformer",
       "drug-surfdock",
-      "drug-drugclip-science"
+      "drug-drugclip-science",
+      "gen-rhoagent",
+      "drug-agent-lnp",
+      "protein-cyp2d6-clearance",
+      "drug-mcff-ddie",
+      "drug-specmol",
+      "drug-drugchat",
+      "drug-organoid-transfer",
+      "drug-mosq-labels"
     ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -36928,7 +36978,8 @@
       "phys-radiotherapy",
       "na-mrna-circrna",
       "na-aptamer-ncrna",
-      "tech-research-agents"
+      "tech-research-agents",
+      "tech-model-validation"
     ],
     "references": [
       {
@@ -37489,7 +37540,19 @@
       "protein-foldseek",
       "protein-foldmason",
       "protein-phase-grammar-2026",
-      "protein-tcr-esm"
+      "protein-tcr-esm",
+      "protein-rfdpoly",
+      "protein-na-mpnn",
+      "protein-rfdiffusion3",
+      "protein-antigen",
+      "protein-germinal-multi",
+      "gen-rna-primitives",
+      "protein-proteinchat",
+      "protein-homology-splits",
+      "protein-riepair",
+      "protein-dynaallo",
+      "protein-fantasia-chestnut",
+      "protein-cyp2d6-clearance"
     ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -37523,7 +37586,9 @@
       "mic-lbp-microbiome",
       "phys-neuromod-bci",
       "phys-digital-hybrid",
-      "tech-research-agents"
+      "tech-research-agents",
+      "tech-spatial-omics",
+      "tech-model-validation"
     ],
     "references": [
       {
@@ -38150,7 +38215,14 @@
       "sc-x-cell",
       "sc-perturbgen",
       "sc-rhaister",
-      "sc-scdiffusion"
+      "sc-scdiffusion",
+      "sc-devo",
+      "gen-grn-evidence",
+      "sc-study-provenance",
+      "sc-schlc",
+      "sc-heimdall",
+      "sc-fusemap",
+      "drug-organoid-transfer"
     ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -38199,7 +38271,8 @@
       "mic-lbp-microbiome",
       "mic-oncolytic-virus",
       "tech-ai-genomics",
-      "tech-ai-imaging"
+      "tech-ai-imaging",
+      "tech-spatial-omics"
     ],
     "references": [
       {
@@ -39284,7 +39357,15 @@
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
     "studyIds": [
-      "sc-tahoe100m"
+      "sc-tahoe100m",
+      "gen-bolero",
+      "sc-devo",
+      "gen-scdeepvariant",
+      "gen-pandora",
+      "sc-study-provenance",
+      "sc-fusemap",
+      "sc-tinydense",
+      "sc-paired-inference"
     ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -40519,7 +40600,16 @@
     "cgIds": [],
     "studyIds": [
       "protein-foldseek",
-      "protein-foldmason"
+      "protein-foldmason",
+      "protein-rfdpoly",
+      "protein-na-mpnn",
+      "protein-rfdiffusion3",
+      "gen-rna-primitives",
+      "protein-riepair",
+      "protein-dynaallo",
+      "protein-dm-nmr",
+      "imaging-cryoet-slabs",
+      "drug-specmol"
     ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
@@ -44606,7 +44696,10 @@
       "phys-digital-hybrid",
       "na-aptamer-ncrna",
       "tech-ai-imaging",
-      "tech-clinical-ai"
+      "tech-clinical-ai",
+      "tech-digital-pathology",
+      "tech-clinical-endpoints",
+      "tech-evidence-extraction"
     ],
     "references": [
       {
@@ -45294,7 +45387,10 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "imaging-cin-signatures",
+      "tools-variantscape"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -46185,7 +46281,9 @@
     ],
     "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
     "cgIds": [],
-    "studyIds": [],
+    "studyIds": [
+      "drug-organoid-transfer"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -48929,8 +49027,12 @@
       }
     ],
     "evidenceNote": "2026年研究分别讨论阴离子脂质对免疫原性的调节、耐热固态配方，以及离子化脂质比较。这些结果来自配方实验或动物模型，组织信号与人体治疗窗口仍需分开评价。",
-    "cgIds": [],
-    "studyIds": [],
+    "cgIds": [
+      "immune-dopg-lnp-ms"
+    ],
+    "studyIds": [
+      "drug-agent-lnp"
+    ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
   },
@@ -49606,7 +49708,9 @@
       }
     ],
     "evidenceNote": "重组Arc衣壳可在小鼠肌肉递送Cas9并报告最高18%外显子跳跃。这是临床前递送证据，不是人体基因编辑结果。",
-    "cgIds": [],
+    "cgIds": [
+      "musculo-darc1-capsid"
+    ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -55667,7 +55771,8 @@
     "cgIds": [],
     "studyIds": [
       "tools-coscientist-cmu",
-      "tools-labos"
+      "tools-labos",
+      "tools-el-agente-grafico"
     ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -55696,7 +55801,8 @@
       "na-gene-editing",
       "na-rna-editing",
       "tech-omics-singlecell",
-      "na-aptamer-ncrna"
+      "na-aptamer-ncrna",
+      "tech-model-validation"
     ],
     "references": [
       {
@@ -55885,7 +55991,18 @@
       "gen-deepsomatic",
       "gen-princeton-methylation",
       "gen-seal",
-      "gen-dnaberts"
+      "gen-dnaberts",
+      "gen-rhoagent",
+      "gen-compass",
+      "tools-compass-mcp",
+      "gen-evo2-icl",
+      "gen-bolero",
+      "gen-context-length",
+      "gen-gfmbench",
+      "gen-scdeepvariant",
+      "gen-grn-evidence",
+      "gen-pandora",
+      "protein-cyp2d6-clearance"
     ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
@@ -55914,7 +56031,9 @@
       "tech-biomarker-companion-dx",
       "dis-oncology-solid",
       "dis-ophthalmology",
-      "tech-clinical-ai"
+      "tech-clinical-ai",
+      "tech-spatial-omics",
+      "tech-digital-pathology"
     ],
     "references": [
       {
@@ -56088,7 +56207,15 @@
       "imaging-unet",
       "imaging-hipt",
       "imaging-sish",
-      "imaging-madeleine"
+      "imaging-madeleine",
+      "imaging-cytology-transfer",
+      "imaging-wsi-recurrence",
+      "imaging-cryoet-slabs",
+      "imaging-globeready",
+      "imaging-brain-anomaly",
+      "imaging-cin-signatures",
+      "clinical-pcavision",
+      "tools-ophthalmic-code"
     ],
     "sourceSnapshot": "2026-12-02",
     "reviewedAt": "2026-12-02"
@@ -56275,7 +56402,9 @@
       "tech-lnp-nanoparticle",
       "tech-cell-manufacturing",
       "tech-isotope-radiochemistry",
-      "tech-synbio-circuits"
+      "tech-synbio-circuits",
+      "tech-spatial-omics",
+      "cell-car-nk"
     ],
     "references": [
       {
@@ -57022,7 +57151,9 @@
       "bio-bbb-neurovascular",
       "bio-host-microbiome",
       "bio-innate-sensing",
-      "bio-proteostasis-ups"
+      "bio-proteostasis-ups",
+      "tech-digital-pathology",
+      "tech-evidence-extraction"
     ],
     "references": [
       {
@@ -57195,9 +57326,25 @@
       "coverage2-nct03907852",
       "coverage2-nct04806464",
       "coverage2-nct07446322",
-      "coverage2-nct06695026"
+      "coverage2-nct06695026",
+      "oncology-intismeran",
+      "cgt-mt027-mt026-hgg",
+      "cgt-imc002-gi",
+      "cgt-08008559",
+      "cgt-07988799",
+      "cgt-07977372",
+      "cgt-08015670",
+      "cgt-08013980",
+      "cgt-08005478"
     ],
-    "studyIds": [],
+    "studyIds": [
+      "imaging-wsi-recurrence",
+      "drug-organoid-transfer",
+      "imaging-cin-signatures",
+      "clinical-pcavision",
+      "clinical-moa-idh1",
+      "tools-variantscape"
+    ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
   },
@@ -57246,7 +57393,9 @@
       "cell-hsc-transplant",
       "cell-unmodified-effector",
       "bio-dna-damage-repair",
-      "bio-epigenetic-chromatin"
+      "bio-epigenetic-chromatin",
+      "tech-clinical-endpoints",
+      "cell-car-nk"
     ],
     "references": [
       {
@@ -57365,7 +57514,12 @@
       "coverage-nct06528301",
       "coverage-paper-10-1056-nejmoa2408771",
       "coverage2-nct06539338",
-      "coverage2-10-1182-blood-2013-03-490565"
+      "coverage2-10-1182-blood-2013-03-490565",
+      "oncology-apn-mrna-cart",
+      "cgt-zenddmya",
+      "cgt-jy231-dlbcl",
+      "cgt-thiscart19a-all",
+      "cgt-trovo-cel-asct"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57420,7 +57574,8 @@
       "phys-digital-hybrid",
       "cell-msc",
       "na-aptamer-ncrna",
-      "bio-receptor-signaling"
+      "bio-receptor-signaling",
+      "cell-car-nk"
     ],
     "references": [
       {
@@ -57576,7 +57731,10 @@
       "coverage-nct06919354",
       "coverage-nct07473154",
       "coverage-paper-10-1038-s41591-025-03899-x",
-      "coverage2-nct06917742"
+      "coverage2-nct06917742",
+      "immune-dopg-lnp-ms",
+      "cgt-ukt-cart19-ms",
+      "cgt-08016502"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
@@ -57726,7 +57884,11 @@
       "systemic-fabryhsc",
       "coverage-nct06919354",
       "coverage-nct07748403",
-      "coverage-nct03513939"
+      "coverage-nct03513939",
+      "metabolic-mrna-3927",
+      "cgt-admsc-dkd",
+      "cgt-07993401",
+      "cgt-08011874"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-11-28",
@@ -57917,9 +58079,23 @@
       "coverage-nct06980948",
       "coverage-paper-10-1038-s41591-026-04525-0",
       "coverage-paper-10-1126-scitranslmed-aay9056",
-      "coverage2-10-1126-science-ado7082"
+      "coverage2-10-1126-science-ado7082",
+      "immune-dopg-lnp-ms",
+      "cgt-ukt-cart19-ms",
+      "cgt-mt027-mt026-hgg",
+      "cgt-07981090",
+      "cgt-07986160",
+      "cgt-07989228",
+      "cgt-07990112",
+      "cgt-07965763",
+      "cgt-07976423",
+      "cgt-08005478"
     ],
-    "studyIds": [],
+    "studyIds": [
+      "imaging-brain-anomaly",
+      "clinical-spikenet2",
+      "clinical-moa-idh1"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -58062,9 +58238,15 @@
       "coverage-paper-10-1056-nejmoa2412392",
       "coverage-paper-10-1126-science-abm0594",
       "coverage-paper-10-1038-s41591-025-03508-x",
-      "coverage2-10-1038-s41587-025-02838-y"
+      "coverage2-10-1038-s41587-025-02838-y",
+      "cardiovascular-sarna-vegf",
+      "cgt-07987369",
+      "cgt-07994363",
+      "cgt-08011666"
     ],
-    "studyIds": [],
+    "studyIds": [
+      "clinical-ecg-scaling"
+    ],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
   },
@@ -58294,7 +58476,16 @@
       "coverage-paper-10-1056-nejmoa2600931",
       "coverage-paper-10-1056-nejmoa2412392",
       "coverage2-nct04819841",
-      "coverage2-nct06900049"
+      "coverage2-nct06900049",
+      "metabolic-mrna-3927",
+      "gene-editing-mp-be",
+      "musculo-darc1-capsid",
+      "cgt-wm04-otof",
+      "cgt-atsn101-lca",
+      "cgt-reflect-lhon",
+      "cgt-07993401",
+      "cgt-07994363",
+      "cgt-07965763"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
@@ -58331,7 +58522,8 @@
       "cell-stem-ipsc",
       "phys-pdt-sdt-ttfields",
       "na-aptamer-ncrna",
-      "tech-ai-imaging"
+      "tech-ai-imaging",
+      "tech-clinical-endpoints"
     ],
     "references": [
       {
@@ -58438,9 +58630,15 @@
       "neuro-clin-rpe-ipsc-1",
       "coverage-nct06467344",
       "coverage-nct06623279",
-      "coverage-paper-10-1056-nejmoa2309915"
+      "coverage-paper-10-1056-nejmoa2309915",
+      "cgt-atsn101-lca",
+      "cgt-reflect-lhon",
+      "cgt-08011874"
     ],
-    "studyIds": [],
+    "studyIds": [
+      "imaging-globeready",
+      "tools-ophthalmic-code"
+    ],
     "sourceSnapshot": "2026-11-28",
     "reviewedAt": "2026-12-02"
   },
@@ -58529,7 +58727,8 @@
     "relations": [
       "na-viral-gene-therapy",
       "na-gene-editing",
-      "cell-stem-ipsc"
+      "cell-stem-ipsc",
+      "tech-clinical-endpoints"
     ],
     "references": [
       {
@@ -58607,7 +58806,8 @@
       "neuro-clin-ak-otof-0",
       "neuro-clin-sens-501-0",
       "neuro-preclin-auditory-cells-0",
-      "coverage-nct04399239"
+      "coverage-nct04399239",
+      "cgt-wm04-otof"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -58827,7 +59027,10 @@
       "coverage-jelrix",
       "coverage-chondrocelect",
       "coverage-nct06907875",
-      "coverage2-nct06900049"
+      "coverage2-nct06900049",
+      "musculo-darc1-capsid",
+      "cgt-07994363",
+      "cgt-08008559"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -58907,7 +59110,8 @@
       "systemic-renaissancekidney",
       "systemic-nephstrom",
       "systemic-reactpaper",
-      "systemic-pre-kidney-organoid-vascularization"
+      "systemic-pre-kidney-organoid-vascularization",
+      "cgt-admsc-dkd"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-02",
@@ -59134,7 +59338,8 @@
       "coverage-nct06671093",
       "coverage-nct07200193",
       "coverage2-nct04806464",
-      "coverage2-nct06695026"
+      "coverage2-nct06695026",
+      "cgt-08013980"
     ],
     "studyIds": [],
     "sourceSnapshot": "2026-12-28",
@@ -59161,7 +59366,11 @@
     "relations": [
       "tech-ai-imaging",
       "tech-biomarker-companion-dx",
-      "phys-digital-hybrid"
+      "phys-digital-hybrid",
+      "tech-digital-pathology",
+      "tech-model-validation",
+      "tech-clinical-endpoints",
+      "tech-evidence-extraction"
     ],
     "references": [
       {
@@ -59220,7 +59429,14 @@
       "clinical-medhelm",
       "clinical-ehr-foundations-review",
       "clinical-healthbench",
-      "clinical-healthbench-professional"
+      "clinical-healthbench-professional",
+      "imaging-globeready",
+      "clinical-ecg-scaling",
+      "clinical-report-extraction",
+      "clinical-pcavision",
+      "clinical-spikenet2",
+      "clinical-moa-idh1",
+      "tools-medical-agent-evidence"
     ],
     "sourceSnapshot": "2026-12-03",
     "reviewedAt": "2026-12-03"
@@ -59247,7 +59463,8 @@
       "tech-lab-automation-closedloop",
       "tech-ai-smallmol-rna",
       "tech-virtual-cell-foundation",
-      "tech-ai-structure-design"
+      "tech-ai-structure-design",
+      "tech-evidence-extraction"
     ],
     "references": [
       {
@@ -59325,8 +59542,502 @@
       "tools-openscientist",
       "tools-coscientist-cmu",
       "tools-chemcrow",
-      "tools-labos"
+      "tools-labos",
+      "gen-rhoagent",
+      "tools-compass-mcp",
+      "tools-heuristic-learning",
+      "tools-life-zip",
+      "tools-variantscape",
+      "tools-scivisagentbench",
+      "tools-el-agente-grafico",
+      "tools-medical-agent-evidence",
+      "tools-ophthalmic-code"
     ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "tech-spatial-omics",
+    "kind": "technology",
+    "title": "空间组学与组织定位",
+    "subtitle": "Spatial omics",
+    "group": "discovery",
+    "summary": "解离单细胞资料描述细胞表达，空间测量保留组织坐标。把两者对齐后，可以估计哪些细胞状态可能位于某个区域。不同平台的一个点可能对应一个细胞，也可能包含多个细胞。",
+    "input": "保留位置的分子测量、参考单细胞表达与组织区域标注",
+    "output": "细胞或点位的区域标签、邻域组成与未直接测得的表达估计",
+    "pros": [
+      "连接组织位置和分子特征，便于研究相邻区域差异",
+      "能在不同切片或平台之间比较局部细胞状态"
+    ],
+    "cons": [
+      "多个位置可能与同一表达谱相容，映射结果未必唯一",
+      "点位混合与组织覆盖差异可能被误读成细胞间相互作用"
+    ],
+    "question": "完全留出一张切片或一个供者，哪些空间模式还能由独立测量复现？",
+    "relations": [
+      "tech-omics-singlecell",
+      "tech-ai-imaging",
+      "tech-virtual-cell-foundation",
+      "tech-digital-pathology",
+      "tech-model-validation",
+      "bio-cancer-immunity-cycle"
+    ],
+    "references": [
+      {
+        "id": "linked-sc-fusemap",
+        "title": "An agentic AI spatial molecular foundation model of the brain",
+        "url": "https://doi.org/10.1038/s41592-026-03322-4",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "小鼠脑多图谱整合、空间表达估计与区域映射。",
+        "identifier": "sc-fusemap",
+        "doi": "10.1038/s41592-026-03322-4",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-sc-tangram",
+        "title": "Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram",
+        "url": "https://doi.org/10.1038/s41592-021-01264-7",
+        "year": 2021,
+        "type": "期刊原始研究",
+        "scope": "单细胞表达与空间位置的映射。",
+        "identifier": "sc-tangram",
+        "doi": "10.1038/s41592-021-01264-7",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-sc-nicheformer",
+        "title": "Nicheformer: a foundation model for single-cell and spatial omics",
+        "url": "https://doi.org/10.1038/s41592-025-02814-z",
+        "year": 2025,
+        "type": "期刊原始研究",
+        "scope": "联合解离和空间资料的表示学习。",
+        "identifier": "sc-nicheformer",
+        "doi": "10.1038/s41592-025-02814-z",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "FuseMap 汇合 434 张小鼠脑切片。约 1,860 万个细胞或空间点描述的是测量规模，不能据此推算独立动物数。",
+    "cgIds": [],
+    "studyIds": [
+      "sc-fusemap"
+    ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "tech-digital-pathology",
+    "kind": "technology",
+    "title": "数字病理与切片级预测",
+    "subtitle": "Digital pathology",
+    "group": "discovery",
+    "summary": "一位患者可以贡献多张切片，一张切片又可分成许多图块。图块表示经汇总后才得到切片或患者层面的判断。对复发、分子特征和病理分类，应分别确定参照。",
+    "input": "组织切片或细胞学图像、患者标识与独立的病理、分子或随访参照",
+    "output": "切片或患者级评分、跨中心表现及与分子测量的关联",
+    "pros": [
+      "能对照图块特征与汇总方式各自的影响",
+      "可按癌种、制片来源和验证队列分层查看误差"
+    ],
+    "cons": [
+      "同一患者的图块分散在训练和测试集合中会高估泛化能力",
+      "模型关注区域未必对应病因，预测的分子状态仍需独立测量"
+    ],
+    "question": "改用患者级划分，固定分型和随访窗口后，模型能否在新医院保持辨别力与校准？",
+    "relations": [
+      "tech-ai-imaging",
+      "tech-spatial-omics",
+      "tech-model-validation",
+      "tech-biomarker-companion-dx",
+      "tech-clinical-ai",
+      "dis-oncology-solid"
+    ],
+    "references": [
+      {
+        "id": "linked-imaging-wsi-recurrence",
+        "title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts",
+        "url": "https://doi.org/10.1016/j.labinv.2026.106191",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "两组鳞癌患者的切片汇总与复发预测。",
+        "identifier": "imaging-wsi-recurrence",
+        "doi": "10.1016/j.labinv.2026.106191",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-imaging-cin-signatures",
+        "title": "AI-based prediction of chromosomal instability signatures from routine histopathology across multiple cancer types",
+        "url": "https://doi.org/10.1016/j.prp.2026.156778",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "组织学图像与拷贝数特征的跨队列关联。",
+        "identifier": "imaging-cin-signatures",
+        "doi": "10.1016/j.prp.2026.156778",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-imaging-cytology-transfer",
+        "title": "A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification",
+        "url": "https://doi.org/10.1109/tbme.2026.3766486",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "细胞学图像的小样本评测，数据粒度与全切片不同。",
+        "identifier": "imaging-cytology-transfer",
+        "doi": "10.1109/tbme.2026.3766486",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "跨队列相关性变化小也可能意味着两个队列的相关性都很弱。应同时读出绝对关联强度与变化量。",
+    "cgIds": [],
+    "studyIds": [
+      "imaging-cytology-transfer",
+      "imaging-wsi-recurrence",
+      "imaging-cin-signatures",
+      "clinical-moa-idh1"
+    ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "tech-model-validation",
+    "kind": "technology",
+    "title": "模型验证与数据重叠",
+    "subtitle": "Model evaluation and generalization",
+    "group": "discovery",
+    "summary": "预测新细胞、新供者、新医院和新分子家族是不同问题。评测的独立单位应与使用场景一致。还要检查预训练是否看过测试对象、近邻或标签。",
+    "input": "明确的目标人群或任务、数据来源、预训练清单、参照方法与留出集",
+    "output": "分层误差、与简单方法的性能差、迁移范围和不确定性",
+    "pros": [
+      "将训练信息重叠与真实迁移区分开来",
+      "同一输入下的简单模型有助估计复杂方法带来的增量"
+    ],
+    "cons": [
+      "预训练清单缺失时无法排除隐性重叠",
+      "分组留出可能同时改变任务难度与样本构成"
+    ],
+    "question": "若按实际应用中的新对象划分数据，模型相对基线的优势还剩多少？",
+    "relations": [
+      "tech-ai-genomics",
+      "tech-virtual-cell-foundation",
+      "tech-ai-smallmol-rna",
+      "tech-ai-structure-design",
+      "tech-digital-pathology",
+      "tech-spatial-omics",
+      "tech-clinical-ai",
+      "tech-clinical-endpoints",
+      "tech-evidence-extraction"
+    ],
+    "references": [
+      {
+        "id": "linked-sc-study-provenance",
+        "title": "Study Provenance and Evaluation Sensitivity in Single-Cell Foundation Model Benchmarks",
+        "url": "https://doi.org/10.1002/advs.79375",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "供者与研究来源重叠、指标选择和基线配置。",
+        "identifier": "sc-study-provenance",
+        "doi": "10.1002/advs.79375",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-protein-homology-splits",
+        "title": "Homology leakage inflates performance on a protein functional-class benchmark",
+        "url": "https://doi.org/10.1142/s0219720026500174",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "蛋白功能分类在不同同源划分下的比较。",
+        "identifier": "protein-homology-splits",
+        "doi": "10.1142/s0219720026500174",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-drug-mosq-labels",
+        "title": "Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction",
+        "url": "https://doi.org/10.1093/bioinformatics/btag934",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "预训练标签暴露与等规模对照。",
+        "identifier": "drug-mosq-labels",
+        "doi": "10.1093/bioinformatics/btag934",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "单细胞研究来源、蛋白同源性和药敏标签暴露是三种不同的重叠。研究清单有交集，只能提示进一步检查样本身份。",
+    "cgIds": [],
+    "studyIds": [
+      "tools-heuristic-learning",
+      "tools-life-zip",
+      "gen-context-length",
+      "gen-gfmbench",
+      "gen-grn-evidence",
+      "sc-study-provenance",
+      "sc-heimdall",
+      "sc-tinydense",
+      "sc-paired-inference",
+      "protein-homology-splits",
+      "protein-fantasia-chestnut",
+      "imaging-cytology-transfer",
+      "imaging-brain-anomaly",
+      "drug-mcff-ddie",
+      "drug-ada-prediction",
+      "drug-mosq-labels",
+      "clinical-ecg-scaling",
+      "clinical-report-extraction",
+      "clinical-spikenet2",
+      "tools-scivisagentbench",
+      "tools-medical-agent-evidence",
+      "tools-ophthalmic-code"
+    ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "tech-clinical-endpoints",
+    "kind": "technology",
+    "title": "临床终点与分析人群",
+    "subtitle": "Clinical endpoints and analysis populations",
+    "group": "discovery",
+    "summary": "一个疗效比例需要同时说明哪些人进入分母、怎样判定事件，以及观察了多久。单臂缓解率、带删失的生存估计和配对诊断差值回答不同的问题。",
+    "input": "入组及分析人群、预设终点、随访窗口、缺失原因和对照信息",
+    "output": "带分母、观察时长和置信区间的结局估计，及可支持的比较",
+    "pros": [
+      "可以追踪入组、治疗和可评价人群之间的差异",
+      "把短期反应、持续时间和长期结局分开解释"
+    ],
+    "cons": [
+      "未进入分析的患者可能与完成随访者不同",
+      "对照和估计方法不同，百分比无法直接排列治疗优劣"
+    ],
+    "question": "如果将未完成评价者计入起始人群，或者延长观察期，结论是否改变？",
+    "relations": [
+      "tech-model-validation",
+      "tech-clinical-ai",
+      "tech-biomarker-companion-dx",
+      "cell-car-t",
+      "cell-car-nk",
+      "na-viral-gene-therapy",
+      "na-gene-editing",
+      "dis-oncology-heme",
+      "dis-ophthalmology",
+      "dis-otology"
+    ],
+    "references": [
+      {
+        "id": "study-cgt-zenddmya-2",
+        "title": "FDA · ZENDDMYA Prescribing Information",
+        "url": "https://www.fda.gov/media/197454/download?attachment",
+        "year": 2026,
+        "type": "监管文件",
+        "scope": "FDA 说明书列出 113 名可评价者与 129 名采集者的总缓解率。",
+        "identifier": "cgt-zenddmya",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-clinical-pcavision",
+        "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+        "url": "https://doi.org/10.1016/j.landig.2026.101076",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "前瞻性、多中心配对诊断研究及预设非劣界值。",
+        "identifier": "clinical-pcavision",
+        "doi": "10.1016/j.landig.2026.101076",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "study-systemic-casgevy-7",
+        "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+        "url": "https://doi.org/10.1038/s41591-026-04802-y",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "镰状细胞病研究的持续 12 个月终点及达标后的随访。",
+        "identifier": "systemic-casgevy",
+        "doi": "10.1038/s41591-026-04802-y",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "study-cgt-reflect-lhon-0",
+        "title": "Five-year benefit of bilateral lenadogene nolparvovec gene therapy for Leber hereditary optic neuropathy",
+        "url": "https://doi.org/10.1093/brain/awag429",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "五年随访中从视力最低点计算的变化。",
+        "identifier": "cgt-reflect-lhon",
+        "doi": "10.1093/brain/awag429",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "iMMagine-1 的两种分母来自同一项研究。PCAVISION 则按配对差值的置信区间判断非劣效。两者需要不同的解释。",
+    "cgIds": [
+      "oncology-intismeran",
+      "cgt-zenddmya",
+      "cgt-wm04-otof",
+      "cgt-atsn101-lca",
+      "cgt-reflect-lhon",
+      "cgt-admsc-dkd",
+      "cgt-ukt-cart19-ms",
+      "cgt-jy231-dlbcl",
+      "cgt-mt027-mt026-hgg",
+      "cgt-thiscart19a-all",
+      "cgt-trovo-cel-asct",
+      "cgt-imc002-gi",
+      "cgt-07989228"
+    ],
+    "studyIds": [
+      "drug-ada-prediction",
+      "clinical-pcavision",
+      "clinical-spikenet2",
+      "tools-medical-agent-evidence"
+    ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "tech-evidence-extraction",
+    "kind": "technology",
+    "title": "文献与报告的证据提取",
+    "subtitle": "Evidence extraction",
+    "group": "discovery",
+    "summary": "从文本中识别疾病、变异与治疗名称只是第一步。要判断一段材料支持什么，还要核对对象、方向、时间和原文位置，尤其要保留否定与不确定表达。",
+    "input": "可追溯的文献摘要、临床文档、术语表及独立参考标注",
+    "output": "带出处的结构化字段、实体关系与需要人工确认的歧义",
+    "pros": [
+      "将不同写法归并到同一概念，方便回到原文检索",
+      "可以按字段区分识别错误、配对错误和语境误读"
+    ],
+    "cons": [
+      "文献共现频率受发表和研究热度影响",
+      "数值、单位与否定词的小错误可能改变整个结论"
+    ],
+    "question": "逐条回读原文时，有多少关联保留了正确的人群、方向与限制？跨医院的罕见写法会怎样影响结果？",
+    "relations": [
+      "tech-clinical-ai",
+      "tech-research-agents",
+      "tech-model-validation",
+      "tech-biomarker-companion-dx",
+      "dis-oncology-solid"
+    ],
+    "references": [
+      {
+        "id": "linked-tools-variantscape",
+        "title": "Variantscape: retrospective study of large language model-based extraction of variant-treatment-cancer associations from published oncology abstracts",
+        "url": "https://doi.org/10.1136/bmjopen-2026-119245",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "抽取并核对变异、治疗和癌种的摘要关系。",
+        "identifier": "tools-variantscape",
+        "doi": "10.1136/bmjopen-2026-119245",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-clinical-report-extraction",
+        "title": "Large Language Model-Based Information Extraction From Medical Documents: Benchmark Study",
+        "url": "https://doi.org/10.2196/92896",
+        "year": 2026,
+        "type": "期刊原始研究",
+        "scope": "200 份模拟分子检测报告的字段提取。",
+        "identifier": "clinical-report-extraction",
+        "doi": "10.2196/92896",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "linked-tools-medical-agent-evidence",
+        "title": "Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation",
+        "url": "https://doi.org/10.2196/112250",
+        "year": 2026,
+        "type": "期刊观点文章",
+        "scope": "观点文章讨论信息在模型间传递时的偏差。",
+        "identifier": "tools-medical-agent-evidence",
+        "doi": "10.2196/112250",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "模拟报告的字段提取分数和摘要关系图中的边数不能相互换算。后者尚需检查研究设计和结果方向。",
+    "cgIds": [],
+    "studyIds": [
+      "clinical-report-extraction",
+      "clinical-moa-idh1",
+      "tools-variantscape"
+    ],
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "cell-car-nk",
+    "kind": "modality",
+    "title": "CAR-NK 细胞治疗",
+    "subtitle": "CAR natural killer cell therapy",
+    "group": "cell-regenerative",
+    "summary": "CAR-NK 以自然杀伤细胞作为效应细胞。读临床研究时需区分细胞来源、疾病、人群与联合治疗背景，分别考察早期缓解、缓解持续时间和不良事件。",
+    "input": "特定研究中的受试者、疾病背景和接受的细胞治疗",
+    "output": "规定时间内的缓解、安全性与后续无进展生存等临床观察",
+    "pros": [
+      "可将早期缓解与后续疾病进展并列分析",
+      "同一注册号下的连续报告可以追踪分析人群的变化"
+    ],
+    "cons": [
+      "小型单臂研究无法证明相对其他细胞治疗的优势",
+      "肿瘤队列的缓解终点无法外推到自身免疫病"
+    ],
+    "question": "早期报告和后续报告是否包含同一批受试者？达到初始缓解的人中有多少在后续随访仍无进展？",
+    "relations": [
+      "cell-car-t",
+      "cell-unmodified-effector",
+      "tech-clinical-endpoints",
+      "dis-oncology-heme",
+      "dis-autoimmune",
+      "bio-cancer-immunity-cycle"
+    ],
+    "references": [
+      {
+        "id": "primary-32023374",
+        "title": "Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32023374/",
+        "year": 2020,
+        "type": "期刊原始研究",
+        "scope": "NCT03056339 的早期 11 人报告。",
+        "identifier": "32023374",
+        "doi": "10.1056/nejmoa1910607",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "primary-38238616",
+        "title": "Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19+ B cell tumors: a phase 1/2 trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38238616/",
+        "year": 2024,
+        "type": "期刊原始研究",
+        "scope": "同一注册号的 37 人分析，报告第 30 天缓解及一年生存。",
+        "identifier": "38238616",
+        "doi": "10.1038/s41591-023-02785-8",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "study-oncology-nct04245722-1",
+        "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
+        "url": "https://doi.org/10.1016/s0140-6736(24)02462-0",
+        "year": 2025,
+        "type": "期刊原始研究",
+        "scope": "FT596 的独立一期研究，包含不同治疗队列。",
+        "identifier": "oncology-nct04245722",
+        "doi": "10.1016/s0140-6736(24)02462-0",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "study-cgt-08016502-0",
+        "title": "ClinicalTrials.gov · NCT08016502",
+        "url": "https://clinicaltrials.gov/study/NCT08016502",
+        "year": 2026,
+        "type": "临床试验登记",
+        "scope": "干燥综合征研究登记，尚未报告结局。",
+        "identifier": "NCT08016502",
+        "doi": "",
+        "verifiedMetadata": true
+      }
+    ],
+    "evidenceNote": "NCT03056339 的两篇论文分别报告 11 人与 37 人，属于同一注册研究，人数不可相加。KN5501 在干燥综合征中的早期登记仍未发布研究结果。",
+    "cgIds": [
+      "cgt-08016502"
+    ],
+    "studyIds": [],
     "sourceSnapshot": "2026-12-28",
     "reviewedAt": "2026-12-28"
   }

@@ -1,16 +1,51 @@
 {
   "dis-infectious": {
-    "evidenceNote": "例证分别来自2022年复发性艰难梭菌感染试验与2023年≥60岁成人RSV疫苗试验：前者评价抗菌治疗后的复发风险，后者评价预防性结局；人群与终点分别解读。"
+    "evidenceNote": "例证分别来自2022年复发性艰难梭菌感染试验与2023年≥60岁成人RSV疫苗试验：前者评价抗菌治疗后的复发风险，后者评价预防性结局；人群与终点分别解读。",
+    "relations": [
+      "bio-innate-sensing",
+      "bio-central-dogma-rna",
+      "bio-host-microbiome",
+      "sm-covalent",
+      "prot-mab",
+      "prot-nanobody-scaffold",
+      "prot-subunit-vaccine",
+      "na-aso",
+      "na-sirna",
+      "na-mrna-circrna",
+      "na-epigenetic-editing",
+      "mic-lbp-microbiome",
+      "mic-phage"
+    ]
   },
   "dis-aging-fibrosis": {
-    "evidenceNote": "人体肺纤维化例证来自2014年以肺功能下降为主要终点的随机试验；衰老细胞例证来自2011年小鼠研究。两者不能合并为人体抗衰老或跨器官疗效证明。"
+    "evidenceNote": "人体肺纤维化例证来自2014年以肺功能下降为主要终点的随机试验；衰老细胞例证来自2011年小鼠研究。两者不能合并为人体抗衰老或跨器官疗效证明。",
+    "relations": [
+      "bio-fibrosis-senescence",
+      "bio-epigenetic-chromatin",
+      "bio-proteostasis-ups",
+      "sm-targeted-inhibitor",
+      "prot-mab",
+      "prot-peptide",
+      "na-mrna-circrna",
+      "na-epigenetic-editing",
+      "cell-car-t",
+      "cell-in-vivo-car",
+      "cell-stem-ipsc",
+      "cell-tissue-engineering",
+      "na-aptamer-ncrna",
+      "bio-neurodegeneration-proteopathy"
+    ]
   },
   "tech-clinical-ai": {
     "group": "discovery",
     "relations": [
       "tech-ai-imaging",
       "tech-biomarker-companion-dx",
-      "phys-digital-hybrid"
+      "phys-digital-hybrid",
+      "tech-digital-pathology",
+      "tech-model-validation",
+      "tech-clinical-endpoints",
+      "tech-evidence-extraction"
     ],
     "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。"
   },
@@ -19,8 +54,106 @@
     "relations": [
       "tech-lab-automation-closedloop",
       "tech-ai-smallmol-rna",
-      "tech-virtual-cell-foundation"
+      "tech-virtual-cell-foundation",
+      "tech-ai-structure-design",
+      "tech-evidence-extraction"
     ],
     "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。"
+  },
+  "tech-spatial-omics": {
+    "group": "discovery",
+    "subtitle": "Spatial omics",
+    "relations": [
+      "tech-omics-singlecell",
+      "tech-ai-imaging",
+      "tech-virtual-cell-foundation",
+      "tech-digital-pathology",
+      "tech-model-validation",
+      "bio-cancer-immunity-cycle"
+    ],
+    "evidenceNote": "FuseMap 汇合 434 张小鼠脑切片。约 1,860 万个细胞或空间点描述的是测量规模，不能据此推算独立动物数。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  "tech-digital-pathology": {
+    "group": "discovery",
+    "subtitle": "Digital pathology",
+    "relations": [
+      "tech-ai-imaging",
+      "tech-spatial-omics",
+      "tech-model-validation",
+      "tech-biomarker-companion-dx",
+      "tech-clinical-ai",
+      "dis-oncology-solid"
+    ],
+    "evidenceNote": "跨队列相关性变化小也可能意味着两个队列的相关性都很弱。应同时读出绝对关联强度与变化量。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  "tech-model-validation": {
+    "group": "discovery",
+    "subtitle": "Model evaluation and generalization",
+    "relations": [
+      "tech-ai-genomics",
+      "tech-virtual-cell-foundation",
+      "tech-ai-smallmol-rna",
+      "tech-ai-structure-design",
+      "tech-digital-pathology",
+      "tech-spatial-omics",
+      "tech-clinical-ai",
+      "tech-clinical-endpoints",
+      "tech-evidence-extraction"
+    ],
+    "evidenceNote": "单细胞研究来源、蛋白同源性和药敏标签暴露是三种不同的重叠。研究清单有交集，只能提示进一步检查样本身份。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  "tech-clinical-endpoints": {
+    "group": "discovery",
+    "subtitle": "Clinical endpoints and analysis populations",
+    "relations": [
+      "tech-model-validation",
+      "tech-clinical-ai",
+      "tech-biomarker-companion-dx",
+      "cell-car-t",
+      "cell-car-nk",
+      "na-viral-gene-therapy",
+      "na-gene-editing",
+      "dis-oncology-heme",
+      "dis-ophthalmology",
+      "dis-otology"
+    ],
+    "evidenceNote": "iMMagine-1 的两种分母来自同一项研究。PCAVISION 则按配对差值的置信区间判断非劣效。两者需要不同的解释。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  "tech-evidence-extraction": {
+    "group": "discovery",
+    "subtitle": "Evidence extraction",
+    "relations": [
+      "tech-clinical-ai",
+      "tech-research-agents",
+      "tech-model-validation",
+      "tech-biomarker-companion-dx",
+      "dis-oncology-solid"
+    ],
+    "evidenceNote": "模拟报告的字段提取分数和摘要关系图中的边数不能相互换算。后者尚需检查研究设计和结果方向。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
+  },
+  "cell-car-nk": {
+    "group": "cell-regenerative",
+    "subtitle": "CAR natural killer cell therapy",
+    "relations": [
+      "cell-car-t",
+      "cell-unmodified-effector",
+      "tech-clinical-endpoints",
+      "dis-oncology-heme",
+      "dis-autoimmune",
+      "bio-cancer-immunity-cycle"
+    ],
+    "evidenceNote": "NCT03056339 的两篇论文分别报告 11 人与 37 人，属于同一注册研究，人数不可相加。KN5501 在干燥综合征中的早期登记仍未发布研究结果。",
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   }
 }

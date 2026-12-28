@@ -2599,6 +2599,61 @@
       "identifier": "NCT04899310",
       "doi": "",
       "verifiedMetadata": false
+    },
+    {
+      "id": "ref-merck-priority-2026",
+      "title": "Merck and Moderna receive U.S. FDA priority review for intismeran autogene plus KEYTRUDA",
+      "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+      "year": 2026,
+      "type": "公司新闻稿",
+      "scope": "2026-12-22：BLA优先审评，PDUFA 2027-06-28。优先审评不是批准。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-onclive-intismeran-2026",
+      "title": "FDA Grants Priority Review to Intismeran/Pembrolizumab in Melanoma",
+      "url": "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma",
+      "year": 2026,
+      "type": "专业媒体",
+      "scope": "转述中期总生存未跨过预设边界，以及停药比例16.6%对9.5%。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-mrna3927-2026-news",
+      "title": "Moderna/Recordati mRNA drug hits the mark in rare disease PA",
+      "url": "https://pharmaphorum.com/news/modernarecordati-mrna-drug-hits-mark-rare-disease-pa",
+      "year": 2026,
+      "type": "专业媒体",
+      "scope": "公司口径：代谢失代偿事件减少54%，相关住院减少52%。正文误写编号不采用。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-mrna3927-bioweek",
+      "title": "Moderna Reports 54% Fewer Metabolic Crises, Measured Against Patients' Own Past Year",
+      "url": "https://bioweek.com/moderna-reports-54-fewer-metabolic-crises-measured-against-patients-own-past-year/",
+      "year": 2026,
+      "type": "专业媒体",
+      "scope": "说明24人开放标签自身对照、完整数据未公布。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-sarna-2026",
+      "title": "Base-optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224010/",
+      "year": 2026,
+      "type": "原始论文",
+      "scope": "已读取摘要：小鼠同剂量表达高31.5倍；心梗后VEGF saRNA改善动物心功能。不是人体证据。",
+      "identifier": "43224010",
+      "doi": "10.1038/s41551-026-01835-z",
+      "verifiedMetadata": true
     }
   ],
   "cell-unmodified-effector": [
@@ -3864,6 +3919,271 @@
       "scope": "对应已公开AI图谱的具体研究；问答、模拟、回顾性数据或研究任务的结论分别解读。",
       "identifier": "tools-coscientist-cmu",
       "doi": "10.1038/s41586-023-06792-0",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-rhoagent-2026-agents",
+      "title": "Programmable functional RNA design with a virtual scientist.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43058249/",
+      "year": 2026,
+      "type": "原始论文",
+      "scope": "闭环设计系统的实验室验证，不是临床结果。",
+      "identifier": "43058249",
+      "doi": "10.1038/s41587-026-03362-3",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-compass-about",
+      "title": "About COMPASS",
+      "url": "https://compass.arcinstitute.org/about",
+      "year": 2026,
+      "type": "研究资源",
+      "scope": "3.76亿条基因间序列、网站簇与MCP说明；对应预印本。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "ref-lifezip-blog",
+      "title": "life.zip: Can tiny programs beat biological foundation models?",
+      "url": "https://weiminwu2000.github.io/blog/life-zip.html",
+      "year": 2026,
+      "type": "作者研究笔记",
+      "scope": "作者自报基准与限制；未独立重跑。",
+      "identifier": "",
+      "doi": "",
+      "verifiedMetadata": true
+    }
+  ],
+  "tech-spatial-omics": [
+    {
+      "id": "linked-sc-fusemap",
+      "title": "An agentic AI spatial molecular foundation model of the brain",
+      "url": "https://doi.org/10.1038/s41592-026-03322-4",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "小鼠脑多图谱整合、空间表达估计与区域映射。",
+      "identifier": "sc-fusemap",
+      "doi": "10.1038/s41592-026-03322-4",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-sc-tangram",
+      "title": "Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram",
+      "url": "https://doi.org/10.1038/s41592-021-01264-7",
+      "year": 2021,
+      "type": "期刊原始研究",
+      "scope": "单细胞表达与空间位置的映射。",
+      "identifier": "sc-tangram",
+      "doi": "10.1038/s41592-021-01264-7",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-sc-nicheformer",
+      "title": "Nicheformer: a foundation model for single-cell and spatial omics",
+      "url": "https://doi.org/10.1038/s41592-025-02814-z",
+      "year": 2025,
+      "type": "期刊原始研究",
+      "scope": "联合解离和空间资料的表示学习。",
+      "identifier": "sc-nicheformer",
+      "doi": "10.1038/s41592-025-02814-z",
+      "verifiedMetadata": true
+    }
+  ],
+  "tech-digital-pathology": [
+    {
+      "id": "linked-imaging-wsi-recurrence",
+      "title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts",
+      "url": "https://doi.org/10.1016/j.labinv.2026.106191",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "两组鳞癌患者的切片汇总与复发预测。",
+      "identifier": "imaging-wsi-recurrence",
+      "doi": "10.1016/j.labinv.2026.106191",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-imaging-cin-signatures",
+      "title": "AI-based prediction of chromosomal instability signatures from routine histopathology across multiple cancer types",
+      "url": "https://doi.org/10.1016/j.prp.2026.156778",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "组织学图像与拷贝数特征的跨队列关联。",
+      "identifier": "imaging-cin-signatures",
+      "doi": "10.1016/j.prp.2026.156778",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-imaging-cytology-transfer",
+      "title": "A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification",
+      "url": "https://doi.org/10.1109/tbme.2026.3766486",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "细胞学图像的小样本评测，数据粒度与全切片不同。",
+      "identifier": "imaging-cytology-transfer",
+      "doi": "10.1109/tbme.2026.3766486",
+      "verifiedMetadata": true
+    }
+  ],
+  "tech-model-validation": [
+    {
+      "id": "linked-sc-study-provenance",
+      "title": "Study Provenance and Evaluation Sensitivity in Single-Cell Foundation Model Benchmarks",
+      "url": "https://doi.org/10.1002/advs.79375",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "供者与研究来源重叠、指标选择和基线配置。",
+      "identifier": "sc-study-provenance",
+      "doi": "10.1002/advs.79375",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-protein-homology-splits",
+      "title": "Homology leakage inflates performance on a protein functional-class benchmark",
+      "url": "https://doi.org/10.1142/s0219720026500174",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "蛋白功能分类在不同同源划分下的比较。",
+      "identifier": "protein-homology-splits",
+      "doi": "10.1142/s0219720026500174",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-drug-mosq-labels",
+      "title": "Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction",
+      "url": "https://doi.org/10.1093/bioinformatics/btag934",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "预训练标签暴露与等规模对照。",
+      "identifier": "drug-mosq-labels",
+      "doi": "10.1093/bioinformatics/btag934",
+      "verifiedMetadata": true
+    }
+  ],
+  "tech-clinical-endpoints": [
+    {
+      "id": "study-cgt-zenddmya-2",
+      "title": "FDA · ZENDDMYA Prescribing Information",
+      "url": "https://www.fda.gov/media/197454/download?attachment",
+      "year": 2026,
+      "type": "监管文件",
+      "scope": "FDA 说明书列出 113 名可评价者与 129 名采集者的总缓解率。",
+      "identifier": "cgt-zenddmya",
+      "doi": "",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-clinical-pcavision",
+      "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+      "url": "https://doi.org/10.1016/j.landig.2026.101076",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "前瞻性、多中心配对诊断研究及预设非劣界值。",
+      "identifier": "clinical-pcavision",
+      "doi": "10.1016/j.landig.2026.101076",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "study-systemic-casgevy-7",
+      "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+      "url": "https://doi.org/10.1038/s41591-026-04802-y",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "镰状细胞病研究的持续 12 个月终点及达标后的随访。",
+      "identifier": "systemic-casgevy",
+      "doi": "10.1038/s41591-026-04802-y",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "study-cgt-reflect-lhon-0",
+      "title": "Five-year benefit of bilateral lenadogene nolparvovec gene therapy for Leber hereditary optic neuropathy",
+      "url": "https://doi.org/10.1093/brain/awag429",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "五年随访中从视力最低点计算的变化。",
+      "identifier": "cgt-reflect-lhon",
+      "doi": "10.1093/brain/awag429",
+      "verifiedMetadata": true
+    }
+  ],
+  "tech-evidence-extraction": [
+    {
+      "id": "linked-tools-variantscape",
+      "title": "Variantscape: retrospective study of large language model-based extraction of variant-treatment-cancer associations from published oncology abstracts",
+      "url": "https://doi.org/10.1136/bmjopen-2026-119245",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "抽取并核对变异、治疗和癌种的摘要关系。",
+      "identifier": "tools-variantscape",
+      "doi": "10.1136/bmjopen-2026-119245",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-clinical-report-extraction",
+      "title": "Large Language Model-Based Information Extraction From Medical Documents: Benchmark Study",
+      "url": "https://doi.org/10.2196/92896",
+      "year": 2026,
+      "type": "期刊原始研究",
+      "scope": "200 份模拟分子检测报告的字段提取。",
+      "identifier": "clinical-report-extraction",
+      "doi": "10.2196/92896",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "linked-tools-medical-agent-evidence",
+      "title": "Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation",
+      "url": "https://doi.org/10.2196/112250",
+      "year": 2026,
+      "type": "期刊观点文章",
+      "scope": "观点文章讨论信息在模型间传递时的偏差。",
+      "identifier": "tools-medical-agent-evidence",
+      "doi": "10.2196/112250",
+      "verifiedMetadata": true
+    }
+  ],
+  "cell-car-nk": [
+    {
+      "id": "primary-32023374",
+      "title": "Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32023374/",
+      "year": 2020,
+      "type": "期刊原始研究",
+      "scope": "NCT03056339 的早期 11 人报告。",
+      "identifier": "32023374",
+      "doi": "10.1056/nejmoa1910607",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "primary-38238616",
+      "title": "Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19+ B cell tumors: a phase 1/2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38238616/",
+      "year": 2024,
+      "type": "期刊原始研究",
+      "scope": "同一注册号的 37 人分析，报告第 30 天缓解及一年生存。",
+      "identifier": "38238616",
+      "doi": "10.1038/s41591-023-02785-8",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "study-oncology-nct04245722-1",
+      "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
+      "url": "https://doi.org/10.1016/s0140-6736(24)02462-0",
+      "year": 2025,
+      "type": "期刊原始研究",
+      "scope": "FT596 的独立一期研究，包含不同治疗队列。",
+      "identifier": "oncology-nct04245722",
+      "doi": "10.1016/s0140-6736(24)02462-0",
+      "verifiedMetadata": true
+    },
+    {
+      "id": "study-cgt-08016502-0",
+      "title": "ClinicalTrials.gov · NCT08016502",
+      "url": "https://clinicaltrials.gov/study/NCT08016502",
+      "year": 2026,
+      "type": "临床试验登记",
+      "scope": "干燥综合征研究登记，尚未报告结局。",
+      "identifier": "NCT08016502",
+      "doi": "",
       "verifiedMetadata": true
     }
   ]

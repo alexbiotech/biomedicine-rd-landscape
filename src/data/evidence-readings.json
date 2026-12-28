@@ -1,0 +1,151 @@
+{
+  "tech-spatial-omics": {
+    "title": "图谱中的一个点代表什么？",
+    "examples": [
+      {
+        "label": "测量规模",
+        "figure": "约 1,860 万",
+        "context": "FuseMap 的细胞或空间点",
+        "meaning": "七份小鼠脑图谱把不同测量单位合在一起。一个空间点可能混合多个细胞的表达，因此这个总数不能当作单细胞数量。",
+        "sourceUrl": "https://doi.org/10.1038/s41592-026-03322-4"
+      },
+      {
+        "label": "位置映射",
+        "figure": "位置权重",
+        "context": "Tangram 的单细胞与空间资料",
+        "meaning": "映射给出某个细胞表达谱与候选位置的对应程度。若两个区域表达相近，同一细胞可能有多个合理位置。",
+        "sourceUrl": "https://doi.org/10.1038/s41592-021-01264-7"
+      },
+      {
+        "label": "邻域预测",
+        "figure": "空间背景",
+        "context": "Nicheformer 的解离细胞",
+        "meaning": "解离后原始坐标已丢失。模型可根据其他空间资料估计周围可能出现的细胞类型，仍需独立切片核对。",
+        "sourceUrl": "https://doi.org/10.1038/s41592-025-02814-z"
+      }
+    ]
+  },
+  "tech-digital-pathology": {
+    "title": "一次验证应当数图块还是数患者？",
+    "examples": [
+      {
+        "label": "复发预测",
+        "figure": "147 人与 132 人",
+        "context": "肺鳞癌与外阴鳞癌队列",
+        "meaning": "复发发生在患者层面。一个患者贡献再多图块也只能增加其形态信息，无法增加独立复发事件数。",
+        "sourceUrl": "https://doi.org/10.1016/j.labinv.2026.106191"
+      },
+      {
+        "label": "外部验证",
+        "figure": "283 人",
+        "context": "CPTAC 验证队列",
+        "meaning": "该研究的 3,855 位 TCGA 患者用于训练和交叉验证。了解外部表现时，应单独报告 CPTAC 的结果和癌种组成。",
+        "sourceUrl": "https://doi.org/10.1016/j.prp.2026.156778"
+      },
+      {
+        "label": "小样本迁移",
+        "figure": "每类 1 至 16 例",
+        "context": "细胞学图像任务",
+        "meaning": "每类用于适配的样本量与独立患者数需要分开报告。来自同一患者的多张图像可能共享制片与病变特征。",
+        "sourceUrl": "https://doi.org/10.1109/tbme.2026.3766486"
+      }
+    ]
+  },
+  "tech-model-validation": {
+    "title": "三个容易混淆的数据重叠层级",
+    "examples": [
+      {
+        "label": "研究来源",
+        "figure": "108 名供者",
+        "context": "单细胞基准",
+        "meaning": "训练清单与测试集可能引用同一项研究。应继续核对供者、样本和单个细胞是否重复，才能判断泄漏范围。",
+        "sourceUrl": "https://doi.org/10.1002/advs.79375"
+      },
+      {
+        "label": "相似对象",
+        "figure": "86.5%",
+        "context": "蛋白分类测试序列",
+        "meaning": "在随机划分下，这一比例的测试序列可在训练集中找到一致性超过 30% 的近邻。这衡量近邻覆盖，不能用作分类正确率。",
+        "sourceUrl": "https://doi.org/10.1142/s0219720026500174"
+      },
+      {
+        "label": "标签可见性",
+        "figure": "ΔR² 0.034",
+        "context": "药敏标签等规模对照",
+        "meaning": "控制样本量后，测试细胞系分箱标签是否在预训练中出现，仍可显著改变性能估计。这个差值仅适用于原文的对照设置。",
+        "sourceUrl": "https://doi.org/10.1093/bioinformatics/btag934"
+      }
+    ]
+  },
+  "tech-clinical-endpoints": {
+    "title": "一项研究，两个总缓解率",
+    "examples": [
+      {
+        "label": "疗效可评价者",
+        "figure": "107 / 113",
+        "context": "约 95% · 95% 置信区间 88.8% 至 98.0%",
+        "meaning": "ZENDDMYA 说明书按独立评审并经 FDA 判定，回答在符合疗效评价条件的人中有多少达到缓解。",
+        "sourceUrl": "https://www.fda.gov/media/197454/download?attachment"
+      },
+      {
+        "label": "所有采集者",
+        "figure": "83%",
+        "context": "129 名采集者 · 95% 置信区间 75.3% 至 89.0%",
+        "meaning": "把观察起点前移至白细胞采集后，分母包括未进入前一分析集的人。这是同一研究中另一种分析口径，两种比例相减无法得到治疗效应。",
+        "sourceUrl": "https://www.fda.gov/media/197454/download?attachment"
+      }
+    ]
+  },
+  "tech-evidence-extraction": {
+    "title": "从共同出现到可核查的证据",
+    "examples": [
+      {
+        "label": "共同提及",
+        "figure": "37,895 篇",
+        "context": "Variantscape 中的文献摘要",
+        "meaning": "变异、癌种与治疗同时出现，只能确定该摘要值得进一步查阅。三者可能分属不同人群，文中也可能报告阴性结果。",
+        "sourceUrl": "https://doi.org/10.1136/bmjopen-2026-119245"
+      },
+      {
+        "label": "文本复核",
+        "figure": "35,224 篇",
+        "context": "模型确认至少一条关联的文献",
+        "meaning": "一篇摘要可能支持多条关联。模型回读原文后形成 44,644 条关系边，计数单位已经从文献变为关系。",
+        "sourceUrl": "https://doi.org/10.1136/bmjopen-2026-119245"
+      },
+      {
+        "label": "字段准确度",
+        "figure": "200 份",
+        "context": "独立的模拟报告研究",
+        "meaning": "这里逐项比较字段与配对参考答案。F1 衡量参考与提取结果是否一致，无法代替对证据方向和临床意义的审核。",
+        "sourceUrl": "https://doi.org/10.2196/92896"
+      }
+    ]
+  },
+  "cell-car-nk": {
+    "title": "同一注册号下的两份临床报告",
+    "examples": [
+      {
+        "label": "早期报告",
+        "figure": "8 / 11",
+        "context": "NCT03056339 · 2020 年",
+        "meaning": "11 名接受治疗的患者中有 8 人缓解，其中 7 人完全缓解。这个分母来自早期报告，不能与后来的扩展分析相加。",
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32023374/"
+      },
+      {
+        "label": "后续分析",
+        "figure": "48.6%",
+        "context": "NCT03056339 · 2024 年",
+        "meaning": "37 人分析报告的第 30 天与第 100 天总缓解率均为 48.6%。相同比例无法证明两个时间点缓解的是同一组患者。",
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38238616/"
+      },
+      {
+        "label": "长期观察",
+        "figure": "32%",
+        "context": "同一 37 人分析的一年无进展生存率",
+        "meaning": "无进展生存还考虑进展或死亡出现的时间。它和固定时点的缓解率衡量不同结局，二者相减没有明确的临床含义。",
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38238616/"
+      }
+    ]
+  }
+}
