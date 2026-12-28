@@ -26,6 +26,7 @@ GitHub Pages 基路径为 `/biomedicine-rd-landscape/`。本地预览时，在�
 - `src/data/nodes.json`：节点正文、关联与来源。
 - `src/data/depth.json`：具体产品、对应引用及分类型主题关联。
 - `src/data/evidence.json`：两个关联图谱的公开记录快照。
+- `src/data/late-2026.json`：2026 年 9–12 月已核对进展、限制与来源。
 - `data/index.json`：轻量首页索引。
 - `data/nodes/`、`data/depth/`：逐节点按需加载的数据。
 - `data/evidence-index.json`：跨站证据索引，进入证据视图后才载入。
@@ -36,7 +37,7 @@ GitHub Pages 基路径为 `/biomedicine-rd-landscape/`。本地预览时，在�
 
 原站 84 节点的引用保留溯源；本轮核对了 PMID 元数据，补充机制原始摘要，重写夸大文案，修正一处勘误/原研究引用。元数据验证不等于逐句医学论断验证。旧版可在 Git 基线 `ee2c0955` 查阅。模型辅助复核须有真实 API 和来源访问记录才可报告，不能称为医学认证。
 
-跨站资料快照截止：2026-12-02。
+跨站资料快照截止：2026-12-02。本图谱自身的晚期 2026 核对截止 2026-12-28，见 `src/data/late-2026.json` 与 `#view=updates`。
 
 ## 同步另外两个图谱
 

@@ -5304,6 +5304,54 @@
         "relation": "相邻治疗路线",
         "role": "比较研究问题，不预设竞争或联合疗效",
         "summary": "识别部分与效应载荷结合，试图把作用集中于目标细胞或组织。最终结果取决于多个组成部分的共同作用。"
+      },
+      {
+        "id": "bio-central-dogma-rna",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "基因信息经过转录、RNA加工和翻译形成蛋白。干预某一层级的结果需要追踪到相关功能。"
+      },
+      {
+        "id": "bio-receptor-signaling",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "受体和胞内信号网络把环境信息转换为细胞反应。抑制单个节点后，其他路径可能改变功能结果。"
+      },
+      {
+        "id": "bio-fibrosis-senescence",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "损伤修复、基质累积和衰老相关细胞状态相互影响。不同器官和疾病阶段可能需要不同解释。"
+      },
+      {
+        "id": "bio-innate-sensing",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "细胞对异常分子信号的识别可启动炎症反应。该过程既可能参与保护，也可能加重疾病。"
+      },
+      {
+        "id": "bio-cardiovascular-lipid",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "脂蛋白代谢影响动脉粥样硬化相关过程。降低标志物的价值需要由心血管事件等结局支持。"
+      },
+      {
+        "id": "bio-neurodegeneration-proteopathy",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "异常蛋白、神经损伤和炎症可相互影响。降低某种病理标志物不等于恢复已经丧失的神经功能。"
+      },
+      {
+        "id": "tech-ai-structure-design",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "利用序列与结构信息估计分子构象或相互作用，并扩展到RNA与核酸–蛋白复合物设计。结构可设计不等于功能或临床活性。"
+      },
+      {
+        "id": "tech-ai-genomics",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "从序列和功能数据估计基因调控、剪接或变异影响。关联预测与致病性判断需要不同层级的证据。"
       }
     ],
     "sourceSnapshot": "2026-11-28",
@@ -6775,8 +6823,8 @@
       },
       {
         "id": "na-gene-editing-example-7",
-        "name": "PM577",
-        "target": "ATP7B 基因致病突变",
+        "name": "PM577a",
+        "target": "ATP7B p.H1069Q",
         "researchContext": "肝豆状核变性",
         "sourceYear": 2026,
         "source": {
@@ -6800,7 +6848,22 @@
             "stageNote": "仅按NCT07748403：Phase 1/Phase 2，招募中（登记更新2026-11-30）。这不是项目全球最高阶段或全部地区状态。"
           }
         ],
-        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
+        "scope": "登记为Wilson病I/II期、单次静脉LNP递送的体内prime editing，主要终点是安全性。2026-10-05公司宣布首位患者给药；尚无公开疗效，初步数据预计2027年。首次给药不是疗效证明。",
+        "sourceDate": "2026-12",
+        "sourceDateKind": "登记与首次给药报道",
+        "reviewedSources": [
+          {
+            "title": "PET report of first patient dosing",
+            "url": "https://www.progress.org.uk/first-patient-receives-prime-editing-therapy-for-wilsons-disease/",
+            "type": "专业媒体",
+            "scope": "转述首次给药；初步临床数据预计2027年。"
+          }
+        ],
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对登记与首次给药报道；不写入疗效。"
+        }
       },
       {
         "id": "na-gene-editing-example-8",
@@ -7041,6 +7104,35 @@
           }
         ],
         "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
+      },
+      {
+        "id": "na-gene-editing-late-2026-mpbe",
+        "name": "MP-BE（错配编程ADAR碱基编辑）",
+        "target": "DNA目标腺嘌呤或胞嘧啶",
+        "researchContext": "HEK293T内源位点及Hurler / TP53剪接位点细胞模型",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-43155168",
+          "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43155168/",
+          "year": 2026,
+          "type": "原始论文",
+          "scope": "已读取摘要；细胞实验。",
+          "identifier": "43155168",
+          "doi": "10.1038/s41587-026-03367-y",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "MP-ABE内源位点最高32.9%，胞嘧啶编辑最高约3%。细胞功能恢复不是人体治疗证据。",
+        "reviewedSources": [],
+        "sourceDate": "2026-12-08",
+        "sourceDateKind": "论文在线",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对本条来源身份、研究对象与证据边界；不是完整医学审查。"
+        }
       }
     ],
     "relationships": [
@@ -7145,6 +7237,96 @@
         "relation": "相邻治疗路线",
         "role": "比较研究问题，不预设竞争或联合疗效",
         "summary": "通过改变免疫细胞的识别功能，研究或治疗特定疾病。CAR-T、CAR-NK和其他细胞来源的证据不能互相替代。"
+      },
+      {
+        "id": "bio-dna-damage-repair",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "不同DNA修复过程可以互相补偿。特定缺陷可改变细胞对另一条修复通路干预的敏感性。"
+      },
+      {
+        "id": "bio-central-dogma-rna",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "基因信息经过转录、RNA加工和翻译形成蛋白。干预某一层级的结果需要追踪到相关功能。"
+      },
+      {
+        "id": "bio-cardiovascular-lipid",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "脂蛋白代谢影响动脉粥样硬化相关过程。降低标志物的价值需要由心血管事件等结局支持。"
+      },
+      {
+        "id": "bio-epigenetic-chromatin",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "染色质调控参与细胞身份和功能状态的维持。状态改变并不自动等同于安全、稳定的组织功能。"
+      },
+      {
+        "id": "bio-innate-sensing",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "细胞对异常分子信号的识别可启动炎症反应。该过程既可能参与保护，也可能加重疾病。"
+      },
+      {
+        "id": "tech-ai-genomics",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "从序列和功能数据估计基因调控、剪接或变异影响。关联预测与致病性判断需要不同层级的证据。"
+      },
+      {
+        "id": "dis-otology",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "听力损失可发生在感受细胞、突触或神经等不同环节。基因型与保留组织功能决定可研究路线。"
+      },
+      {
+        "id": "dis-renal",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "肾脏疾病涉及不同肾单位结构和全身代谢环境，遗传修复、免疫调节和替代治疗目标不同。"
+      },
+      {
+        "id": "dis-hepatic",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "肝脏既是代谢器官也是多种治疗的作用或风险部位，疾病治疗与非目标肝作用需要区分。"
+      },
+      {
+        "id": "cell-in-vivo-car",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "探索在体内改变部分免疫细胞的功能，以减少离体细胞制备需求。"
+      },
+      {
+        "id": "cell-stem-ipsc",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "提供具有目标组织功能的细胞，探索补充损失的生理作用。细胞来源及成熟度需要分别说明。"
+      },
+      {
+        "id": "cell-tcr-star-til",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "TCR-T改变T细胞识别，TIL利用肿瘤来源免疫细胞。两条路线的来源、限制和产品证据不同。"
+      },
+      {
+        "id": "cell-tissue-engineering",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "把细胞、材料或组织结构组合起来，支持局部修复或替代。不同产品的监管类别与活细胞成分不同。"
+      },
+      {
+        "id": "cell-treg-tolerogenic",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "通过调节性细胞或抗原相关方式改变免疫反应，探索疾病控制与保护性免疫的平衡。"
+      },
+      {
+        "id": "na-aso",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "与特定RNA结合，改变其稳定性、加工或剪接。机制和组织可达性取决于具体产品。"
       }
     ],
     "sourceSnapshot": "2026-11-28",
@@ -7277,7 +7459,28 @@
         },
         "primarySources": [],
         "cgtLinks": [],
-        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
+        "scope": "INTerpath-001：1,137人，中位随访24.6个月，24个月RFS 82.2%对70.0%，DMFS 88.5%对80.2%。FDA于2026-12-22给予优先审评，PDUFA 2027-06-28。中期总生存未跨过预设边界。优先审评不是批准。",
+        "sourceDate": "2026-12-17",
+        "sourceDateKind": "论文发表",
+        "reviewedSources": [
+          {
+            "title": "Merck/Moderna FDA priority review release",
+            "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+            "type": "公司新闻稿",
+            "scope": "PDUFA 2027-06-28；优先审评不是批准。"
+          },
+          {
+            "title": "OncLive summary of interim OS and discontinuation",
+            "url": "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma",
+            "type": "专业媒体",
+            "scope": "中期总生存未达标；停用任一研究药物16.6%对9.5%。"
+          }
+        ],
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对III期摘要、优先审评日期与总生存限制。"
+        }
       },
       {
         "id": "na-mrna-circrna-example-7",
@@ -7346,7 +7549,7 @@
         "name": "mRNA-3927",
         "target": "线粒体丙酰辅酶A羧化酶 PCCA & PCCB 双亚基",
         "researchContext": "丙酸血症",
-        "sourceYear": 2024,
+        "sourceYear": 2026,
         "source": {
           "id": "ref-koeberl-2024",
           "title": "Interim analyses of a first-in-human phase 1/2 mRNA trial for propionic acidaemia.",
@@ -7360,7 +7563,28 @@
         },
         "primarySources": [],
         "cgtLinks": [],
-        "scope": "原站具体例子，经措辞整理；研究疾病不等同完整获批标签。产品现状及疗效请核对具体来源。"
+        "scope": "2026年开放标签注册研究公司口径：约12个月代谢失代偿事件减少54%，相关住院减少52%。比较对象是同一批患者用药前时期；24人队列；完整数据未公布。2024年论文是更早的剂量探索，不能与这两个百分比直接对比。",
+        "sourceDate": "2026-12-24",
+        "sourceDateKind": "公司结果公布",
+        "reviewedSources": [
+          {
+            "title": "pharmaphorum report of mRNA-3927 pivotal result",
+            "url": "https://pharmaphorum.com/news/modernarecordati-mrna-drug-hits-mark-rare-disease-pa",
+            "type": "专业媒体",
+            "scope": "54%与52%来自公司相关报道。"
+          },
+          {
+            "title": "BioWeek on historical-baseline comparison",
+            "url": "https://bioweek.com/moderna-reports-54-fewer-metabolic-crises-measured-against-patients-own-past-year/",
+            "type": "专业媒体",
+            "scope": "自身对照、24人、完整数据未公布。"
+          }
+        ],
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对公司口径数字与自身对照限制。"
+        }
       },
       {
         "id": "na-mrna-circrna-example-9",
@@ -7486,6 +7710,64 @@
         },
         "sourceDate": "2026-04-16",
         "sourceDateKind": "登记更新"
+      },
+      {
+        "id": "na-mrna-circrna-late-2026-sarna",
+        "name": "m5C优化心脏saRNA（临床前）",
+        "target": "报告基因及VEGF",
+        "researchContext": "小鼠与兔心肌梗死模型中的心脏表达与功能",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-pmid-43224010",
+          "title": "Base-optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224010/",
+          "year": 2026,
+          "type": "原始论文",
+          "scope": "已读取摘要；动物模型。",
+          "identifier": "43224010",
+          "doi": "10.1038/s41551-026-01835-z",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "小鼠同剂量荧光素酶表达高31.5倍；VEGF saRNA改善心梗后动物心功能。不是人体治疗证据。",
+        "reviewedSources": [],
+        "sourceDate": "2026-12-21",
+        "sourceDateKind": "论文发表",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对本条来源身份、研究对象与证据边界；不是完整医学审查。"
+        }
+      },
+      {
+        "id": "na-mrna-circrna-late-2026-bladder",
+        "name": "intismeran：膀胱癌II期信号",
+        "target": "患者个体化肿瘤新抗原",
+        "researchContext": "高危肌层浸润性尿路上皮癌",
+        "sourceYear": 2026,
+        "source": {
+          "id": "reviewed-stat-bladder-2026",
+          "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+          "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+          "year": 2026,
+          "type": "专业媒体",
+          "scope": "公司称达到扩展标准，未公布详细数据。",
+          "identifier": "",
+          "doi": "",
+          "verifiedMetadata": true
+        },
+        "primarySources": [],
+        "cgtLinks": [],
+        "scope": "210人研究的中期信号。详细终点未公布，不能套用黑色素瘤III期数字。",
+        "reviewedSources": [],
+        "sourceDate": "2026-12-17",
+        "sourceDateKind": "媒体报道",
+        "curation": {
+          "status": "primary-source-scope-reviewed",
+          "verifiedAt": "2026-12-28",
+          "scope": "核对本条来源身份、研究对象与证据边界；不是完整医学审查。"
+        }
       }
     ],
     "relationships": [
@@ -7584,6 +7866,72 @@
         "relation": "相邻治疗路线",
         "role": "比较研究问题，不预设竞争或联合疗效",
         "summary": "利用抗原成分使免疫系统形成特定识别和记忆。保护效果需要对应目标疾病及人群。"
+      },
+      {
+        "id": "bio-central-dogma-rna",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "基因信息经过转录、RNA加工和翻译形成蛋白。干预某一层级的结果需要追踪到相关功能。"
+      },
+      {
+        "id": "bio-innate-sensing",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "细胞对异常分子信号的识别可启动炎症反应。该过程既可能参与保护，也可能加重疾病。"
+      },
+      {
+        "id": "bio-cancer-immunity-cycle",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "抗原识别、免疫细胞进入和局部抑制共同影响抗肿瘤反应。组织中存在免疫细胞不等于其功能有效。"
+      },
+      {
+        "id": "bio-autoimmune-tolerance",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "免疫系统对自身成分的反应可持续驱动组织损伤。疾病控制、免疫细胞组成变化和长期耐受应分别评价。"
+      },
+      {
+        "id": "cell-tcr-star-til",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "TCR-T改变T细胞识别，TIL利用肿瘤来源免疫细胞。两条路线的来源、限制和产品证据不同。"
+      },
+      {
+        "id": "cell-treg-tolerogenic",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "通过调节性细胞或抗原相关方式改变免疫反应，探索疾病控制与保护性免疫的平衡。"
+      },
+      {
+        "id": "na-rna-editing",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "在RNA层改变信息或加工结果，探索恢复相关蛋白功能。不会因此自动获得全面安全保证。"
+      },
+      {
+        "id": "phys-fus-bbb",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "聚焦超声用于不同临床或研究场景；组织消融与血脑屏障相关递送研究的目标、风险和批准状态不同。"
+      },
+      {
+        "id": "tech-ai-structure-design",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "利用序列与结构信息估计分子构象或相互作用，并扩展到RNA与核酸–蛋白复合物设计。结构可设计不等于功能或临床活性。"
+      },
+      {
+        "id": "dis-cardiovascular",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "心血管研究涉及风险因素、急性损伤和慢性结构重塑，预防与修复使用不同终点。"
+      },
+      {
+        "id": "dis-metabolic",
+        "relation": "主题关联",
+        "role": "晚期2026年补充关联",
+        "summary": "代谢疾病可由明确酶缺陷或复杂生理网络共同造成，病因层级决定可比较的治疗目标。"
       }
     ],
     "sourceSnapshot": "2026-11-28",
