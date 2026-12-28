@@ -16314,7 +16314,7 @@
     "title": "mRNA与环状RNA",
     "subtitle": "mRNA, Circular RNA (circRNA) & Self-Amplifying RNA (saRNA) Therapeutics",
     "group": "nucleic-acid-gene",
-    "summary": "通过RNA提供暂时的蛋白表达信息。不同RNA形式和用途需分别评价。",
+    "summary": "通过RNA提供暂时的蛋白表达信息。传染病疫苗、个体化肿瘤新抗原治疗、罕见病蛋白替代和自扩增RNA需分别评价。",
     "input": "研究或治疗所需蛋白功能及目标组织",
     "output": "短期蛋白表达与相应功能读出",
     "pros": [
@@ -16350,7 +16350,10 @@
       "na-viral-gene-therapy",
       "prot-subunit-vaccine",
       "na-rna-editing",
-      "phys-fus-bbb"
+      "phys-fus-bbb",
+      "tech-ai-structure-design",
+      "dis-cardiovascular",
+      "dis-metabolic"
     ],
     "references": [
       {
@@ -17177,13 +17180,68 @@
         "identifier": "NCT04899310",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-merck-priority-2026",
+        "title": "Merck and Moderna receive U.S. FDA priority review for intismeran autogene plus KEYTRUDA",
+        "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+        "year": 2026,
+        "type": "公司新闻稿",
+        "scope": "2026-12-22：BLA优先审评，PDUFA 2027-06-28。优先审评不是批准。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-onclive-intismeran-2026",
+        "title": "FDA Grants Priority Review to Intismeran/Pembrolizumab in Melanoma",
+        "url": "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "转述中期总生存未跨过预设边界，以及停药比例16.6%对9.5%。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-mrna3927-2026-news",
+        "title": "Moderna/Recordati mRNA drug hits the mark in rare disease PA",
+        "url": "https://pharmaphorum.com/news/modernarecordati-mrna-drug-hits-mark-rare-disease-pa",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "公司口径：代谢失代偿事件减少54%，相关住院减少52%。正文误写编号不采用。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-mrna3927-bioweek",
+        "title": "Moderna Reports 54% Fewer Metabolic Crises, Measured Against Patients' Own Past Year",
+        "url": "https://bioweek.com/moderna-reports-54-fewer-metabolic-crises-measured-against-patients-own-past-year/",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "说明24人开放标签自身对照、完整数据未公布。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-sarna-2026",
+        "title": "Base-optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224010/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：小鼠同剂量表达高31.5倍；心梗后VEGF saRNA改善动物心功能。不是人体证据。",
+        "identifier": "43224010",
+        "doi": "10.1038/s41551-026-01835-z",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "2026年III期黑色素瘤研究显示intismeran联合pembrolizumab改善无复发生存，但中期总生存未跨过预设边界，且当时仍属审评而非批准。mRNA-3927的注册研究为开放标签自身对照，54%与52%不能按随机对照解读。动物saRNA结果不能外推为人体心衰治疗。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "na-rna-editing",
@@ -17951,8 +18009,8 @@
       "coverage-nct06467344"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "na-gene-editing",
@@ -17960,7 +18018,7 @@
     "title": "基因组编辑",
     "subtitle": "Precision Genome Editing (CRISPR-Cas, Base Editing, Prime Editing & Integrases)",
     "group": "nucleic-acid-gene",
-    "summary": "改变DNA相关信息，探索纠正缺陷或改变疾病相关功能。持久变化同时需要长期安全观察。",
+    "summary": "改变DNA相关信息，探索纠正缺陷或改变疾病相关功能。体外与体内递送、碱基编辑与prime editing的人体证据阶段不同。",
     "input": "明确的疾病机制、相关细胞与基因组背景",
     "output": "基因组变化、细胞功能及长期临床结局",
     "pros": [
@@ -18820,9 +18878,42 @@
         "identifier": "NCT03041324",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-pet-pm577a",
+        "title": "First patient receives prime editing therapy for Wilson's disease",
+        "url": "https://www.progress.org.uk/first-patient-receives-prime-editing-therapy-for-wilsons-disease/",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "转述2026-10-05首次给药；初步临床数据预计2027年。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-mpbe-2026",
+        "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155168/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：MP-ABE内源位点最高32.9%，胞嘧啶编辑最高约3%。细胞实验。",
+        "identifier": "43155168",
+        "doi": "10.1038/s41587-026-03367-y",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-darc1-2026",
+        "title": "In vitro-reconstituted Drosophila Arc capsids deliver gene editors to dystrophic muscle.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155071/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：mdx小鼠最高18%外显子跳跃。临床前。",
+        "identifier": "43155071",
+        "doi": "10.1038/s41467-026-79058-8",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "PM359提供体外prime editing人体研究论文。PM577a在2026年进入体内首次给药，登记主要评价安全性，尚无公开疗效。MP-BE与Arc衣壳仍是细胞或小鼠证据。持久改变不能等同永久治愈。",
     "cgIds": [
       "systemic-verve-102",
       "neuro-preclin-skin-edit-0",
@@ -18858,8 +18949,8 @@
       "coverage2-nct04819841"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "na-epigenetic-editing",
@@ -21521,9 +21612,20 @@
         "identifier": "BLA125789",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-cellgemma-cart",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "year": 2026,
+        "type": "机构说明",
+        "scope": "细胞实验中的CAR-T增敏，不是人体疗效。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "已批准CAR-T产品与早期研究仍按具体抗原和人群评价。CellGemma提高GPNMB表达并增敏CAR-T的结果来自细胞实验。",
     "cgIds": [
       "immune-nct07301164",
       "immune-nct06799247",
@@ -21634,8 +21736,8 @@
       "coverage2-nct06539338"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "cell-in-vivo-car",
@@ -25164,7 +25266,7 @@
         "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "DOPG mRNA-LNP在小鼠多发性硬化模型中减轻疾病，属于抗原特异性耐受的临床前信号，不能证明人体长期停药耐受。",
     "cgIds": [
       "immune-nct05234190",
       "immune-tregzi",
@@ -25185,8 +25287,8 @@
       "coverage-nct07473154"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "cell-tissue-engineering",
@@ -35111,7 +35213,9 @@
       "na-aso",
       "na-sirna",
       "sm-rna-targeting",
-      "prot-xdc-adc"
+      "prot-xdc-adc",
+      "tech-ai-structure-design",
+      "tech-ai-genomics"
     ],
     "references": [
       {
@@ -36147,13 +36251,24 @@
         "identifier": "NDA-217225-S004",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-rfdpoly-ncrna",
+        "title": "De novo design of RNA and nucleoprotein complexes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149754/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "RNA三级结构从头设计。",
+        "identifier": "43149754",
+        "doi": "10.1038/s41592-026-03340-2",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "RFDpoly、RhoAgent与COMPASS分别推进RNA结构设计、功能RNA迭代和非编码序列编目。识别或设计成功不等于临床作用。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-ai-smallmol-rna",
@@ -36663,9 +36778,20 @@
         "identifier": "23129641",
         "doi": "10.1073/pnas.1208618109",
         "verifiedMetadata": true
+      },
+      {
+        "id": "ref-rhoagent-2026",
+        "title": "Programmable functional RNA design with a virtual scientist.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43058249/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：实验反馈迭代；hovlinc切割最高约六倍，适配体荧光提高230%。",
+        "identifier": "43058249",
+        "doi": "10.1038/s41587-026-03362-3",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "RhoAgent与NA-MPNN扩展了功能RNA和核酸序列设计工具。计算或实验室功能读出仍需按具体构建体解释。",
     "cgIds": [],
     "studyIds": [
       "drug-10d3e3c6b7",
@@ -36759,8 +36885,8 @@
       "drug-surfdock",
       "drug-drugclip-science"
     ],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-ai-structure-design",
@@ -36768,7 +36894,7 @@
     "title": "生物分子结构AI",
     "subtitle": "AI Biomolecular Co-Folding & De Novo Protein/Antibody Design",
     "group": "ai_automation",
-    "summary": "利用序列与结构信息估计分子构象或相互作用，支持理解机制与研究优先级判断。",
+    "summary": "利用序列与结构信息估计分子构象或相互作用，并扩展到RNA与核酸–蛋白复合物设计。结构可设计不等于功能或临床活性。",
     "input": "序列、结构背景和研究问题",
     "output": "预测结构、可信度及待检验的相互作用假设",
     "pros": [
@@ -36799,7 +36925,10 @@
       "na-epigenetic-editing",
       "cell-car-t",
       "cell-tcr-star-til",
-      "phys-radiotherapy"
+      "phys-radiotherapy",
+      "na-mrna-circrna",
+      "na-aptamer-ncrna",
+      "tech-research-agents"
     ],
     "references": [
       {
@@ -37241,9 +37370,42 @@
         "identifier": "42567977",
         "doi": "10.1038/s41573-026-01496-2",
         "verifiedMetadata": true
+      },
+      {
+        "id": "ref-rfdpoly-2026",
+        "title": "De novo design of RNA and nucleoprotein complexes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149754/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：RFDpoly设计RNA折叠与蛋白–核酸组装，并用SHAPE-seq、电镜和晶体结构验证。",
+        "identifier": "43149754",
+        "doi": "10.1038/s41592-026-03340-2",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-nampnn-2026",
+        "title": "Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149755/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：共享几何图上的核酸序列设计与蛋白–DNA特异性预测。",
+        "identifier": "43149755",
+        "doi": "10.1038/s41592-026-03313-5",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-rfd3-2026",
+        "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42879533/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：原子约束设计；零样本96构建体中得到有活性酶。",
+        "identifier": "42879533",
+        "doi": "10.1126/science.aeh2982",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "RFDpoly、NA-MPNN与RFdiffusion3提供可核对的计算方法与部分实验验证。结构或酶活读出不能代替亲和力、细胞功能或临床结局。",
     "cgIds": [],
     "studyIds": [
       "protein-bioemu",
@@ -37329,8 +37491,8 @@
       "protein-phase-grammar-2026",
       "protein-tcr-esm"
     ],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-virtual-cell-foundation",
@@ -37869,9 +38031,20 @@
         "identifier": "Arc-VCC-2026-WrapUp-2026-11",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-cellgemma-blog",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "year": 2026,
+        "type": "机构说明",
+        "scope": "CAR-T增敏为细胞共培养验证；训练数据超过5.64亿个细胞状态。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "2026年虚拟细胞挑战赛最高分0.440，0是细胞背景均值、1是独立重复实验，该分数不是准确率。CellGemma的CAR-T增敏结果来自细胞共培养，不是人体治疗证据。",
     "cgIds": [],
     "studyIds": [
       "sc-pie",
@@ -37979,8 +38152,8 @@
       "sc-rhaister",
       "sc-scdiffusion"
     ],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-omics-singlecell",
@@ -48731,13 +48904,35 @@
         "identifier": "Intellia-FDA-clinical-hold-lift-2026-03-02",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-dopg-2026",
+        "title": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139479/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "已读取摘要：40种配方；DOPG配方在小鼠模型减轻疾病。",
+        "identifier": "43139479",
+        "doi": "10.1021/acsnano.6c00485",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-ionizable-2026",
+        "title": "Ionizable lipid impact on mRNA vaccine formulation properties and immunogenicity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42906694/",
+        "year": 2026,
+        "type": "论文元数据",
+        "scope": "题录已核验；比较离子化脂质对LNP结构与免疫原性的影响。",
+        "identifier": "42906694",
+        "doi": "10.1016/j.jconrel.2026.115467",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "2026年研究分别讨论阴离子脂质对免疫原性的调节、耐热固态配方，以及离子化脂质比较。这些结果来自配方实验或动物模型，组织信号与人体治疗窗口仍需分开评价。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-nonviral-bio-carriers",
@@ -48767,7 +48962,8 @@
       "cell-in-vivo-car",
       "mic-engineered-bacteria",
       "phys-pdt-sdt-ttfields",
-      "phys-fus-bbb"
+      "phys-fus-bbb",
+      "dis-rare-genetic"
     ],
     "references": [
       {
@@ -49396,13 +49592,24 @@
         "identifier": "NCT04672980",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-darc1-carriers",
+        "title": "In vitro-reconstituted Drosophila Arc capsids deliver gene editors to dystrophic muscle.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155071/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "体外组装衣壳的小鼠递送证据。",
+        "identifier": "43155071",
+        "doi": "10.1038/s41467-026-79058-8",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "重组Arc衣壳可在小鼠肌肉递送Cas9并报告最高18%外显子跳跃。这是临床前递送证据，不是人体基因编辑结果。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-viral-vector-eng",
@@ -55421,16 +55628,49 @@
         "identifier": "SEC-GENB-10Q-2026Q3",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-agent-closedloop",
+        "title": "Accelerated discovery of thermostable mRNA-lipid nanoparticle vaccines using data-efficient AI.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42806112/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "高通量实验与贝叶斯优化闭环的配方例证。",
+        "identifier": "42806112",
+        "doi": "10.1038/s41587-026-03331-w",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-booth-2026",
+        "title": "The Fruits of AI Drug Abundance: Indigestion In The Near Term",
+        "url": "https://lifescivc.com/2026/10/the-fruits-of-ai-drug-abundance-indigestion-in-the-near-term/",
+        "year": 2026,
+        "type": "观点",
+        "scope": "投资人预测，不是生产率统计。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-a16z-2026",
+        "title": "Big Pharma Can Rival Big Software",
+        "url": "https://a16z.com/big-pharma-can-rival-big-software/",
+        "year": 2026,
+        "type": "观点",
+        "scope": "投资机构文章；生物学仍然很难被单列为约束。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "AGENT与RhoAgent展示特定任务上的实验反馈闭环。公开讨论仍把可靠、可规模化的湿实验通量视为瓶颈；这是流程约束，不是已实现的全自动药物发现。",
     "cgIds": [],
     "studyIds": [
       "tools-coscientist-cmu",
       "tools-labos"
     ],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-ai-genomics",
@@ -55455,7 +55695,8 @@
       "bio-epigenetic-chromatin",
       "na-gene-editing",
       "na-rna-editing",
-      "tech-omics-singlecell"
+      "tech-omics-singlecell",
+      "na-aptamer-ncrna"
     ],
     "references": [
       {
@@ -55523,9 +55764,31 @@
         "identifier": "gen-borzoi",
         "doi": "10.1038/s41588-024-02053-6",
         "verifiedMetadata": true
+      },
+      {
+        "id": "ref-compass-about-genomics",
+        "title": "About COMPASS",
+        "url": "https://compass.arcinstitute.org/about",
+        "year": 2026,
+        "type": "研究资源",
+        "scope": "原核非编码序列图谱；预印本DOI 10.64898/2026.10.21.760802。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-compass-doi",
+        "title": "Systematic mapping of the prokaryotic noncoding sequence space with a genomic language model.",
+        "url": "https://doi.org/10.64898/2026.10.21.760802",
+        "year": 2026,
+        "type": "预印本",
+        "scope": "预印本，未经同行评议最终版本核对。",
+        "identifier": "",
+        "doi": "10.64898/2026.10.21.760802",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "COMPASS用基因组语言模型整理原核非编码序列，属于发现资源与预印本，簇功能仍需实验确认。",
     "cgIds": [],
     "studyIds": [
       "gen-alphagenome",
@@ -55624,8 +55887,8 @@
       "gen-seal",
       "gen-dnaberts"
     ],
-    "sourceSnapshot": "2026-12-02",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-ai-imaging",
@@ -56025,13 +56288,24 @@
         "identifier": "25428505",
         "doi": "10.1038/nature13954",
         "verifiedMetadata": true
+      },
+      {
+        "id": "ref-long-2026-cycle",
+        "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "个体化新抗原治疗联合PD-1阻断的III期临床例证，适用范围限于该研究。",
+        "identifier": "43013837",
+        "doi": "10.1056/nejmoa2609762",
+        "verifiedMetadata": true
       }
     ],
     "evidenceNote": "2014年黑色素瘤患者样本研究连接既存CD8细胞与PD-1治疗反应；适用范围是该研究背景。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "bio-cardiovascular-lipid",
@@ -56155,8 +56429,8 @@
       "coverage2-nct06695026"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "bio-dna-damage-repair",
@@ -56451,8 +56725,8 @@
     "evidenceNote": "2013年基础研究支持cGAS参与胞质DNA感知和干扰素信号；不能由此确定所有疾病中的治疗方向。",
     "cgIds": [],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "bio-metabolic-incretin",
@@ -56816,9 +57090,31 @@
         "identifier": "",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-long-2026-onc",
+        "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "黑色素瘤辅助治疗III期摘要。",
+        "identifier": "43013837",
+        "doi": "10.1056/nejmoa2609762",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-stat-bladder-2026",
+        "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+        "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "210人研究；公司未公布详细数据。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "intismeran黑色素瘤III期达到无复发生存与远处转移无病生存终点，中期总生存尚未成熟。膀胱癌II期目前只有公司口径的扩展信号。不同癌种结果不能互相替代。",
     "cgIds": [
       "oncology-adstiladrin",
       "oncology-amtagvi",
@@ -56902,8 +57198,8 @@
       "coverage2-nct06695026"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "dis-oncology-heme",
@@ -57194,7 +57490,7 @@
         "verifiedMetadata": false
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "耐受性mRNA-LNP目前主要是小鼠模型证据。免疫指标或动物疾病评分改善不等于人体疾病控制。",
     "cgIds": [
       "immune-alofisel",
       "immune-paper-10-1056-nejmoa2206575",
@@ -57283,8 +57579,8 @@
       "coverage2-nct06917742"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "dis-metabolic",
@@ -57321,7 +57617,8 @@
       "cell-tissue-engineering",
       "mic-engineered-bacteria",
       "phys-digital-hybrid",
-      "bio-host-microbiome"
+      "bio-host-microbiome",
+      "na-mrna-circrna"
     ],
     "references": [
       {
@@ -57663,7 +57960,8 @@
       "phys-radiotherapy",
       "phys-digital-hybrid",
       "na-aptamer-ncrna",
-      "bio-central-dogma-rna"
+      "bio-central-dogma-rna",
+      "na-mrna-circrna"
     ],
     "references": [
       {
@@ -57733,7 +58031,7 @@
         "verifiedMetadata": false
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "m5C优化saRNA在小鼠和兔心脏模型中提高表达并改善心梗后功能。动物心功能改善不是人体心衰治疗证据。",
     "cgIds": [
       "systemic-biovat",
       "systemic-heal-chf",
@@ -57767,8 +58065,8 @@
       "coverage2-10-1038-s41587-025-02838-y"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "dis-infectious",
@@ -57873,7 +58171,8 @@
       "mic-engineered-bacteria",
       "cell-hsc-gene",
       "cell-hsc-transplant",
-      "na-aptamer-ncrna"
+      "na-aptamer-ncrna",
+      "tech-nonviral-bio-carriers"
     ],
     "references": [
       {
@@ -57941,9 +58240,20 @@
         "identifier": "",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-mrna3927-rare",
+        "title": "Moderna Reports 54% Fewer Metabolic Crises, Measured Against Patients' Own Past Year",
+        "url": "https://bioweek.com/moderna-reports-54-fewer-metabolic-crises-measured-against-patients-own-past-year/",
+        "year": 2026,
+        "type": "专业媒体",
+        "scope": "自身对照与未公布完整数据的限制。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "mRNA-3927注册研究与PM577a首次给药分别代表蛋白替代和体内编辑的不同证据阶段。自身对照百分比与首次给药都不能写成已证实的长期临床获益。",
     "cgIds": [
       "systemic-beqvez",
       "systemic-casgevy",
@@ -57987,8 +58297,8 @@
       "coverage2-nct06900049"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-11-28",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "dis-ophthalmology",
@@ -58798,9 +59108,20 @@
         "identifier": "",
         "doi": "",
         "verifiedMetadata": false
+      },
+      {
+        "id": "ref-pm577a-hepatic",
+        "title": "ClinicalTrials.gov NCT07748403",
+        "url": "https://clinicaltrials.gov/study/NCT07748403",
+        "year": 2026,
+        "type": "临床登记",
+        "scope": "Wilson病体内prime editing登记。",
+        "identifier": "NCT07748403",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "比较项是研究判断维度，不是疗效评分；具体人群、产品与地区状态以原始证据为准。",
+    "evidenceNote": "Wilson病体内prime editing已进入首次给药与安全性观察。肝脏是作用部位，也是编辑与递送风险需要同时评价的器官。",
     "cgIds": [
       "systemic-pre-liver-bud",
       "systemic-pre-cholangiocyte-organoid",
@@ -58816,8 +59137,8 @@
       "coverage2-nct06695026"
     ],
     "studyIds": [],
-    "sourceSnapshot": "2026-12-02",
-    "reviewedAt": "2026-12-02"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tech-clinical-ai",
@@ -58925,7 +59246,8 @@
     "relations": [
       "tech-lab-automation-closedloop",
       "tech-ai-smallmol-rna",
-      "tech-virtual-cell-foundation"
+      "tech-virtual-cell-foundation",
+      "tech-ai-structure-design"
     ],
     "references": [
       {
@@ -58960,9 +59282,42 @@
         "identifier": "tools-coscientist-cmu",
         "doi": "10.1038/s41586-023-06792-0",
         "verifiedMetadata": true
+      },
+      {
+        "id": "ref-rhoagent-2026-agents",
+        "title": "Programmable functional RNA design with a virtual scientist.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43058249/",
+        "year": 2026,
+        "type": "原始论文",
+        "scope": "闭环设计系统的实验室验证，不是临床结果。",
+        "identifier": "43058249",
+        "doi": "10.1038/s41587-026-03362-3",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-compass-about",
+        "title": "About COMPASS",
+        "url": "https://compass.arcinstitute.org/about",
+        "year": 2026,
+        "type": "研究资源",
+        "scope": "3.76亿条基因间序列、网站簇与MCP说明；对应预印本。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
+      },
+      {
+        "id": "ref-lifezip-blog",
+        "title": "life.zip: Can tiny programs beat biological foundation models?",
+        "url": "https://weiminwu2000.github.io/blog/life-zip.html",
+        "year": 2026,
+        "type": "作者研究笔记",
+        "scope": "作者自报基准与限制；未独立重跑。",
+        "identifier": "",
+        "doi": "",
+        "verifiedMetadata": true
       }
     ],
-    "evidenceNote": "这里列出研究能力与证据边界；主题关联不等于产品获批、临床有效或假设成立。",
+    "evidenceNote": "RhoAgent与COMPASS把设计或检索接到实验或可搜索数据库。代理评分、预印本资源和紧凑程序基准都需要独立验证。life.zip为作者自报，RNA与组织差异不确定，蛋白规则低于更强的冻结模型。",
     "cgIds": [],
     "studyIds": [
       "tools-era",
@@ -58972,7 +59327,7 @@
       "tools-chemcrow",
       "tools-labos"
     ],
-    "sourceSnapshot": "2026-12-03",
-    "reviewedAt": "2026-12-03"
+    "sourceSnapshot": "2026-12-28",
+    "reviewedAt": "2026-12-28"
   }
 ]
